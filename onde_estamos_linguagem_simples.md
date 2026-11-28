@@ -39,6 +39,8 @@ Richard Feynman mostrou que, para calcular o que uma partícula faz, pode-se som
 
 O que isso **não** diz é se todos esses caminhos existem de verdade ou se são só uma ferramenta de cálculo. Essa parte é interpretação, e os físicos discordam entre si.
 
+O Estudo 04 (pasta estudo_04) refez a conta num caso pequeno: somar as 15.625 histórias possíveis dá o mesmo que avançar passo a passo. Ele também mostrou que uma história sozinha não tem chance própria, a não ser que deixe um registro.
+
 ### 3.3 Precisa existir um "agora" universal?
 
 **Resposta curta: não.**
@@ -69,6 +71,12 @@ Um exemplo que nós mesmos calculamos e depois desmontamos:
 > Olhando só os casos guardados, quem sabe a sua decisão ("virei" ou "não virei") consegue adivinhar o resultado *anterior* da moeda. Parece que a decisão posterior afetou o passado. Não afetou: foi a seleção no final que criou a ligação.
 
 Esse efeito tem nome (viés de seleção, ou "viés de colisor") e não tem nada de quântico. Ele serve de alerta: muita coisa que parece "futuro afetando passado" é isso.
+
+O Estudo 04 (pasta estudo_04) examinou isso a fundo:
+
+- No experimento mais citado como "futuro mudando o passado" (a borracha quântica de escolha atrasada), a escolha posterior não muda o que já foi registrado. Ela só muda como os registros são separados.
+- Saber como algo terminou permite dizer coisas sobre o meio que o começo sozinho não permite (o exemplo das três caixas). Mesmo assim, não dá para mandar mensagem ao passado.
+- Se a natureza impusesse uma condição final como lei, aí sim uma escolha posterior mudaria resultados anteriores. Quem estudou essa possibilidade conclui que nada no que observamos pede uma condição final.
 
 ### 3.6 Por que o tempo tem direção?
 
@@ -123,6 +131,7 @@ Há pesquisas sérias sobre situações quânticas em que a ordem de dois evento
 - O conteúdo das seções 3.2, 3.3, 3.4 e 3.6 é material de livros de divulgação e pode ser conferido neles.
 - Os experimentos de "fenda dupla no tempo" (3.1) foram conferidos nas fontes no Estudo 01 (pasta estudo_01).
 - O modelo de Page e Wootters (3.4) foi recalculado e suas fontes conferidas no Estudo 03 (pasta estudo_03).
+- As seções 3.2 e 3.5 foram recalculadas e suas fontes conferidas no Estudo 04 (pasta estudo_04).
 - Se algo aqui parecer estranho ou importante demais, vale perguntar a uma pessoa da área.
 
 ## 7. Próximos passos
@@ -130,9 +139,9 @@ Há pesquisas sérias sobre situações quânticas em que a ordem de dois evento
 Estudos, um por vez, cada um num documento curto como este:
 
 1. O que significa incerteza no tempo? **Feito** (pasta estudo_01).
-2. "Todas as histórias" é diferente de "instante a instante"? Adiado: entra como introdução curta ao Estudo 04.
+2. "Todas as histórias" é diferente de "instante a instante"? **Feito**, como seção 3 do Estudo 04.
 3. Como o tempo pode surgir num universo parado? **Feito** (pasta estudo_03).
-4. Como condições no futuro entram na física sem mandar mensagens ao passado?
+4. Como condições no futuro entram na física sem mandar mensagens ao passado? **Feito** (pasta estudo_04).
 5. Por que sentimos um presente e só lembramos do passado?
 6. Como causa e efeito poderiam surgir de algo mais profundo?
 7. O que propõem os "muitos mundos retrocausais"?
