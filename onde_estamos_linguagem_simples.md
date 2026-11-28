@@ -53,6 +53,8 @@ Dois físicos, Page e Wootters, mostraram um modelo em que o universo inteiro es
 
 O modelo explica como pode haver mudança sem um relógio de fora. Ele não explica por que o tempo tem uma direção.
 
+O Estudo 03 (pasta estudo_03) refez esse modelo em computador. Ele dá exatamente os mesmos resultados da física comum, então é um modo de ver, não uma teoria rival. O estudo também mostrou que, nesse modelo, sem emaranhamento entre o relógio e o resto nada muda, e que a ordem dos instantes já vem embutida no relógio. A crítica mais séria ao modelo (ele erra em perguntas sobre dois instantes) foi lida no original e reproduzida; ela se corrige quando o registro da primeira medição passa a fazer parte do universo.
+
 ### 3.5 O futuro pode influenciar o passado?
 
 **Resposta curta: não há evidência disso, e o que parece influência costuma ser outra coisa.**
@@ -120,15 +122,16 @@ Há pesquisas sérias sobre situações quânticas em que a ordem de dois evento
 - Foi escrito por um modelo de linguagem (Claude), com base em revisões cruzadas com outro (ChatGPT). Nenhum físico o leu.
 - O conteúdo das seções 3.2, 3.3, 3.4 e 3.6 é material de livros de divulgação e pode ser conferido neles.
 - Os experimentos de "fenda dupla no tempo" (3.1) foram conferidos nas fontes no Estudo 01 (pasta estudo_01).
+- O modelo de Page e Wootters (3.4) foi recalculado e suas fontes conferidas no Estudo 03 (pasta estudo_03).
 - Se algo aqui parecer estranho ou importante demais, vale perguntar a uma pessoa da área.
 
 ## 7. Próximos passos
 
 Estudos, um por vez, cada um num documento curto como este:
 
-1. O que significa incerteza no tempo? (inclui os experimentos de fenda dupla temporal)
-2. "Todas as histórias" é diferente de "instante a instante"?
-3. Como o tempo pode surgir num universo parado?
+1. O que significa incerteza no tempo? **Feito** (pasta estudo_01).
+2. "Todas as histórias" é diferente de "instante a instante"? Adiado: entra como introdução curta ao Estudo 04.
+3. Como o tempo pode surgir num universo parado? **Feito** (pasta estudo_03).
 4. Como condições no futuro entram na física sem mandar mensagens ao passado?
 5. Por que sentimos um presente e só lembramos do passado?
 6. Como causa e efeito poderiam surgir de algo mais profundo?
