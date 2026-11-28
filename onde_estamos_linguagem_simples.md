@@ -1,0 +1,147 @@
+# Tempo quântico: onde estamos, em linguagem simples
+
+27 de novembro de 2026. Este é o documento principal do projeto para leitura. A versão técnica (hipotese_consistencia_quantica_v0.4.md) fica guardada como referência e não precisa ser lida.
+
+## 1. A pergunta
+
+Na física quântica, uma partícula não tem uma posição exata antes de ser medida. Ela é descrita por uma "nuvem" de possibilidades espalhada pelo espaço. A pergunta que originou o projeto foi:
+
+> Se a partícula pode estar espalhada no espaço, e o tempo é uma dimensão como o espaço, ela pode estar espalhada também no tempo?
+
+Dessa pergunta saiu uma ideia maior:
+
+> Talvez o universo, no nível mais profundo, não "aconteça" instante após instante. Talvez ele seja um conjunto de histórias completas, do início ao fim, e o tempo passando e as causas produzindo efeitos sejam o modo como nós, que vivemos dentro dessas histórias, percebemos as coisas.
+
+## 2. As duas versões da ideia
+
+**Versão mínima.** O universo pode ser descrito como histórias inteiras, sem precisar ser "construído" momento a momento. Causa e efeito continuam existindo de verdade dentro de cada história.
+
+**Versão forte.** Nem causa e efeito são fundamentais. A própria ordem "isto veio antes daquilo" surgiria de algo mais profundo.
+
+A versão forte é a mais próxima da sua intuição original. A versão mínima é a que tem apoio na física atual.
+
+## 3. O que a física diz sobre cada parte
+
+### 3.1 Uma partícula pode estar "espalhada no tempo"?
+
+**Resposta curta: em parte sim, mas não do mesmo jeito que no espaço.**
+
+- **O que existe:** incerteza sobre *quando* um evento acontece. Um átomo radioativo vai decair, mas não há como saber o instante. Uma partícula lançada contra um detector chega num momento que só pode ser previsto em probabilidades.
+- **Experimentos:** já se fez uma versão temporal da famosa experiência da fenda dupla. Em vez de duas fendas lado a lado, usam-se duas "janelas" em instantes diferentes, e a partícula se comporta como se tivesse passado pelas duas.
+- **A diferença:** na teoria, o tempo e o espaço entram de modos distintos. A teoria pergunta "em tal instante, onde está a partícula?", e a resposta é uma nuvem no espaço. Ela não pergunta "em tal lugar, quando está a partícula?" da mesma forma. O tempo funciona como o relógio que marca a pergunta, não como algo que se mede na partícula.
+- **Em aberto:** existem propostas que tratam o tempo como algo quântico também. Elas são coerentes, mas até agora dão as mesmas previsões que a teoria comum.
+
+### 3.2 O universo pode ser descrito como "todas as histórias"?
+
+**Resposta curta: sim, e isso é física padrão.**
+
+Richard Feynman mostrou que, para calcular o que uma partícula faz, pode-se somar *todos* os caminhos possíveis entre a partida e a chegada, inclusive os absurdos. O resultado é idêntico ao do cálculo "instante a instante". São duas formas de fazer a mesma conta.
+
+O que isso **não** diz é se todos esses caminhos existem de verdade ou se são só uma ferramenta de cálculo. Essa parte é interpretação, e os físicos discordam entre si.
+
+### 3.3 Precisa existir um "agora" universal?
+
+**Resposta curta: não.**
+
+A relatividade de Einstein mostrou que duas pessoas em movimento uma em relação à outra discordam sobre quais eventos acontecem "ao mesmo tempo". Não há um presente único válido para o universo todo. Isso abre espaço para a visão chamada **universo-bloco**: passado, presente e futuro existem igualmente, como as páginas de um livro já escrito. A versão mínima da sua hipótese é, em essência, o universo-bloco com regras quânticas.
+
+### 3.4 O tempo pode surgir "de dentro"?
+
+**Resposta curta: sim, em modelos matemáticos.**
+
+Dois físicos, Page e Wootters, mostraram um modelo em que o universo inteiro está parado, sem mudar. Mesmo assim, uma parte dele (um "relógio") fica ligada a outra parte de tal forma que, olhando de dentro, a segunda parece evoluir no tempo. O tempo seria uma relação entre partes, não algo externo.
+
+O modelo explica como pode haver mudança sem um relógio de fora. Ele não explica por que o tempo tem uma direção.
+
+### 3.5 O futuro pode influenciar o passado?
+
+**Resposta curta: não há evidência disso, e o que parece influência costuma ser outra coisa.**
+
+- Existem formulações em que tanto o começo quanto o fim do universo entram como condições. Elas são matematicamente legítimas.
+- O que elas produzem são **correlações quando se selecionam resultados**, não mensagens enviadas ao passado.
+
+Um exemplo que nós mesmos calculamos e depois desmontamos:
+
+> Jogue uma moeda e anote o resultado. Depois, decida livremente se vira a moeda ou não. No fim, guarde só os casos em que a moeda terminou em "cara" e jogue fora os outros.
+>
+> Olhando só os casos guardados, quem sabe a sua decisão ("virei" ou "não virei") consegue adivinhar o resultado *anterior* da moeda. Parece que a decisão posterior afetou o passado. Não afetou: foi a seleção no final que criou a ligação.
+
+Esse efeito tem nome (viés de seleção, ou "viés de colisor") e não tem nada de quântico. Ele serve de alerta: muita coisa que parece "futuro afetando passado" é isso.
+
+### 3.6 Por que o tempo tem direção?
+
+**Resposta curta: a explicação mais aceita é que o universo começou muito "arrumado".**
+
+As leis básicas da física funcionam quase igual para frente e para trás. A diferença entre passado e futuro (lembramos do passado, ovos quebram e não se desquebram) é atribuída ao fato de o universo ter começado num estado de altíssima ordem, e desde então a desordem aumenta. Essa explicação é a dominante, mas ainda é debatida.
+
+### 3.7 Histórias contraditórias precisam ser destruídas?
+
+**Resposta curta: a pergunta quase não se aplica.**
+
+A física comum não gera histórias contraditórias (como alguém impedir o próprio nascimento). Isso só aparece em cenários hipotéticos com viagem no tempo. Para esses cenários existem propostas matemáticas, e nelas as histórias contraditórias simplesmente não fazem parte das soluções. Nada é "aniquilado".
+
+### 3.8 A causalidade pode não ser fundamental?
+
+**Resposta curta: em aberto, e ainda sem forma de testar.**
+
+Há pesquisas sérias sobre situações quânticas em que a ordem de dois eventos fica indefinida. Mas todas as ferramentas que reunimos pressupõem alguma ordem no tempo em algum nível. A versão forte ainda não foi escrita de um modo que permita dizer se está certa ou errada.
+
+## 4. Resumo em três caixas
+
+**Estabelecido (física aceita)**
+- Não existe um "agora" universal.
+- Descrever por "todas as histórias" dá os mesmos resultados que descrever instante a instante.
+- Há incerteza sobre o instante em que eventos quânticos ocorrem.
+- Não é possível enviar mensagens ao passado.
+
+**Interpretação (coerente, mas não decidível por experimento hoje)**
+- Passado, presente e futuro existem igualmente (universo-bloco).
+- Todas as histórias possíveis existem de verdade.
+- O tempo é uma relação entre partes do universo, não algo fundamental.
+
+**Em aberto**
+- Se a ordem de causa e efeito é fundamental ou surge de algo mais profundo.
+- Por que exatamente o universo começou tão ordenado.
+- Se tratar o tempo como algo quântico leva a alguma previsão diferente.
+
+**Sem sustentação**
+- Universos contraditórios sendo destruídos.
+- Partículas virtuais como sinais de outros universos.
+
+## 5. O que isso significa para a sua ideia
+
+- A parte mais sólida da sua intuição já é uma visão respeitada na física: o universo como um todo de histórias, sem presente privilegiado.
+- A parte mais ousada (causalidade não fundamental) é uma pergunta legítima, que pesquisadores estudam, mas que ninguém ainda sabe responder.
+- Duas ideias iniciais foram abandonadas por falta de apoio.
+- Nada do que encontramos é uma descoberta nova. O ganho foi localizar a sua pergunta no mapa do que já se sabe.
+
+## 6. Quanto confiar neste documento
+
+- Foi escrito por um modelo de linguagem (Claude), com base em revisões cruzadas com outro (ChatGPT). Nenhum físico o leu.
+- O conteúdo das seções 3.2, 3.3, 3.4 e 3.6 é material de livros de divulgação e pode ser conferido neles.
+- Os experimentos de "fenda dupla no tempo" (3.1) foram conferidos nas fontes no Estudo 01 (pasta estudo_01).
+- Se algo aqui parecer estranho ou importante demais, vale perguntar a uma pessoa da área.
+
+## 7. Próximos passos
+
+Estudos, um por vez, cada um num documento curto como este:
+
+1. O que significa incerteza no tempo? (inclui os experimentos de fenda dupla temporal)
+2. "Todas as histórias" é diferente de "instante a instante"?
+3. Como o tempo pode surgir num universo parado?
+4. Como condições no futuro entram na física sem mandar mensagens ao passado?
+5. Por que sentimos um presente e só lembramos do passado?
+6. Como causa e efeito poderiam surgir de algo mais profundo?
+7. O que propõem os "muitos mundos retrocausais"?
+8. O que sobrou da hipótese inicial?
+
+Leitura sugerida em paralelo: Carlo Rovelli, *A ordem do tempo*.
+
+## Pequeno glossário
+
+- **Superposição:** um sistema quântico descrito por várias possibilidades ao mesmo tempo, até ser medido.
+- **Emaranhamento:** duas partes tão ligadas que só faz sentido descrevê-las em conjunto.
+- **Decoerência:** o contato com o ambiente faz as possibilidades quânticas pararem de interferir entre si; por isso objetos grandes parecem ter um estado definido.
+- **Universo-bloco:** a visão de que todos os instantes existem igualmente.
+- **Pós-seleção:** olhar só os casos em que o resultado final foi um específico, descartando os demais.
+- **Retrocausalidade:** a ideia de que o futuro influencia o passado. Não demonstrada.

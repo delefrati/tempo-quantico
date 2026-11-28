@@ -1,0 +1,6 @@
+# Sobras de ferramentas (navegador automatizado)
+.playwright-mcp/
+
+# Python
+__pycache__/
+*.pyc
