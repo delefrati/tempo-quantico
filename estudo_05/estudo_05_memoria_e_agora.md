@@ -144,6 +144,8 @@ Um agente que tenta prever o passo seguinte acerta 80% das vezes com o registro 
 2. **A hipótese precisa de um ingrediente que não estava nela: uma ponta especial.** A direção do tempo não sai das leis nem do universo parado. Ela vem de uma das pontas estar "em branco". Passado e futuro não entram na conta em pé de igualdade.
 3. **Amarrar as duas pontas esvazia a história.** Com o caderno em branco no começo e no fim, sobra um mundo em que nada acontece. É o mesmo limite que o Estudo 04 encontrou para condições finais muito restritivas.
 4. **A questão dos registros como origem da direção causal fica respondida pela física atual.** O documento técnico da hipótese perguntava se a distribuição de registros contribuiria para a assimetria entre causa e efeito, além da termodinâmica. Pelo que este estudo encontrou, os registros não criam a direção: registros e direção vêm os dois do começo em branco. Não vejo motivo para manter essa pergunta como hipótese separada.
+
+   **Revisão feita no Estudo 06.** Depois de ler por inteiro um artigo de Emily Adlam, retiro a última frase. Ela defende que são as lembranças do agente que definem a direção dele, e que a exigência de nunca haver contradições proíbe agir sobre esse lado. Nessa posição, os registros têm um papel próprio, que não se reduz ao aumento da desordem. Não é exatamente a pergunta original, que falava da quantidade de registros, mas é motivo para mantê-la aberta. Ver Estudo 06, seção 4.5.
 5. **O "agora" não precisa ser explicado pela hipótese.** Se Hartle estiver certo, ele é uma característica de quem observa, não do universo.
 
 ## 8. Fontes
@@ -170,5 +172,5 @@ Conferidas em 27/11/2026 em bases bibliográficas e páginas de editoras. A vers
 - **Seções 4.1 e 4.2:** ilustram ideias estabelecidas na literatura. São as partes mais seguras.
 - **Seção 4.3:** a montagem é minha. A ligação com as "cápsulas do tempo" de Barbour é uma leitura minha a partir do resumo do artigo dele.
 - **Seção 4.4:** o robô e o exemplo do sapo são de Hartle, que os apresenta como especulação. O cálculo do acerto é meu e só quantifica a ideia.
-- **Seção 7, item 4:** é uma avaliação minha. Vale confirmar com um físico antes de abandonar a pergunta.
+- **Seção 7, item 4:** era uma avaliação minha, e já foi revista uma vez, depois da leitura de um artigo no Estudo 06. Continua valendo a recomendação de ouvir um físico.
 - **Literatura:** os artigos existem e dizem o que relatei. De alguns deles (Hartle, Mlodinow e Brun, Bennett, a réplica de Maccone e o verbete da enciclopédia), uma busca automatizada leu o texto completo; dos demais, só o resumo.

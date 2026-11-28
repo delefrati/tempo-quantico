@@ -179,6 +179,7 @@ Maccone [11] propôs, em chave quântica, que processos com diminuição de entr
 - A orientação não decorre do estado estacionário nem da lei. H precisa de uma condição de contorno assimétrica como ingrediente adicional.
 - Fronteiras simétricas e restritivas levam a dinâmica trivial (seção 3.1), em linha com o Estudo 04.
 - A proposição H6 do documento-base perguntava se a estrutura de registros explica diferenças de influência causal além das medidas entrópicas. Nos modelos estudados, a orientação dos registros e a assimetria entre predição e retrodição têm a mesma origem, a fronteira em estado padrão; a redundância não aparece como fator independente. Isso não é uma demonstração geral.
+- **Revisão (Estudo 06).** A leitura integral de Adlam (referência [19] do Estudo 06) mostra uma posição em que as memórias definem a orientação do agente e a assimetria de influência decorre de uma exigência de consistência, e não primariamente da termodinâmica. Isso dá aos registros um papel não redutível a medidas entrópicas, e a conclusão acima deve ser lida como restrita aos modelos deste estudo. H6 permanece em aberto.
 
 ## 5. Métodos numéricos e verificação
 

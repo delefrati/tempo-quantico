@@ -110,6 +110,7 @@ O Estudo 06 (pasta estudo_06) examinou isso a fundo:
 - Os casos que dariam prova incontestável ninguém sabe se existem na natureza.
 - A ordem volta a ser definida quando deixa registro.
 - Toda a literatura examinada mantém a ordem dentro de cada laboratório e só dispensa a ordem entre laboratórios. A versão forte da hipótese vai além do que existe.
+- O texto mais próximo da hipótese que encontramos é um artigo de Emily Adlam (2023), lido por inteiro. Ele defende um universo que existe fora do tempo, feito de processos ligados entre si, em que a ausência de contradições é o princípio básico e a direção de causa e efeito depende de como o observador está orientado. A principal diferença é que ela exclui mundos que se ramificam.
 
 ## 4. Resumo em três caixas
 

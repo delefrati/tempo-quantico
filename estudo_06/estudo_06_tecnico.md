@@ -6,7 +6,7 @@
 
 ## Resumo
 
-Examina-se em que sentido a ordem causal pode não ser fundamental na mecânica quântica. Distinguem-se a orientação causal (assimetria entre causa e efeito) e a ordem causal (relação de precedência entre eventos). Quatro resultados são obtidos em modelos mínimos, cada um por dois métodos independentes. (i) No interruptor quântico [2], a probabilidade do resultado "+" do controle é ‖{A, B}ψ‖²/4, o que permite decidir entre comutação e anticomutação com um uso de cada operação (2000 pares aleatórios em dimensão 4, sem erro); com o controle sem coerência, a probabilidade é 1/2. (ii) No jogo causal de Oreshkov, Costa e Brukner [1], a enumeração de 8192 estratégias determinísticas com ordem fixa dá sucesso máximo de 3/4, e a matriz de processo dos autores dá (2 + √2)/4 ≈ 0,8536; essa matriz produz probabilidades normalizadas para 500 pares de operações locais aleatórias, ao contrário de um laço causal fechado. (iii) Um ambiente que registra a ordem com distinguibilidade D reduz o sucesso da tarefa do interruptor a [1 + (1 − D²)^{1/2}]/2. (iv) No modelo reversível do Estudo 05, uma intervenção altera apenas o lado oposto à fronteira mantida fixa. A literatura consultada indica que os processos fisicamente realizáveis conhecidos não violam desigualdades causais, que a realizabilidade dos que violam é uma questão aberta e que a interpretação dos experimentos com o interruptor é disputada. Os arcabouços examinados dispensam a ordem global e pressupõem a ordem local.
+Examina-se em que sentido a ordem causal pode não ser fundamental na mecânica quântica. Distinguem-se a orientação causal (assimetria entre causa e efeito) e a ordem causal (relação de precedência entre eventos). Cinco resultados são obtidos em modelos mínimos, cada um por dois métodos independentes. (i) No interruptor quântico [2], a probabilidade do resultado "+" do controle é ‖{A, B}ψ‖²/4, o que permite decidir entre comutação e anticomutação com um uso de cada operação (2000 pares aleatórios em dimensão 4, sem erro); com o controle sem coerência, a probabilidade é 1/2. (ii) No jogo causal de Oreshkov, Costa e Brukner [1], a enumeração de 8192 estratégias determinísticas com ordem fixa dá sucesso máximo de 3/4, e a matriz de processo dos autores dá (2 + √2)/4 ≈ 0,8536; essa matriz produz probabilidades normalizadas para 500 pares de operações locais aleatórias, ao contrário de um laço causal fechado. (iii) Um ambiente que registra a ordem com distinguibilidade D reduz o sucesso da tarefa do interruptor a [1 + (1 − D²)^{1/2}]/2. (iv) No modelo reversível do Estudo 05, uma intervenção altera apenas o lado oposto à fronteira mantida fixa. (v) No mesmo modelo, uma ação condicionada a um registro tem sempre exatamente uma história consistente quando recai sobre um instante posterior, e um número de histórias igual ao de pontos fixos da regra de decisão (0, 1 ou 2) quando recai sobre o evento registrado, o que reproduz o argumento do laço de Adlam [19], lido na íntegra. A literatura consultada indica que os processos fisicamente realizáveis conhecidos não violam desigualdades causais, que a realizabilidade dos que violam é uma questão aberta e que a interpretação dos experimentos com o interruptor é disputada. Os arcabouços examinados dispensam a ordem global e pressupõem a ordem local.
 
 ## 1. Questão e escopo
 
@@ -122,6 +122,19 @@ Modelo da seção 3.1 do Estudo 05 (N = 8, p = 0,2), nos ensembles 𝓕 (memóri
 
 O resultado é determinístico e decorre de a perturbação se propagar por XOR. Seu conteúdo está na definição de intervenção: o que se mantém fixo é a fronteira em estado padrão, e os efeitos ficam do lado oposto, o mesmo lado de que o observador não tem registros (Estudo 05). O modelo não é de granulação grossa e por isso não reproduz a estrutura do argumento de Ismael [17], em que a assimetria "emerges only under the macroscopic coarse-graining".
 
+### 3.5 Teste do argumento do laço
+
+No ensemble 𝓕 da seção 3.4, um agente lê em t₄ a célula m₃, registro de S₃, e impõe a S, num passo-alvo, o valor g(m₃), para as quatro funções g de um bit. Para cada uma das 256 histórias de acaso conta-se o número de valores impostos v ∈ {0, 1} consistentes com v = g(m₃), com m₃ calculado na história em que v foi imposto. Ver fig5_laco_de_adlam.png.
+
+| g | Alvo t₅ | Alvo t₃ | Pontos fixos de g |
+|---|---|---|---|
+| Identidade | 1 | 2 | 2 |
+| Negação | 1 | 0 | 0 |
+| Constante 0 | 1 | 1 | 1 |
+| Constante 1 | 1 | 1 | 1 |
+
+Os valores são os mesmos em todas as histórias de acaso. Com o alvo posterior à decisão, m₃ não depende de v e há sempre exatamente uma história. Com o alvo no evento registrado, m₃ = v, e as histórias consistentes são os pontos fixos de g: nenhuma para a negação (contradição) e duas para a identidade (subdeterminação). É a versão, neste modelo, do ciclo da figura 1 de [19]. A contagem de pontos fixos é o análogo clássico do valor |Tr(U_A U_B)|² do laço da seção 3.2: 0 para a negação e 2² para a identidade.
+
 ## 4. Discussão
 
 ### 4.1 Realizável e violador
@@ -153,15 +166,33 @@ Em todos os arcabouços de ordem indefinida examinados, a ordem local entre entr
 ### 4.4 Orientação causal
 
 - **Ismael [17]:** com um gradiente termodinâmico e a concepção intervencionista, as vias causais "will propagate influence into the future, but not into the past", porque o macroestado presente, na presença de uma condição de contorno de baixa entropia, "will screen off probabilistic correlations to the past".
-- **Adlam [19]:** "the temporal asymmetry of influence is not merely the result of thermodynamics: it is a consequence of the fact that the modal structure of the universe must admit only processes that cannot give rise to contradictions". O argumento usa o formalismo de matrizes de processo e uma exigência de encadeamento consistente.
+- **Adlam [19]:** "the temporal asymmetry of influence is not merely the result of thermodynamics: it is a consequence of the fact that the modal structure of the universe must admit only processes that cannot give rise to contradictions".
 
-A seção 3.4 ilustra uma versão sem granulação da primeira posição. A seção 3.2 ilustra a noção de consistência usada na segunda. Nenhuma das duas decide a questão.
+**O argumento de [19], a partir do texto integral.**
+
+1. **Alvo.** A explicação de Albert, Kutach e Loewer, em que a assimetria decorre de haver "a far wider variety of what you might call causal handles on the future" (Albert, citado em [19]). Como o gradiente termodinâmico é estatístico, essa explicação "seems to suggest that we should be able to influence the past at least a little".
+2. **Laço.** Com um processo orientado para o futuro e outro orientado para o passado, compõe-se um ciclo com uma função g sem ponto fixo, e uma variável teria dois valores num mesmo ponto do espaço-tempo. "If contradictions of this kind are indeed logically and/or physically impossible, their absence cannot be a statistical matter".
+3. **Quadro.** Universo-bloco com no máximo um valor por variável em cada ponto; "we will exclude branching worlds from consideration". A exclusão é estipulada, sem justificativa no texto. Exclui-se também que o valor de uma variável num ponto difira de um observador para outro. A estrutura modal não pode gerar contradições. A autora aproxima a exigência do princípio de autoconsistência de Novikov, aplicado às possibilidades e não só aos eventos.
+4. **Três interditos temporais.** (1) A estrutura modal não admite processos que possam gerar contradições; (2) admite, mas "arranges accidents or interferes with free choice"; (3) o universo se ramifica. O terceiro é descartado por hipótese, e o primeiro é adotado com justificativa declaradamente empírica.
+5. **Formalismo.** Matrizes e funções de processo [20] caracterizam os processos compatíveis com livre escolha local e ausência de contradições. "Thus far, all processes known to be realized in nature (without postselection) are causal." Daí o encadeamento consistente: "the output of a signaling process that is oriented forward in time can only be used as input to other signaling processes that are also oriented forward in time". O grafo de processos resulta acíclico.
+6. **Agência.** Uma decisão é um processo sinalizador com memórias na entrada e ação na saída. O agente toma por passado a direção de que tem memórias, e a saída só pode alimentar processos de mesma orientação. "The asymmetry comes solely from the fact that the agent has a perspective defined by the fact that they have memories of one temporal direction and not the other".
+7. **Papel da termodinâmica.** Sobre a existência de um agente com memórias, "it seems likely those questions must be answered by appeal to thermodynamics". Dada essa existência, "it is not thermodynamics that is primarily responsible for the fact that they find themselves unable to access the past".
+8. **Ausência de direção objetiva.** A descrição pode ser invertida globalmente, e "differently oriented agents or devices will be subject to different temporal asymmetries".
+9. **Processos não sinalizadores.** Correlações de Bell não precisam obedecer ao encadeamento; a ausência de sinalização é lida como condição para evitar contradições.
+10. **Retrocausalidade.** Distingue a dinâmica, com evoluções direta e reversa independentes, que violaria o encadeamento, da "all-at-once", em que as leis se aplicam à história inteira [21] e que "does not lead to these kinds of paradoxes".
+11. **Metafísica.** Propõe um grafo de processos que existe "eternally and atemporally, just like the block universe".
+12. **Processos não causais.** A condição é suficiente, não necessária. "At present, there is no known way of creating noncausal processes using either classical or quantum mechanics." Sugere buscar "a theory that allows all possible process matrices and then show that only the causal processes survive in some appropriate limit"; nesse caso seria possível "acessar" o passado, mas não "mudá-lo".
+
+**Avaliação.** É um argumento filosófico com premissas explícitas (universo-bloco, univocidade, livre escolha local, exclusão de ramificação) e uma premissa empírica (o interdito 1). Não é uma demonstração. A seção 3.4 ilustra a explicação por fronteira, e a seção 3.5, o argumento do laço. No modelo, as duas descrições coexistem: a fronteira fixa a orientação dos registros, e a consistência proíbe agir sobre o lado registrado. O modelo não decide se a segunda é redutível à primeira.
 
 ### 4.5 Implicações para a hipótese do projeto
 
 - A versão forte de H coincide com a pergunta de abertura de [1]: "where does causal order come from, and is it a necessary property of nature?".
 - A literatura sustenta ordem global indefinida com ordem local pressuposta. A ausência de qualquer ordem fundamental não tem formalismo entre os examinados.
-- A noção de consistência de H tem contraparte formal: as condições de validade de uma matriz de processo. A posição de [19] é a mais próxima de derivar uma assimetria causal dessa exigência; apenas o resumo foi lido.
+- A noção de consistência de H tem contraparte formal: as condições de validade de uma matriz de processo.
+- [19] é o texto examinado mais próximo de H em conjunto: universo-bloco de processos, consistência como restrição sobre a estrutura modal e causalidade perspectival. Há três diferenças. Primeira: [19] exclui ramificação por estipulação, e o argumento depende disso, pois a ramificação é o interdito 3. A versão de H em que as histórias são alternativas das quais uma se realiza satisfaz a premissa; a versão em que todas existem como ramos fica fora do alcance do argumento. Segunda: em [19] a consistência restringe os processos disponíveis (interdito 1) e não elimina histórias; a formulação original de H e a condição final como lei do Estudo 04 correspondem, respectivamente, aos interditos 3 e 2, correspondência proposta por esta análise. Terceira: em [19] a ordem parcial é, nos regimes conhecidos, a forma que a consistência assume, e não algo emergente.
+- A retrocausalidade que [19] considera livre de paradoxos é a do tipo all-at-once, que corresponde à versão mínima de H.
+- Em [19], a orientação do agente é definida pelas memórias, e a assimetria de influência decorre do encadeamento consistente, não primariamente da termodinâmica. Isso atribui aos registros um papel próprio e leva a rever a avaliação do Estudo 05, que considerou a proposição H6 sem apoio.
 - A definição da ordem por registro (seção 3.3) é compatível com a tese, recorrente nos Estudos 03 a 05, de que registros conferem caráter definido a alternativas quânticas.
 - Não há evidência empírica de ordem causal indefinida entre eventos do espaço-tempo.
 
@@ -177,6 +208,7 @@ Código: calculos_estudo_06.py (Python 3, NumPy 2.5, Matplotlib 3.11), com semen
 | 3.2, consistência | Canais aleatórios por isometrias de Haar | Expressão \|Tr(U_A U_B)\|² para o laço |
 | 3.3 | Vetor de estado de controle, alvo e ambiente | Coerência do controle multiplicada por γ |
 | 3.4 | Enumeração das 256 histórias com a lei aplicada bit a bit | Propagação da perturbação por XOR |
+| 3.5 | Enumeração de histórias e valores impostos, com a lei aplicada bit a bit | Contagem dos pontos fixos de g |
 
 ## 6. Limitações
 
@@ -184,7 +216,7 @@ Código: calculos_estudo_06.py (Python 3, NumPy 2.5, Matplotlib 3.11), com semen
 - **Seção 3.2.** A enumeração do limite causal é restrita a estratégias clássicas determinísticas com um bit de mensagem.
 - **Seção 3.3.** Um único modelo de registro; não se demonstrou a separabilidade causal do processo reduzido além do caso D = 1.
 - **Seção 3.4.** Modelo sem granulação grossa; o resultado depende da definição de intervenção adotada.
-- **Literatura.** Campo ativo e com posições divergentes. Leram-se os textos completos de [1], [2], [3], [4], [7], [9], [15] e [16] por busca automatizada; dos demais, o resumo.
+- **Literatura.** Campo ativo e com posições divergentes. Leram-se os textos completos de [1], [2], [3], [4], [7], [9], [15] e [16] por busca automatizada; [19] foi lido diretamente, na íntegra; dos demais, o resumo. As referências [20] e [21] são citadas por meio de [19].
 - **Mesma autoria.** Cálculos feitos e conferidos pelo mesmo agente, um modelo de linguagem.
 - **Sem revisão humana.** Nenhum físico revisou este documento.
 
@@ -194,6 +226,7 @@ Código: calculos_estudo_06.py (Python 3, NumPy 2.5, Matplotlib 3.11), com semen
 - O interruptor quântico realiza uma superposição de ordens com vantagem mensurável, mas não viola desigualdades causais; não se conhece realização física de processos que as violem.
 - Um registro da ordem restaura a ordem definida, com sucesso [1 + (1 − D²)^{1/2}]/2 no modelo estudado.
 - A orientação causal pode ser descrita como consequência de uma condição de contorno, posição defendida e contestada na literatura.
+- O argumento de [19], de que a impossibilidade de agir sobre o passado decorre da exclusão de contradições e não é estatística, é reproduzível num modelo mínimo: agir sobre o evento registrado admite regras sem história consistente, e agir sobre o lado oposto nunca.
 - A hipótese de que nenhuma ordem causal é fundamental excede os formalismos disponíveis, que mantêm a ordem local.
 
 ## 8. Referências
@@ -218,4 +251,6 @@ Existência e dados bibliográficos conferidos em 27 e 28/11/2026 por busca auto
 - [16] VAN DER LUGT, T.; BARRETT, J.; CHIRIBELLA, G. Device-independent certification of indefinite causal order in the quantum switch. Nature Communications, 14, 5811, 2023. https://doi.org/10.1038/s41467-023-40162-8 — arXiv:2208.00719 (texto completo)
 - [17] ISMAEL, J. Reflections on the asymmetry of causation. Interface Focus, 13, 20220081, 2023. https://doi.org/10.1098/rsfs.2022.0081 (resumo)
 - [18] VAN RAAMSDONK, M. Building up spacetime with quantum entanglement. General Relativity and Gravitation, 42, 2323–2329, 2010. https://doi.org/10.1007/s10714-010-1034-0 — arXiv:1005.3035 (resumo)
-- [19] ADLAM, E. The Temporal Asymmetry of Influence Is Not Statistical. Philosophy of Science, 90, 855–879, 2023. https://doi.org/10.1017/psa.2023.55 — preprint em PhilSci-Archive 22138 (resumo)
+- [19] ADLAM, E. The Temporal Asymmetry of Influence Is Not Statistical. Philosophy of Science, 90, 855–879, 2023. https://doi.org/10.1017/psa.2023.55 — preprint em PhilSci-Archive 22138 (versão publicada, de acesso aberto, lida na íntegra)
+- [20] BAUMELER, Ä.; COSTA, F.; RALPH, T. C.; WOLF, S.; ZYCH, M. Reversible time travel with freedom of choice. Classical and Quantum Gravity, 36, 224002, 2019. (citado por meio de [19]; não conferido à parte)
+- [21] ADLAM, E. Two roads to retrocausality. Synthese, 200, 422, 2022. (citado por meio de [19]; não conferido à parte)

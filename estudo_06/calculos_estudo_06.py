@@ -6,6 +6,8 @@ B) Jogo causal de Oreshkov, Costa e Brukner: com ordem definida o acerto maximo 
    um processo sem ordem definida chega a (2 + raiz 2)/4.
 C) Quando a ordem deixa registro no ambiente, ela volta a ser definida.
 D) Direcao de causa e efeito: o que uma intervencao muda depende de qual fronteira fica fixa.
+E) Argumento do laco de Adlam (2023): agir sobre o lado de onde vem a lembranca pode gerar contradicao;
+   agir sobre o outro lado nunca gera.
 
 Cada resultado e obtido por dois caminhos independentes e comparado.
 """
@@ -288,3 +290,48 @@ ax[0].text(1.5, 14, "o que veio antes\nfica igual", ha="center", fontsize=9)
 ax[1].text(1.7, 80, "muda o que\nveio antes", ha="center", fontsize=9)
 ax[1].text(6.5, 14, "o que vem depois\nfica igual", ha="center", fontsize=9)
 fig.tight_layout(w_pad=2); fig.savefig(os.path.join(OUT, "fig4_direcao_da_influencia.png")); plt.close(fig)
+
+# =====================================================================================
+# E) O argumento do laco de Adlam no universo-diario
+# =====================================================================================
+# No passo 4, o agente le a pagina 3 do caderno (registro do mundo no passo 3) e, seguindo uma regra,
+# impoe um valor ao mundo num passo-alvo. Conta-se, para cada historia de acasos, quantos valores
+# impostos sao consistentes com a propria regra.
+REGRAS = [("copiar o que leu", lambda m: m), ("fazer o contrário\ndo que leu", lambda m: 1 - m),
+          ("impor sempre 0", lambda m: 0 * m), ("impor sempre 1", lambda m: 0 * m + 1)]
+def roda_com_imposicao(alvo, v):
+    est = acasos << 1
+    for k_ in range(1, N + 1):
+        est = est ^ ((est >> k_) & 1)                    # acaso
+        if k_ == alvo:
+            est = (est & ~1) | v                         # o agente impoe o valor v ao mundo
+        est = est ^ ((est & 1) << (N + k_))              # registro no caderno
+        if k_ == agora:
+            lida = (est >> (N + 3)) & 1                  # pagina 3, lida no passo 4
+    return lida
+def consistentes(alvo, regra):
+    cont = np.zeros(acasos.size, dtype=int)
+    for v in (0, 1):
+        cont += (regra(roda_com_imposicao(alvo, v)) == v)
+    return cont
+print("E) regra | historias consistentes por historia de acasos (min, max): acao sobre o passo 5 | acao sobre o passo 3")
+frente_n, tras_n = [], []
+for nome, regra in REGRAS:
+    cf, ct = consistentes(5, regra), consistentes(3, regra)
+    frente_n.append(cf.max()); tras_n.append(ct.max())
+    print(f"   {nome.replace(chr(10), ' '):28s} | ({cf.min()}, {cf.max()}) | ({ct.min()}, {ct.max()})")
+pontos_fixos = [2, 0, 1, 1]                               # numero de pontos fixos de cada regra (argumento analitico)
+print(f"E) acao sobre o passo 3 coincide com o numero de pontos fixos da regra: {tras_n == pontos_fixos}")
+
+fig, ax = plt.subplots(figsize=(8.2, 4.2))
+xs = np.arange(len(REGRAS))
+ax.bar(xs - 0.05, frente_n, width=0.08, color=CINZA, label="ação sobre o passo 5 (depois da decisão)")
+ax.bar(xs + 0.05, tras_n, width=0.08, color=AZUL, label="ação sobre o passo 3 (o fato lembrado)")
+ax.text(1 + 0.05, 0.08, "nenhuma:\ncontradição", ha="left", fontsize=9, va="bottom")
+ax.text(0 + 0.05, 2.08, "duas: a regra não decide", ha="left", fontsize=9, va="bottom")
+ax.set_xticks(xs); ax.set_xticklabels([n for n, _ in REGRAS]); ax.set_xlim(-0.5, 3.6)
+ax.set_ylim(0, 3.1); ax.set_yticks([0, 1, 2]); ax.grid(axis="x", visible=False)
+ax.set_ylabel("histórias possíveis"); ax.set_xlabel("regra seguida pelo agente ao ler o caderno")
+ax.set_title("Agir sobre o que se lembra pode gerar contradição")
+ax.legend(loc="upper right")
+fig.tight_layout(); fig.savefig(os.path.join(OUT, "fig5_laco_de_adlam.png")); plt.close(fig)

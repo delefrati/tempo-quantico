@@ -17,7 +17,7 @@ A física trata as duas de modo muito diferente.
 
 ## 2. Resposta curta
 
-- **A direção tem uma explicação candidata que não exige nada novo.** Ela viria da mesma "ponta em branco" que explica a memória (Estudo 05). Há quem conteste.
+- **A direção tem uma explicação candidata que não exige nada novo.** Ela viria da mesma "ponta em branco" que explica a memória (Estudo 05). Uma segunda explicação diz que isso não basta, e que a direção vem da exigência de nunca haver contradições (seção 4.5).
 - **A ordem pode, na matemática da física quântica, ficar indefinida, sem gerar contradições.** Um caso desses, o interruptor quântico, já foi montado em laboratório, mas os físicos discutem o que ele de fato demonstra. Os casos que dariam uma prova incontestável ninguém sabe se existem na natureza.
 - **Ninguém mostrou a ordem causal surgindo do nada.** O que existe são indícios de que a ordem definida apareça quando há registros, e também teorias em que a ordem causal é, ao contrário, o ingrediente mais básico de todos.
 
@@ -89,12 +89,43 @@ Voltei ao universo de brinquedo do Estudo 05 (um mundo que muda ao acaso, um cad
 
 Nos dois casos, os efeitos ficam do lado oposto ao da ponta em branco, que é também o lado de que não há lembranças. Para quem vive em qualquer dos dois universos, a regra é a mesma: as ações afetam o futuro e nunca o passado.
 
-Há duas posições sobre isso na literatura:
+Jenann Ismael defende essa explicação: a direção de causa e efeito vem do desnível entre ordem e desordem. Ela nota que isso só aparece quando se olha o mundo em escala grande. Emily Adlam discorda de que seja só isso, e a posição dela está na seção seguinte.
 
-- **Jenann Ismael** defende essa explicação: a direção de causa e efeito vem do desnível entre ordem e desordem. Ela nota que isso só aparece quando se olha o mundo em escala grande.
-- **Emily Adlam** discorda de que seja só isso. Para ela, a direção da influência vem de uma exigência mais básica: o universo só admite processos que não geram contradições. Ela usa justamente a matemática da seção 4.2.
+### 4.5 O argumento de Adlam: nunca se influencia o lado de onde vêm as lembranças
 
-O meu cálculo ilustra a primeira posição. Ele não decide entre as duas.
+Li o artigo de Emily Adlam inteiro, na versão publicada. O argumento dela é este:
+
+- **A explicação pela desordem é estatística, e isso é um problema.** Se não podemos mudar o passado só porque a desordem cresce, a proibição vale "na média". Com manipulação fina o bastante, deveria dar para influenciar o passado ao menos um pouco. Nenhum experimento mostrou isso até hoje.
+- **Influenciar o passado permitiria montar um laço contraditório.** Se existisse um caminho de influência para trás, bastaria ligá-lo a um caminho comum para a frente e inverter o sinal no meio. Uma mesma grandeza teria dois valores diferentes no mesmo lugar e instante.
+- **Uma contradição não pode ser só improvável. Tem de ser impossível.** Logo, a proibição não pode ser estatística.
+- **Um agente é um processo que recebe lembranças e produz ações.** O lado de onde vêm as lembranças é o que ele chama de passado. Para que nenhum laço se feche, as ações dele só podem alimentar processos orientados no mesmo sentido. Por isso ele só afeta o que, para ele, é futuro.
+- **Vista de fora, não há direção privilegiada.** Um agente orientado ao contrário teria a assimetria ao contrário. É a conclusão do parêntese do Estudo 05 (seção 4.1), com um acréscimo: além de não perceber nada invertido, esse agente também só conseguiria agir sobre o próprio futuro.
+
+Testei o argumento no universo de brinquedo. No passo 4, um agente lê no caderno como o mundo estava no passo 3 e segue uma regra para agir.
+
+![O laço de Adlam](fig5_laco_de_adlam.png)
+
+- **Agindo sobre o passo 5, depois da decisão (barras cinza):** qualquer que seja a regra, existe exatamente uma história. Nunca há problema.
+- **Agindo sobre o passo 3, o próprio fato que ele leu (barras azuis):** com a regra "fazer o contrário do que li", nenhuma história é possível. Com a regra "copiar o que li", duas histórias servem, e a regra não decide entre elas.
+
+Como o agente é livre para escolher a regra, um mundo que oferecesse esse caminho para trás admitiria contradições. A conclusão de Adlam é que caminhos assim não existem.
+
+O que ela supõe e o que ela admite:
+
+- **Supõe um universo-bloco** em que cada grandeza tem um único valor em cada ponto. Ela exclui expressamente mundos que se ramificam. O artigo não justifica essa exclusão: é uma premissa de partida.
+- **Supõe que os agentes são livres** para combinar como quiserem os processos disponíveis.
+- **Admite que a desordem crescente provavelmente explica por que existem seres com memória.** O que ela nega é que seja a desordem que os impede de agir sobre o passado.
+- **Diz que a base final do argumento é empírica:** é assim que os processos conhecidos se comportam.
+
+Ela também distingue três maneiras de um universo evitar contradições:
+
+1. As leis simplesmente não oferecem processos capazes de fechar um laço contraditório.
+2. As leis permitiriam o laço, mas o universo arranja coincidências, ou interfere nas escolhas, para que a contradição nunca se complete.
+3. A contradição "acontece", mas o universo se ramifica, e os valores em conflito ficam em ramos diferentes.
+
+Adlam defende a primeira e diz que é a que o nosso mundo parece seguir. A sua ideia original, de histórias contraditórias sendo eliminadas, parece-se mais com a segunda e com a terceira. A segunda é o que o Estudo 04 examinou como "condição final imposta por lei", e lá o preço eram desvios da física comum. Essa correspondência é leitura minha.
+
+As seções 4.4 e 4.5 não se excluem. No universo de brinquedo, a ponta em branco decide de que lado ficam as lembranças, e a exigência de consistência proíbe agir sobre esse lado.
 
 ## 5. O que os experimentos mostram, e o que não mostram
 
@@ -114,6 +145,7 @@ A literatura que conferi tem posições opostas:
 - **A ordem seria o ingrediente mais fundamental de todos.** Na teoria dos conjuntos causais, proposta em 1987, o espaço e o tempo são, na menor escala, um conjunto de pontos ligados apenas por relações de "antes e depois". Aqui é o espaço-tempo que surge da ordem causal. É o contrário da sua hipótese.
 - **O espaço-tempo surgiria do emaranhamento.** Mark Van Raamsdonk argumenta que regiões do espaço-tempo se mantêm ligadas por causa do emaranhamento entre elas. É uma ideia influente, apresentada por ele como ensaio.
 - **Seria preciso uma estrutura nova.** Lucien Hardy propôs um arcabouço para teorias em que a estrutura causal não é fixa, como passo para unir a física quântica e a gravidade.
+- **A ordem definida sobreviveria num limite.** Adlam sugere procurar uma teoria da gravidade quântica que admita todos os processos livres de contradição, com ou sem ordem definida, e depois mostrar que só os de ordem definida sobrevivem no regime que conhecemos. É a formulação mais concreta que encontrei da versão forte da sua hipótese. Ela acrescenta que, num regime assim, talvez fosse possível "acessar" o passado, isto é, fazer observações incompatíveis com uma ordem única, mas nunca "mudá-lo".
 
 Todos os arcabouços com ordem indefinida que encontrei mantêm uma ordem dentro de cada laboratório: primeiro o sistema entra, depois sai. O que eles dispensam é a ordem global, entre laboratórios. Nenhum faz a ordem surgir do zero.
 
@@ -137,10 +169,17 @@ Todos os arcabouços com ordem indefinida que encontrei mantêm uma ordem dentro
 
 1. **A versão forte é uma pergunta de pesquisa legítima.** O artigo de 2012 abre perguntando de onde vem a ordem causal e se ela é uma propriedade necessária da natureza. É a sua pergunta.
 2. **O que a literatura dispensa é a ordem global, não toda a ordem.** Dentro de cada laboratório, a ordem continua pressuposta. A versão forte, tal como você a formulou, vai além do que existe.
-3. **A sua "consistência" tem um correspondente exato.** Os processos válidos são precisamente as ligações sem ordem definida que nunca geram contradição. E há uma autora, Adlam, que defende que a direção da influência vem dessa exigência. É o ponto da literatura mais próximo do nome da sua hipótese.
-4. **Os registros voltaram a aparecer.** A ordem fica definida quando deixa registro. Isso dá uma forma concreta à ideia de que a ordem que vemos surge de algo quântico.
-5. **Não há evidência de ordem indefinida na natureza, fora de arranjos de laboratório cuja interpretação se discute.** O teste decisivo depende da gravidade em regime quântico, que está fora de alcance.
-6. **A parte da direção já estava encaminhada.** Ela depende da ponta em branco, o ingrediente extra que o Estudo 05 identificou.
+3. **A sua "consistência" tem um correspondente exato.** Os processos válidos são precisamente as ligações sem ordem definida que nunca geram contradição.
+4. **O artigo de Adlam é o texto mais próximo da sua hipótese que encontrei.** Lido por inteiro, ele defende três coisas que estão na hipótese: um universo que existe por inteiro e fora do tempo, feito de processos ligados entre si; a ausência de contradições como princípio básico; e a direção de causa e efeito como algo que depende de como o observador está orientado. As diferenças são estas:
+   - **Ramificação.** Ela exclui mundos que se ramificam. É uma premissa que o artigo não justifica, e o argumento depende dela: se os valores em conflito puderem ficar em ramos diferentes, não há contradição a evitar. O artigo não mostra que a ramificação está errada. Mostra o que se segue quando há uma única história. O alcance disso para a sua hipótese depende do sentido de "múltiplas histórias":
+     - **Histórias como possibilidades na conta, das quais uma é a real.** A premissa dela vale, e o argumento se aplica. É o caso da versão mínima, que não afirma que toda história exista de verdade.
+     - **Histórias que existem todas de verdade, como ramos.** O argumento não se aplica, e a impossibilidade de agir sobre o passado precisaria de outra explicação. É o tema do Estudo 07.
+   - **Como a consistência atua.** Para ela, a consistência não elimina histórias. As leis é que nunca oferecem o que geraria a contradição.
+   - **A ordem.** Nos regimes que conhecemos, a ordem dos acontecimentos não surge do nada: ela é a forma que a consistência assume. Só na gravidade quântica ela admite que a ordem possa ficar indefinida.
+5. **A "influência do futuro" tem duas versões, e só uma sobrevive.** Adlam separa a versão "dinâmica", com um estado que evolui do futuro para o passado, da versão "de uma vez só", em que as leis se aplicam à história inteira e passado e futuro se condicionam mutuamente. Para ela, a primeira leva a paradoxos e a segunda não. A sua hipótese é do segundo tipo.
+6. **Os registros voltaram a aparecer, duas vezes.** A ordem fica definida quando deixa registro (seção 4.3). E, para Adlam, são as lembranças do agente que definem a direção dele. Isso me fez rever uma avaliação do Estudo 05, que tinha dado por encerrada a pergunta sobre o papel dos registros na direção causal.
+7. **Não há evidência de ordem indefinida na natureza, fora de arranjos de laboratório cuja interpretação se discute.** O teste decisivo depende da gravidade em regime quântico, que está fora de alcance.
+8. **A direção tem duas explicações candidatas, que podem ser complementares.** A ponta em branco (Estudo 05) explicaria por que existem seres com memória e de que lado ficam as lembranças. A exigência de consistência explicaria por que agir sobre esse lado é impossível, e não só improvável.
 
 ## 9. Fontes
 
@@ -162,7 +201,7 @@ Conferidas em 27 e 28/11/2026 em bases bibliográficas e páginas de editoras. A
 - Van Raamsdonk, M. "Building up spacetime with quantum entanglement". General Relativity and Gravitation 42, 2323 (2010). https://arxiv.org/abs/1005.3035
 - Hardy, L. "Towards quantum gravity: a framework for probabilistic theories with non-fixed causal structure". Journal of Physics A 40, 3081 (2007). https://arxiv.org/abs/gr-qc/0608043
 - Ismael, J. "Reflections on the asymmetry of causation". Interface Focus 13, 20220081 (2023). https://doi.org/10.1098/rsfs.2022.0081
-- Adlam, E. "The Temporal Asymmetry of Influence Is Not Statistical". Philosophy of Science 90, 855 (2023). https://doi.org/10.1017/psa.2023.55
+- Adlam, E. "The Temporal Asymmetry of Influence Is Not Statistical". Philosophy of Science 90, 855 (2023). https://doi.org/10.1017/psa.2023.55. Acesso aberto. Lido na íntegra.
 - Para leitura sem matemática, em inglês: Wolchover, N. "Quantum Mischief Rewrites the Laws of Cause and Effect". Quanta Magazine, 11 de março de 2021. https://www.quantamagazine.org/quantum-mischief-rewrites-the-laws-of-cause-and-effect-20210311/. Não encontrei tradução para o português.
 
 ## 10. Quanto confiar
@@ -171,5 +210,6 @@ Conferidas em 27 e 28/11/2026 em bases bibliográficas e páginas de editoras. A
 - **Seções 4.1 e 4.2:** reproduzem resultados publicados. São as partes mais seguras. O teto de 92,9% para ordem fixa é dos autores do experimento e vale para o conjunto de operações que eles usaram; não o recalculei.
 - **Seção 4.3:** a montagem com o ambiente é minha. A ligação com a sugestão dos autores de 2012 é uma leitura minha.
 - **Seção 4.4:** o universo de brinquedo ilustra uma das duas posições do debate e não o resolve.
-- **Seções 5 e 6:** resumem a literatura a partir dos resumos e, em oito artigos, do texto completo consultado por busca automatizada. É um campo ativo e com discordâncias. São as partes em que mais vale ouvir um físico.
-- **Seção 8, item 3:** a aproximação entre a sua ideia de consistência e a de Adlam é uma leitura minha a partir do resumo do artigo dela.
+- **Seção 4.5:** li o artigo de Adlam inteiro. É um artigo de filosofia da física: apresenta um argumento, não uma demonstração, e a própria autora diz que a base final é empírica. O teste no universo de brinquedo é meu e só ilustra o argumento.
+- **Seções 5 e 6:** resumem a literatura a partir dos resumos e, em oito artigos, do texto completo consultado por busca automatizada. O de Adlam eu li diretamente. É um campo ativo e com discordâncias. São as partes em que mais vale ouvir um físico.
+- **Seção 8, itens 4 e 5:** a comparação entre o artigo de Adlam e a sua hipótese é leitura minha, assim como a correspondência entre as três maneiras de evitar contradições e as suas ideias.
