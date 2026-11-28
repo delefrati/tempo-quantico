@@ -84,6 +84,13 @@ O Estudo 04 (pasta estudo_04) examinou isso a fundo:
 
 As leis básicas da física funcionam quase igual para frente e para trás. A diferença entre passado e futuro (lembramos do passado, ovos quebram e não se desquebram) é atribuída ao fato de o universo ter começado num estado de altíssima ordem, e desde então a desordem aumenta. Essa explicação é a dominante, mas ainda é debatida.
 
+O Estudo 05 (pasta estudo_05) mostrou o mecanismo num universo de brinquedo:
+
+- Com leis iguais nos dois sentidos, as lembranças ficam do lado em que o "caderno de anotações" estava em branco. Trocando o lado em branco, o passado e o futuro trocam de papel.
+- Lembrar gasta páginas em branco. É isso que liga a memória à direção do tempo.
+- Num universo parado, cada instante traz as próprias lembranças, e por isso cada um parece ser "o presente".
+- O "agora" seria uma característica de quem observa, não do universo: seres que usam informação agem com base no dado mais recente.
+
 ### 3.7 Histórias contraditórias precisam ser destruídas?
 
 **Resposta curta: a pergunta quase não se aplica.**
@@ -132,6 +139,7 @@ Há pesquisas sérias sobre situações quânticas em que a ordem de dois evento
 - Os experimentos de "fenda dupla no tempo" (3.1) foram conferidos nas fontes no Estudo 01 (pasta estudo_01).
 - O modelo de Page e Wootters (3.4) foi recalculado e suas fontes conferidas no Estudo 03 (pasta estudo_03).
 - As seções 3.2 e 3.5 foram recalculadas e suas fontes conferidas no Estudo 04 (pasta estudo_04).
+- A seção 3.6 foi ilustrada com cálculos e suas fontes conferidas no Estudo 05 (pasta estudo_05).
 - Se algo aqui parecer estranho ou importante demais, vale perguntar a uma pessoa da área.
 
 ## 7. Próximos passos
@@ -142,7 +150,7 @@ Estudos, um por vez, cada um num documento curto como este:
 2. "Todas as histórias" é diferente de "instante a instante"? **Feito**, como seção 3 do Estudo 04.
 3. Como o tempo pode surgir num universo parado? **Feito** (pasta estudo_03).
 4. Como condições no futuro entram na física sem mandar mensagens ao passado? **Feito** (pasta estudo_04).
-5. Por que sentimos um presente e só lembramos do passado?
+5. Por que sentimos um presente e só lembramos do passado? **Feito** (pasta estudo_05).
 6. Como causa e efeito poderiam surgir de algo mais profundo?
 7. O que propõem os "muitos mundos retrocausais"?
 8. O que sobrou da hipótese inicial?
