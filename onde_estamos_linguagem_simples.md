@@ -1,6 +1,6 @@
 # Tempo quântico: onde estamos, em linguagem simples
 
-27 de novembro de 2026, atualizado em 28 de novembro. Este é o documento principal do projeto para leitura. A versão técnica (hipotese_consistencia_quantica_v0.4.md) fica guardada como referência e não precisa ser lida.
+27 de novembro de 2026, atualizado em 28 de novembro com o fecho dos oito estudos. Este é o documento principal do projeto para leitura. A versão técnica (hipotese_consistencia_quantica_v0.4.md) fica guardada como referência e não precisa ser lida.
 
 ## 1. A pergunta
 
@@ -146,11 +146,15 @@ O Estudo 06 (pasta estudo_06) examinou isso a fundo:
 
 ## 5. O que isso significa para a sua ideia
 
-- A parte mais sólida da sua intuição já é uma visão respeitada na física: o universo como um todo de histórias, sem presente privilegiado.
-- A parte mais ousada (causalidade não fundamental) é uma pergunta legítima, que pesquisadores estudam, mas que ninguém ainda sabe responder.
-- A forma "todas as histórias existem" da sua ideia já foi publicada por outros (Estudo 07). É uma interpretação, e o custo dela é explicar o que significa chance.
-- Duas ideias iniciais foram abandonadas por falta de apoio.
-- Nada do que encontramos é uma descoberta nova. O ganho foi localizar a sua pergunta no mapa do que já se sabe.
+O Estudo 08 (pasta estudo_08) juntou os resultados dos sete estudos anteriores.
+
+- **A versão mínima ficou de pé, como física já conhecida.** Um universo descrito por histórias inteiras, sem instante privilegiado, com o tempo percebido de dentro, é uma maneira legítima de ler a física atual. Ela dá as mesmas previsões da maneira comum, e por isso é um modo de ver, e não uma teoria nova.
+- **A versão forte continua sendo uma pergunta.** Em tudo o que examinamos, a ordem dos acontecimentos entra pronta. Ninguém mostrou essa ordem surgindo de algo mais profundo.
+- **A ideia precisou de dois ingredientes que não estavam nela.** Um é a "ponta em branco", o começo ordenado do universo, de onde vem a direção do tempo. O outro são os registros, que tornam definidos as histórias, o passado e a ordem dos acontecimentos.
+- **O que emerge e o que não emerge.** Num modelo que reúne tudo, a passagem do tempo, a memória e a direção das ações aparecem sozinhas. A ordem dos instantes e a ponta em branco não aparecem: precisam ser postas.
+- **A forma "todas as histórias existem" já foi publicada por outros** (Estudo 07). É uma interpretação, e o custo dela é explicar o que significa chance.
+- **Duas ideias iniciais foram abandonadas** por falta de apoio.
+- **Nada do que encontramos é uma descoberta nova.** O ganho foi localizar a sua pergunta no mapa do que já se sabe. As duas partes mais ousadas da ideia coincidem com perguntas que pesquisadores ainda fazem.
 
 ## 6. Quanto confiar neste documento
 
@@ -162,11 +166,12 @@ O Estudo 06 (pasta estudo_06) examinou isso a fundo:
 - A seção 3.6 foi ilustrada com cálculos e suas fontes conferidas no Estudo 05 (pasta estudo_05).
 - A seção 3.8 foi ilustrada com cálculos e suas fontes conferidas no Estudo 06 (pasta estudo_06).
 - A leitura em que todas as histórias existem (3.2) foi examinada no Estudo 07 (pasta estudo_07), com os dois artigos centrais lidos por inteiro.
+- A seção 5 resume o Estudo 08 (pasta estudo_08), que conferiu num único modelo se os resultados anteriores se encaixam.
 - Se algo aqui parecer estranho ou importante demais, vale perguntar a uma pessoa da área.
 
-## 7. Próximos passos
+## 7. Os estudos
 
-Estudos, um por vez, cada um num documento curto como este:
+Os oito estudos previstos estão feitos. Cada um tem uma versão simples e uma versão técnica:
 
 1. O que significa incerteza no tempo? **Feito** (pasta estudo_01).
 2. "Todas as histórias" é diferente de "instante a instante"? **Feito**, como seção 3 do Estudo 04.
@@ -175,9 +180,9 @@ Estudos, um por vez, cada um num documento curto como este:
 5. Por que sentimos um presente e só lembramos do passado? **Feito** (pasta estudo_05).
 6. Como causa e efeito poderiam surgir de algo mais profundo? **Feito** (pasta estudo_06).
 7. O que propõem os "muitos mundos retrocausais"? **Feito** (pasta estudo_07).
-8. O que sobrou da hipótese inicial?
+8. O que sobrou da hipótese inicial? **Feito** (pasta estudo_08).
 
-Leitura sugerida em paralelo: Carlo Rovelli, *A ordem do tempo*.
+Para continuar: a seção 10 do Estudo 08 traz leituras em português e perguntas para levar a uma pessoa da área. A primeira leitura sugerida continua sendo Carlo Rovelli, *A ordem do tempo*.
 
 ## Pequeno glossário
 
