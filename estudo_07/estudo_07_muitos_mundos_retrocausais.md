@@ -53,7 +53,7 @@ O modelo de Ridley é do segundo tipo. Os próprios autores notam que, nesse sen
 
 ## 4. O que os cálculos mostraram
 
-Cada resultado foi obtido por dois caminhos independentes, que coincidiram. O código está em calculos_estudo_07.py.
+Cada resultado foi obtido por dois caminhos diferentes, que coincidiram. O código está em calculos_estudo_07.py.
 
 ### 4.1 A regra das chances como uma ida e volta
 
@@ -215,7 +215,7 @@ Conferidas em 28/11/2026 em bases bibliográficas, no arXiv e em páginas de edi
 
 ## 10. Quanto confiar
 
-- **Cálculos:** cada um foi feito por dois caminhos independentes, que coincidiram. Quem conferiu fui eu, e nenhuma pessoa da área revisou.
+- **Cálculos:** cada um foi feito por dois caminhos diferentes, que coincidiram. Isso pega erro de programação, mas não erro na montagem do modelo: os dois caminhos partem do mesmo modelo, e fui eu que fiz ambos. Nenhuma pessoa da área revisou.
 - **Seções 4.1, 4.2 e 4.5:** reproduzem resultados dos artigos. São as partes mais seguras.
 - **Seção 4.4:** os quatro pesos e as quatro maneiras de reparti-los seguem as fórmulas de Ridley, com números escolhidos por mim. A comparação das estatísticas do passado é minha, assim como a conclusão tirada dela.
 - **Seção 4.3:** o cálculo e a aproximação com os registros são meus.

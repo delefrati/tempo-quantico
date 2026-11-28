@@ -201,6 +201,7 @@ Nenhuma foi observada.
 - **Estudo 06.** Uma premissa sobre o artigo de Chiribella (2012) e o postulado de purificação estava parcialmente errada e foi corrigida antes da redação. O limite de ordem fixa de 0,9288 não equivale ao valor de 50% da ordem sorteada, e a legenda do gráfico foi ajustada. Duas citações inexatas foram corrigidas.
 - **Estudo 05, referência.** A réplica de Maccone existe apenas como preprint.
 - **Estudo 07.** O primeiro cálculo da montagem de Maudlin usava uma variante simplificada, diferente da do artigo. Foi substituído pela montagem de Ridley e Adlam antes da redação.
+- **Versões simples, após a revisão do ChatGPT (revisao_chatgpt_pos_estudo_08.md).** Quatro formulações diziam mais do que os cálculos sustentam e foram corrigidas: "a passagem do tempo aparece sozinha" (o modelo recupera a evolução condicionada à leitura do relógio, não a experiência de passagem); "uma história só existe como fato quando deixa registro" (registros ortogonais são condição suficiente no modelo, não necessária em geral, e o resultado não é ontológico); "a ordem volta a ser definida quando deixa registro" (o registro suprime a coerência entre as ordens, sem selecionar uma); e "dois caminhos independentes" nas versões simples dos Estudos 01 e 03 a 08 (são duas implementações sobre o mesmo modelo, do mesmo autor). Nos textos técnicos, "métodos independentes" deve ser lido nesse sentido.
 
 ## 9. Métodos numéricos e verificação
 

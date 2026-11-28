@@ -31,7 +31,7 @@ Neste estudo, o estado pronto aparece como um caderno de anotações em branco.
 
 ## 4. O que os cálculos mostraram
 
-Cada resultado foi obtido por dois caminhos independentes, que coincidiram. O código está em calculos_estudo_05.py.
+Cada resultado foi obtido por dois caminhos diferentes, que coincidiram. O código está em calculos_estudo_05.py.
 
 ### 4.1 O caderno informa sobre o lado em que estava em branco
 
@@ -167,7 +167,7 @@ Conferidas em 27/11/2026 em bases bibliográficas e páginas de editoras. A vers
 
 ## 9. Quanto confiar
 
-- **Cálculos:** cada um foi feito por dois caminhos independentes, que coincidiram. Quem conferiu fui eu, e nenhuma pessoa da área revisou.
+- **Cálculos:** cada um foi feito por dois caminhos diferentes, que coincidiram. Isso pega erro de programação, mas não erro na montagem do modelo: os dois caminhos partem do mesmo modelo, e fui eu que fiz ambos. Nenhuma pessoa da área revisou.
 - **Os universos de brinquedo são simples de propósito:** um mundo de uma só variável e um caderno. Eles mostram a lógica do argumento, não que o universo real funcione assim.
 - **Seções 4.1 e 4.2:** ilustram ideias estabelecidas na literatura. São as partes mais seguras.
 - **Seção 4.3:** a montagem é minha. A ligação com as "cápsulas do tempo" de Barbour é uma leitura minha a partir do resumo do artigo dele.

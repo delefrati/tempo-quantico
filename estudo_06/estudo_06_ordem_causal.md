@@ -29,7 +29,7 @@ Agora troque a moeda por um objeto quântico, que pode estar em superposição d
 
 ## 4. O que os cálculos mostraram
 
-Cada resultado foi obtido por dois caminhos independentes, que coincidiram. O código está em calculos_estudo_06.py.
+Cada resultado foi obtido por dois caminhos diferentes, que coincidiram. O código está em calculos_estudo_06.py.
 
 ### 4.1 As duas ordens interferem entre si
 
@@ -206,7 +206,7 @@ Conferidas em 27 e 28/11/2026 em bases bibliográficas e páginas de editoras. A
 
 ## 10. Quanto confiar
 
-- **Cálculos:** cada um foi feito por dois caminhos independentes, que coincidiram. Quem conferiu fui eu, e nenhuma pessoa da área revisou.
+- **Cálculos:** cada um foi feito por dois caminhos diferentes, que coincidiram. Isso pega erro de programação, mas não erro na montagem do modelo: os dois caminhos partem do mesmo modelo, e fui eu que fiz ambos. Nenhuma pessoa da área revisou.
 - **Seções 4.1 e 4.2:** reproduzem resultados publicados. São as partes mais seguras. O teto de 92,9% para ordem fixa é dos autores do experimento e vale para o conjunto de operações que eles usaram; não o recalculei.
 - **Seção 4.3:** a montagem com o ambiente é minha. A ligação com a sugestão dos autores de 2012 é uma leitura minha.
 - **Seção 4.4:** o universo de brinquedo ilustra uma das duas posições do debate e não o resolve.

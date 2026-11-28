@@ -47,7 +47,7 @@ Montei um universo em miniatura com duas partes:
 - **Um relógio** de 32 tiques.
 - **Uma seta quântica**, que pode apontar para cima, para baixo ou combinações das duas. É o sistema mais simples da física quântica.
 
-Cada resultado abaixo foi calculado por dois caminhos independentes, e os dois coincidiram. O código está em calculos_estudo_03.py.
+Cada resultado abaixo foi calculado por dois caminhos diferentes, e os dois coincidiram. O código está em calculos_estudo_03.py.
 
 ### 4.1 De fora, nada acontece. De dentro, a seta gira
 
@@ -187,7 +187,7 @@ Conferidas em 27/11/2026 em bases bibliográficas e páginas de editoras. Em ger
 
 ## 10. Quanto confiar
 
-- **Cálculos:** cada um foi feito por dois caminhos independentes, que coincidiram. Quem conferiu fui eu, e nenhuma pessoa da área revisou.
+- **Cálculos:** cada um foi feito por dois caminhos diferentes, que coincidiram. Isso pega erro de programação, mas não erro na montagem do modelo: os dois caminhos partem do mesmo modelo, e fui eu que fiz ambos. Nenhuma pessoa da área revisou.
 - **O modelo é um brinquedo:** um relógio e uma seta. Ele mostra que o mecanismo funciona, não que o universo real seja assim.
 - **Literatura:** os artigos existem e os resumos dizem o que relatei. Do texto de Kuchař, li no original as partes que tratam deste modelo (seções 12 e 13 e o resumo final). A descrição de segunda mão que eu tinha usado antes estava correta.
 - **Seção 4.4:** a correção com a memória segue a ideia do artigo de 2015, mas a montagem do cálculo é minha. Não reproduzi a matemática do artigo.

@@ -77,7 +77,7 @@ Essa é a ponte para o Estudo 03 (tempo surgindo de dentro): lá, o "tempo" é j
 
 ## 5. Os cálculos
 
-Fiz dois cálculos em computador. O código está em calculos_estudo_01.py, nesta pasta. Cada cálculo foi feito por dois caminhos independentes, e os resultados coincidiram.
+Fiz dois cálculos em computador. O código está em calculos_estudo_01.py, nesta pasta. Cada cálculo foi feito por dois caminhos diferentes, e os resultados coincidiram.
 
 ### 5.1 Fenda dupla no tempo
 

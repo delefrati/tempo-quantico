@@ -36,7 +36,7 @@ Sete estudos examinaram essa ideia por partes. Este último junta os resultados 
 
 ## 4. Um modelo com tudo junto
 
-Os estudos anteriores usaram um modelo diferente para cada assunto. Para a síntese, montei um único universo de brinquedo com os ingredientes de todos, para ver se as peças se encaixam e para separar o que precisa ser posto do que aparece sozinho. O código está em calculos_estudo_08.py, e cada resultado foi obtido por dois caminhos independentes.
+Os estudos anteriores usaram um modelo diferente para cada assunto. Para a síntese, montei um único universo de brinquedo com os ingredientes de todos, para ver se as peças se encaixam e para separar o que precisa ser posto do que aparece sozinho. O código está em calculos_estudo_08.py, e cada resultado foi obtido por dois caminhos diferentes.
 
 O universo tem três partes:
 
@@ -69,7 +69,7 @@ Cada quadro mostra um par de histórias. Na diagonal está o peso de cada histó
 - **Sem caderno (esquerda):** as histórias se misturam. A conta que soma as histórias erra: dá 47% de chance de a seta terminar para baixo, quando o valor correto é 75%.
 - **Com caderno (direita):** sobra só a diagonal. Cada história tem a sua chance, e a soma das histórias acerta.
 
-Uma história só existe como fato quando deixa registro. É o resultado dos Estudos 04 e 07.
+Neste modelo, o caderno basta para que cada história tenha a sua chance bem definida. O cálculo não mostra que o registro seja o único jeito de isso acontecer, nem diz se as histórias "existem" de verdade. É o resultado dos Estudos 04 e 07.
 
 ### 4.3 A ponta em branco decide de que lado ficam as lembranças
 
@@ -125,7 +125,7 @@ Esta é a parte que responde à pergunta do estudo.
 - Se todas as histórias existem ou só uma.
 - O que, na natureza, conta como registro.
 
-A sua hipótese dizia que o tempo e a causalidade "emergem". O modelo mostra em que medida isso se sustenta: a passagem do tempo, a memória e a direção das ações aparecem sozinhas, desde que se ponham uma ordem e uma ponta em branco. Essas duas não emergem. São postas.
+A sua hipótese dizia que o tempo e a causalidade "emergem". O modelo mostra em que medida isso se sustenta: a mudança das coisas a cada tique do relógio, a memória e a direção das ações aparecem sozinhas, desde que se ponham uma ordem e uma ponta em branco. A sensação de o tempo passar não foi explicada pelo modelo. Essas duas não emergem. São postas.
 
 ## 5. As duas versões, no fim
 
@@ -222,7 +222,7 @@ As edições dos livros da seção 10 foram conferidas em 28/11/2026 nas página
 ## 12. Quanto confiar
 
 - **A síntese depende dos sete estudos.** Ela não é mais segura do que eles. Os limites de cada um estão na seção "Quanto confiar" de cada documento.
-- **Cálculos da seção 4:** cada um foi feito por dois caminhos independentes, que coincidiram. Quem conferiu fui eu, e nenhuma pessoa da área revisou.
+- **Cálculos da seção 4:** cada um foi feito por dois caminhos diferentes, que coincidiram. Isso pega erro de programação, mas não erro na montagem do modelo: os dois caminhos partem do mesmo modelo, e fui eu que fiz ambos. Nenhuma pessoa da área revisou.
 - **Seções 4.1 a 4.5:** refazem, num só modelo, resultados dos estudos anteriores. O modelo é pequeno e idealizado: o relógio é perfeito e o caderno copia sem erro.
 - **Seção 4.4:** o resultado depende de como se define "agir". Aqui, agir é mudar a seta mantendo a lei e a ponta em branco.
 - **Seção 4.6:** a separação entre o que entra e o que sai é leitura minha. Vale para este modelo, e outro modelo poderia repartir de outro jeito.

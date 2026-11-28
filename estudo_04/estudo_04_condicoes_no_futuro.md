@@ -58,7 +58,7 @@ Uma comparação: uma professora escolhe quem entra no curso, mas não escolhe q
 
 ## 5. O que os cálculos mostraram
 
-Cada resultado foi obtido por dois caminhos independentes, que coincidiram. O código está em calculos_estudo_04.py.
+Cada resultado foi obtido por dois caminhos diferentes, que coincidiram. O código está em calculos_estudo_04.py.
 
 ### 5.1 A "borracha quântica": a escolha feita depois não muda o que já aconteceu
 
@@ -184,7 +184,7 @@ Conferidas em 27/11/2026 em bases bibliográficas e páginas de editoras. A vers
 
 ## 10. Quanto confiar
 
-- **Cálculos:** cada um foi feito por dois caminhos independentes, que coincidiram. Quem conferiu fui eu, e nenhuma pessoa da área revisou.
+- **Cálculos:** cada um foi feito por dois caminhos diferentes, que coincidiram. Isso pega erro de programação, mas não erro na montagem do modelo: os dois caminhos partem do mesmo modelo, e fui eu que fiz ambos. Nenhuma pessoa da área revisou.
 - **Seções 3, 5.1 e 5.2:** reproduzem resultados conhecidos e publicados. São as partes mais seguras.
 - **Seção 5.3:** o universo de brinquedo é meu, com poucas unidades e interações sorteadas ao acaso. Ele concorda com a conclusão qualitativa de Gell-Mann e Hartle, mas não é um modelo do universo real. É a parte em que mais vale ouvir um físico.
 - **Seção 6:** resume posições a partir dos resumos dos artigos. Não avalia os argumentos.

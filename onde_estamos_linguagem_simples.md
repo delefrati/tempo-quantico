@@ -117,7 +117,7 @@ O Estudo 06 (pasta estudo_06) examinou isso a fundo:
 - "Causa e efeito" mistura duas coisas. A direção (por que a causa vem antes) tem uma explicação candidata: a mesma ponta em branco que explica a memória. A ordem (o que vem antes de quê) é a parte realmente em aberto.
 - Na matemática da física quântica, a ordem de dois acontecimentos pode ficar indefinida sem gerar contradições. Um caso, o interruptor quântico, já foi feito em laboratório, mas discute-se o que ele demonstra.
 - Os casos que dariam prova incontestável ninguém sabe se existem na natureza.
-- A ordem volta a ser definida quando deixa registro.
+- Quando a ordem deixa registro no ambiente, as duas ordens param de se misturar e passam a se comportar como alternativas comuns. Isso não diz qual delas é a real.
 - Toda a literatura examinada mantém a ordem dentro de cada laboratório e só dispensa a ordem entre laboratórios. A versão forte da hipótese vai além do que existe.
 - O texto mais próximo da hipótese que encontramos é um artigo de Emily Adlam (2023), lido por inteiro. Ele defende um universo que existe fora do tempo, feito de processos ligados entre si, em que a ausência de contradições é o princípio básico e a direção de causa e efeito depende de como o observador está orientado. A principal diferença é que ela exclui mundos que se ramificam.
 
@@ -151,7 +151,7 @@ O Estudo 08 (pasta estudo_08) juntou os resultados dos sete estudos anteriores.
 - **A versão mínima ficou de pé, como física já conhecida.** Um universo descrito por histórias inteiras, sem instante privilegiado, com o tempo percebido de dentro, é uma maneira legítima de ler a física atual. Ela dá as mesmas previsões da maneira comum, e por isso é um modo de ver, e não uma teoria nova.
 - **A versão forte continua sendo uma pergunta.** Em tudo o que examinamos, a ordem dos acontecimentos entra pronta. Ninguém mostrou essa ordem surgindo de algo mais profundo.
 - **A ideia precisou de dois ingredientes que não estavam nela.** Um é a "ponta em branco", o começo ordenado do universo, de onde vem a direção do tempo. O outro são os registros, que tornam definidos as histórias, o passado e a ordem dos acontecimentos.
-- **O que emerge e o que não emerge.** Num modelo que reúne tudo, a passagem do tempo, a memória e a direção das ações aparecem sozinhas. A ordem dos instantes e a ponta em branco não aparecem: precisam ser postas.
+- **O que emerge e o que não emerge.** Num modelo que reúne tudo, a mudança das coisas a cada tique do relógio, a memória e a direção das ações aparecem sozinhas. A sensação de o tempo passar não foi explicada. A ordem dos instantes e a ponta em branco não aparecem: precisam ser postas.
 - **A forma "todas as histórias existem" já foi publicada por outros** (Estudo 07). É uma interpretação, e o custo dela é explicar o que significa chance.
 - **Duas ideias iniciais foram abandonadas** por falta de apoio.
 - **Nada do que encontramos é uma descoberta nova.** O ganho foi localizar a sua pergunta no mapa do que já se sabe. As duas partes mais ousadas da ideia coincidem com perguntas que pesquisadores ainda fazem.
