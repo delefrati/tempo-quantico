@@ -252,5 +252,5 @@ Existência e dados bibliográficos conferidos em 27 e 28/11/2026 por busca auto
 - [17] ISMAEL, J. Reflections on the asymmetry of causation. Interface Focus, 13, 20220081, 2023. https://doi.org/10.1098/rsfs.2022.0081 (resumo)
 - [18] VAN RAAMSDONK, M. Building up spacetime with quantum entanglement. General Relativity and Gravitation, 42, 2323–2329, 2010. https://doi.org/10.1007/s10714-010-1034-0 — arXiv:1005.3035 (resumo)
 - [19] ADLAM, E. The Temporal Asymmetry of Influence Is Not Statistical. Philosophy of Science, 90, 855–879, 2023. https://doi.org/10.1017/psa.2023.55 — preprint em PhilSci-Archive 22138 (versão publicada, de acesso aberto, lida na íntegra)
-- [20] BAUMELER, Ä.; COSTA, F.; RALPH, T. C.; WOLF, S.; ZYCH, M. Reversible time travel with freedom of choice. Classical and Quantum Gravity, 36, 224002, 2019. (citado por meio de [19]; não conferido à parte)
-- [21] ADLAM, E. Two roads to retrocausality. Synthese, 200, 422, 2022. (citado por meio de [19]; não conferido à parte)
+- [20] BAUMELER, Ä.; COSTA, F.; RALPH, T. C.; WOLF, S.; ZYCH, M. Reversible time travel with freedom of choice. Classical and Quantum Gravity, 36, 224002, 2019. https://doi.org/10.1088/1361-6382/ab4973 — arXiv:1703.00779 (citado por meio de [19]; dados e resumo conferidos em 28/11/2026, no Estudo 07)
+- [21] ADLAM, E. Two roads to retrocausality. Synthese, 200, 422, 2022. https://doi.org/10.1007/s11229-022-03919-0 — arXiv:2201.12934 (citado por meio de [19]; dados, resumo e seção 3 do preprint conferidos em 28/11/2026, no Estudo 07)

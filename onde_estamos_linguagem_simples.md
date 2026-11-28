@@ -1,6 +1,6 @@
 # Tempo quântico: onde estamos, em linguagem simples
 
-27 de novembro de 2026. Este é o documento principal do projeto para leitura. A versão técnica (hipotese_consistencia_quantica_v0.4.md) fica guardada como referência e não precisa ser lida.
+27 de novembro de 2026, atualizado em 28 de novembro. Este é o documento principal do projeto para leitura. A versão técnica (hipotese_consistencia_quantica_v0.4.md) fica guardada como referência e não precisa ser lida.
 
 ## 1. A pergunta
 
@@ -40,6 +40,15 @@ Richard Feynman mostrou que, para calcular o que uma partícula faz, pode-se som
 O que isso **não** diz é se todos esses caminhos existem de verdade ou se são só uma ferramenta de cálculo. Essa parte é interpretação, e os físicos discordam entre si.
 
 O Estudo 04 (pasta estudo_04) refez a conta num caso pequeno: somar as 15.625 histórias possíveis dá o mesmo que avançar passo a passo. Ele também mostrou que uma história sozinha não tem chance própria, a não ser que deixe um registro.
+
+O Estudo 07 (pasta estudo_07) examinou a proposta publicada em que todas as histórias existem de verdade, os "muitos mundos retrocausais" de Michael Ridley:
+
+- É a versão publicada mais próxima da sua hipótese nessa forma. O universo é uma função de onda estendida por todo o tempo, nenhum instante é especial, cada acontecimento restringe o antes e o depois, e todas as histórias existem em paralelo.
+- É uma interpretação. Dá as mesmas previsões da física quântica comum, e nenhum experimento a distingue.
+- "Retrocausal" ali não quer dizer mensagem ao passado. A ordem dos instantes continua pressuposta.
+- Histórias incompatíveis com um registro ficam com peso zero pela própria lei, sem que nada as elimine.
+- O modelo trata passado e futuro como iguais e não explica a direção do tempo.
+- O ponto mais contestado é o das chances: se tudo acontece, o que significa uma história ter 30% de chance? Emily Adlam, coautora de um dos artigos, defende em outro texto que os muitos mundos não resolvem isso.
 
 ### 3.3 Precisa existir um "agora" universal?
 
@@ -127,6 +136,7 @@ O Estudo 06 (pasta estudo_06) examinou isso a fundo:
 
 **Em aberto**
 - Se a ordem de causa e efeito é fundamental ou surge de algo mais profundo.
+- O que significa chance, caso todas as histórias existam de verdade.
 - Por que exatamente o universo começou tão ordenado.
 - Se tratar o tempo como algo quântico leva a alguma previsão diferente.
 
@@ -138,6 +148,7 @@ O Estudo 06 (pasta estudo_06) examinou isso a fundo:
 
 - A parte mais sólida da sua intuição já é uma visão respeitada na física: o universo como um todo de histórias, sem presente privilegiado.
 - A parte mais ousada (causalidade não fundamental) é uma pergunta legítima, que pesquisadores estudam, mas que ninguém ainda sabe responder.
+- A forma "todas as histórias existem" da sua ideia já foi publicada por outros (Estudo 07). É uma interpretação, e o custo dela é explicar o que significa chance.
 - Duas ideias iniciais foram abandonadas por falta de apoio.
 - Nada do que encontramos é uma descoberta nova. O ganho foi localizar a sua pergunta no mapa do que já se sabe.
 
@@ -150,6 +161,7 @@ O Estudo 06 (pasta estudo_06) examinou isso a fundo:
 - As seções 3.2 e 3.5 foram recalculadas e suas fontes conferidas no Estudo 04 (pasta estudo_04).
 - A seção 3.6 foi ilustrada com cálculos e suas fontes conferidas no Estudo 05 (pasta estudo_05).
 - A seção 3.8 foi ilustrada com cálculos e suas fontes conferidas no Estudo 06 (pasta estudo_06).
+- A leitura em que todas as histórias existem (3.2) foi examinada no Estudo 07 (pasta estudo_07), com os dois artigos centrais lidos por inteiro.
 - Se algo aqui parecer estranho ou importante demais, vale perguntar a uma pessoa da área.
 
 ## 7. Próximos passos
@@ -162,7 +174,7 @@ Estudos, um por vez, cada um num documento curto como este:
 4. Como condições no futuro entram na física sem mandar mensagens ao passado? **Feito** (pasta estudo_04).
 5. Por que sentimos um presente e só lembramos do passado? **Feito** (pasta estudo_05).
 6. Como causa e efeito poderiam surgir de algo mais profundo? **Feito** (pasta estudo_06).
-7. O que propõem os "muitos mundos retrocausais"?
+7. O que propõem os "muitos mundos retrocausais"? **Feito** (pasta estudo_07).
 8. O que sobrou da hipótese inicial?
 
 Leitura sugerida em paralelo: Carlo Rovelli, *A ordem do tempo*.
@@ -174,4 +186,5 @@ Leitura sugerida em paralelo: Carlo Rovelli, *A ordem do tempo*.
 - **Decoerência:** o contato com o ambiente faz as possibilidades quânticas pararem de interferir entre si; por isso objetos grandes parecem ter um estado definido.
 - **Universo-bloco:** a visão de que todos os instantes existem igualmente.
 - **Pós-seleção:** olhar só os casos em que o resultado final foi um específico, descartando os demais.
-- **Retrocausalidade:** a ideia de que o futuro influencia o passado. Não demonstrada.
+- **Retrocausalidade:** a ideia de que o futuro influencia o passado. Não demonstrada. Tem dois sentidos: algo viajando para trás no tempo, ou passado e futuro se condicionando mutuamente (Estudos 06 e 07).
+- **Muitos mundos:** a leitura da física quântica em que todos os resultados possíveis de uma medição acontecem, cada um num "mundo".
