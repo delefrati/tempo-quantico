@@ -103,6 +103,14 @@ A física comum não gera histórias contraditórias (como alguém impedir o pr�
 
 Há pesquisas sérias sobre situações quânticas em que a ordem de dois eventos fica indefinida. Mas todas as ferramentas que reunimos pressupõem alguma ordem no tempo em algum nível. A versão forte ainda não foi escrita de um modo que permita dizer se está certa ou errada.
 
+O Estudo 06 (pasta estudo_06) examinou isso a fundo:
+
+- "Causa e efeito" mistura duas coisas. A direção (por que a causa vem antes) tem uma explicação candidata: a mesma ponta em branco que explica a memória. A ordem (o que vem antes de quê) é a parte realmente em aberto.
+- Na matemática da física quântica, a ordem de dois acontecimentos pode ficar indefinida sem gerar contradições. Um caso, o interruptor quântico, já foi feito em laboratório, mas discute-se o que ele demonstra.
+- Os casos que dariam prova incontestável ninguém sabe se existem na natureza.
+- A ordem volta a ser definida quando deixa registro.
+- Toda a literatura examinada mantém a ordem dentro de cada laboratório e só dispensa a ordem entre laboratórios. A versão forte da hipótese vai além do que existe.
+
 ## 4. Resumo em três caixas
 
 **Estabelecido (física aceita)**
@@ -140,6 +148,7 @@ Há pesquisas sérias sobre situações quânticas em que a ordem de dois evento
 - O modelo de Page e Wootters (3.4) foi recalculado e suas fontes conferidas no Estudo 03 (pasta estudo_03).
 - As seções 3.2 e 3.5 foram recalculadas e suas fontes conferidas no Estudo 04 (pasta estudo_04).
 - A seção 3.6 foi ilustrada com cálculos e suas fontes conferidas no Estudo 05 (pasta estudo_05).
+- A seção 3.8 foi ilustrada com cálculos e suas fontes conferidas no Estudo 06 (pasta estudo_06).
 - Se algo aqui parecer estranho ou importante demais, vale perguntar a uma pessoa da área.
 
 ## 7. Próximos passos
@@ -151,7 +160,7 @@ Estudos, um por vez, cada um num documento curto como este:
 3. Como o tempo pode surgir num universo parado? **Feito** (pasta estudo_03).
 4. Como condições no futuro entram na física sem mandar mensagens ao passado? **Feito** (pasta estudo_04).
 5. Por que sentimos um presente e só lembramos do passado? **Feito** (pasta estudo_05).
-6. Como causa e efeito poderiam surgir de algo mais profundo?
+6. Como causa e efeito poderiam surgir de algo mais profundo? **Feito** (pasta estudo_06).
 7. O que propõem os "muitos mundos retrocausais"?
 8. O que sobrou da hipótese inicial?
 
