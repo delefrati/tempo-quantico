@@ -58,7 +58,7 @@ Calculei a chance de cada uma das oito histórias possíveis da seta de três ma
 
 As três dão os mesmos números. São três maneiras de descrever a mesma coisa, e nenhuma medição feita dentro desse universo distingue uma da outra.
 
-### 4.2 Sem caderno, não há história definida
+### 4.2 Neste modelo, sem caderno não há história definida
 
 Tirei o caderno e refiz a conta das histórias.
 
@@ -114,9 +114,12 @@ Esta é a parte que responde à pergunta do estudo.
 - O tempo passando, para quem está dentro.
 - Histórias definidas, cada uma com a sua chance.
 - Lembranças de um lado só.
-- Ações que só afetam o lado de que não há lembranças.
 - Peso zero para as histórias que contradizem os registros.
 - A mesma resposta nas três maneiras de fazer a conta.
+
+**O que sai da definição escolhida, e não do modelo**
+
+- Ações que só afetam o lado de que não há lembranças. Na seção 4.4, "agir" foi definido como mudar a seta mantendo a ponta em branco. Com essa definição, o lado da ponta em branco não pode mudar, qualquer que seja o resto do modelo, com caderno ou sem. A direção das ações foi posta junto com a definição. O cálculo confere que as peças combinam, mas não explica por que só se age sobre um lado.
 
 **O que o modelo não responde**
 
@@ -124,8 +127,9 @@ Esta é a parte que responde à pergunta do estudo.
 - De onde vem a ordem dos tiques.
 - Se todas as histórias existem ou só uma.
 - O que, na natureza, conta como registro.
+- Por que só se age sobre o lado de que não há lembranças (é a pergunta 5 da seção 7).
 
-A sua hipótese dizia que o tempo e a causalidade "emergem". O modelo mostra em que medida isso se sustenta: a mudança das coisas a cada tique do relógio, a memória e a direção das ações aparecem sozinhas, desde que se ponham uma ordem e uma ponta em branco. A sensação de o tempo passar não foi explicada pelo modelo. Essas duas não emergem. São postas.
+A sua hipótese dizia que o tempo e a causalidade "emergem". O modelo mostra em que medida isso se sustenta: a mudança das coisas a cada tique do relógio e a memória de um lado só aparecem sozinhas, desde que se ponham uma ordem e uma ponta em branco. Essas duas não emergem. São postas. A direção das ações também não emerge: vem da definição de "agir" que escolhi. E a sensação de o tempo passar não foi explicada pelo modelo.
 
 ## 5. As duas versões, no fim
 
@@ -224,7 +228,7 @@ As edições dos livros da seção 10 foram conferidas em 28/11/2026 nas página
 - **A síntese depende dos sete estudos.** Ela não é mais segura do que eles. Os limites de cada um estão na seção "Quanto confiar" de cada documento.
 - **Cálculos da seção 4:** cada um foi feito por dois caminhos diferentes, que coincidiram. Isso pega erro de programação, mas não erro na montagem do modelo: os dois caminhos partem do mesmo modelo, e fui eu que fiz ambos. Nenhuma pessoa da área revisou.
 - **Seções 4.1 a 4.5:** refazem, num só modelo, resultados dos estudos anteriores. O modelo é pequeno e idealizado: o relógio é perfeito e o caderno copia sem erro.
-- **Seção 4.4:** o resultado depende de como se define "agir". Aqui, agir é mudar a seta mantendo a lei e a ponta em branco.
+- **Seção 4.4:** o resultado depende de como se define "agir". Aqui, agir é mudar a seta mantendo a lei e a ponta em branco, e é essa definição que fixa o lado afetado. Por isso a seção 4.6 não lista a direção das ações entre as coisas que aparecem sozinhas.
 - **Seção 4.6:** a separação entre o que entra e o que sai é leitura minha. Vale para este modelo, e outro modelo poderia repartir de outro jeito.
 - **Seções 3, 5 e 6:** resumem as conclusões dos estudos. As classificações ("de pé", "reformulada", "em aberto") são avaliações minhas.
 - **Seção 7:** as perguntas listadas são discutidas na literatura que consultei. Dizer que são as principais é avaliação minha.

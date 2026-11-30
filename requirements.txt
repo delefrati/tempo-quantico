@@ -1,0 +1,11 @@
+# Bibliotecas necessárias para rodar os scripts calculos_estudo_NN.py.
+# Versões com que todos os sete scripts foram executados em 30/11/2026 (Python 3).
+#
+# Como usar:
+#   python3 -m venv .venv
+#   .venv/bin/pip install -r requirements.txt
+#   .venv/bin/python estudo_08/calculos_estudo_08.py
+#
+# Cada script grava as figuras na pasta do próprio estudo, substituindo as existentes.
+numpy==2.5.5
+matplotlib==3.11.2
