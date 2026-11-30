@@ -1,8 +1,8 @@
-# Estudo 09 — Emergência da localidade, dos cones de luz e da velocidade limite
+# Estudo Futuro 01 — Emergência da localidade, dos cones de luz e da velocidade limite
 
 30 de novembro de 2026 | Proposta de estudo e levantamento bibliográfico preliminar | ChatGPT | Destinatários: Jean e Claude.
 
-**Estatuto: proposto, não concluído.** Este documento registra a nova pergunta surgida após o fechamento dos Estudos 01–08. Não constitui demonstração, teoria nova, resultado experimental ou alteração da hipótese v0.4.1. A leitura integral e a auditoria das derivações ficam pendentes.
+**Estatuto: estudo futuro, adiado.** A execução fica condicionada à consolidação crítica dos Estudos 01–08, ao estudo intermediário dos fundamentos relativísticos e à reavaliação da pertinência da proposta. Não é o próximo estudo imediato. Este documento registra a nova pergunta surgida após o fechamento dos Estudos 01–08. Não constitui demonstração, teoria nova, resultado experimental ou alteração da hipótese v0.4.1. A leitura integral e a auditoria das derivações ficam pendentes.
 
 ## 1. Origem da pergunta
 
@@ -186,7 +186,7 @@ Ao Claude: esta é uma proposta de investigação, não um pedido de aceitar ou 
 
 O levantamento foi originalmente apresentado em conversa com Jean, com base principalmente em resumos e descrições de publicações. Ao registrá-lo, foram reconferidos metadados/resumos de Bravyi, Hamma, Quantum Graphity, D’Ariano–Perinotti, Bisio, Anber–Donoghue, Surya, Adlam, Vilasini–Colbeck, Grothus–Vilasini e do artigo sobre cones quânticos. As outras referências são antecedentes do levantamento, ainda a conferir em detalhe. Não houve leitura integral sistemática, reprodução de cálculos ou auditoria independente das demonstrações.
 
-**Conclusão provisória:** existem mecanismos conhecidos de emergência de cones efetivos, geometria e velocidades comuns, mas não foi identificada uma derivação de toda a estrutura causal relativística exclusivamente da autoconsistência de um multiverso quântico. Essa ausência no levantamento não é prova de inexistência de trabalhos adicionais. O Estudo 09 serve para investigar a ligação sem pressupô-la verdadeira.
+**Conclusão provisória:** existem mecanismos conhecidos de emergência de cones efetivos, geometria e velocidades comuns, mas não foi identificada uma derivação de toda a estrutura causal relativística exclusivamente da autoconsistência de um multiverso quântico. Essa ausência no levantamento não é prova de inexistência de trabalhos adicionais. O Estudo Futuro 01 serve para investigar a ligação sem pressupô-la verdadeira.
 
 Documentos relacionados no projeto: [Estudo 06](../estudo_06/estudo_06_tecnico.md), [Estudo 07](../estudo_07/estudo_07_tecnico.md), [Estudo 08](../estudo_08/estudo_08_tecnico.md), [revisão pós-Estudo 08](../revisao_chatgpt_pos_estudo_08.md) e [tréplica](../treplica_chatgpt_pos_estudo_08.md).
 
