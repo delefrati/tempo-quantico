@@ -8,7 +8,7 @@ Esta revisão complementa o fechamento do Estudo 08. Seu objeto é tanto o conte
 
 Base consultada:
 
-- [Conversa com o Claude, na branch xtra](https://github.com/delefrati/tempo-quantico/blob/a28de6536bab7d6d0367550d3aa2e54fdbcb6f6b/2026-11-28-014741-reveja-essa-hiptese-o-que-voc-acha.txt).
+- Transcrição original da conversa com o Claude (registro interno; link público removido por privacidade).
 - [Documento-base v0.4.1](hipotese_consistencia_quantica_v0.4.md).
 - [Estado geral em linguagem simples](onde_estamos_linguagem_simples.md).
 - Estudos [05](estudo_05/estudo_05_tecnico.md), [06](estudo_06/estudo_06_tecnico.md), [07](estudo_07/estudo_07_tecnico.md) e [08](estudo_08/estudo_08_tecnico.md), além das consultas anteriores aos Estudos 01, 03 e 04.
