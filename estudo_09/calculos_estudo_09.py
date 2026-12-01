@@ -19,7 +19,8 @@ A) Duas pontas fixas: perturbando perto do comeco, o efeito macroscopico fica de
    formula de fatoracao de Schulman (evolucao a partir de uma ponta so).
 B) Uma ponta so: o lado da ponta fixa nao muda nada (identidade). Contraste com A.
 C) O resto do "lado errado" diminui quando a outra ponta se afasta.
-D) No nivel fino (micro-estados individuais) a perturbacao muda os dois lados.
+D) No nivel fino, os conjuntos de solucoes com e sem perturbacao quase nao se sobrepoem,
+   antes e depois; nao ha correspondencia individual entre as solucoes.
 E) Versao quantica: a influencia corre a partir da ponta com condicao; com condicao so numa
    ponta, para tras e zero exato; com condicao nas duas, vai para os dois lados.
 
@@ -487,10 +488,10 @@ fig.tight_layout(); fig.savefig(os.path.join(OUT, "fig2_outra_ponta_longe.png"))
 # fig3: nivel fino x nivel grosso
 fig, ax = plt.subplots(figsize=(8.4, 4.2))
 ax.axvspan(3, 4, color=GRADE, lw=0)
-ax.plot(tt, fino, color=LARANJA, marker="o", ms=4, label="nível fino: os pontos exatos de cada solução")
+ax.plot(tt, fino, color=LARANJA, marker="o", ms=4, label="nível fino: os dois conjuntos de soluções, ponto a ponto")
 ax.plot(tt, resA[3]["D"], color=AZUL, marker="o", ms=4, label="nível grosso: quantos pontos em cada quadradinho")
 ax.set_ylim(-0.03, 1.08); ax.set_xticks(range(0, T + 1, 2)); ax.set_xlabel("instante t"); ax.set_ylabel("diferença entre com e sem perturbação")
-ax.set_title("A perturbação (passo 3→4) muda tudo no nível fino, e só um lado no nível grosso")
+ax.set_title("Ponto a ponto, quase nada em comum; por quadradinhos, diferença só de um lado")
 ax.legend(loc="center right")
 fig.tight_layout(); fig.savefig(os.path.join(OUT, "fig3_fino_e_grosso.png")); plt.close(fig)
 

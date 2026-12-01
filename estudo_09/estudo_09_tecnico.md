@@ -12,15 +12,15 @@ Fez-se a leitura dirigida combinada após o Estudo 08, com uma única pergunta: 
 
 Cinco resultados:
 
-- **(i) Duas fronteiras macroscópicas.** Num gás de mapa do gato, com a perturbação perto do começo, a diferença macroscópica é de 0,428 depois e no máximo 0,0014 antes. Perto do fim, é de 0,495 antes e 0,001 depois. A orientação é obtida, e não posta.
+- **(i) Duas fronteiras macroscópicas.** Num gás de mapa do gato, com a perturbação perto do começo, a diferença macroscópica é de 0,428 depois e no máximo 0,0014 antes. Perto do fim, é de 0,495 antes e 0,001 depois. A orientação é obtida, e não posta, como propriedade estatística do conjunto de soluções; a ordenação dos passos é pressuposta.
 - **(ii) Uma fronteira só.** O lado da fronteira não muda por identidade. Os resultados com duas fronteiras coincidem com os de uma fronteira só (a mais próxima), com diferença de até 0,0025.
 - **(iii) O resto do lado errado.** O efeito no lado da fronteira próxima cai de 1,0 para 0,0013 quando a distância até a outra fronteira passa de 4 para 10 passos. Daí em diante fica no nível de ruído.
-- **(iv) Nível fino.** As soluções microscópicas comuns às dinâmicas com e sem perturbação são 0,99% do total. No nível fino, a diferença é de 0,990 em todos os instantes, dos dois lados.
+- **(iv) Nível fino.** As soluções microscópicas comuns às dinâmicas com e sem perturbação são 0,99% do total. No nível fino, os conjuntos de soluções diferem em 0,990 em todos os instantes, antes e depois, sem correspondência individual entre as soluções de um e de outro.
 - **(v) Versão quântica.** Num circuito de 6 qubits, a QCI vai da fronteira pura para a maximamente misturada. Para o outro lado é nula a menos de 10⁻¹⁶. Com condições parciais nas duas fronteiras, a influência fina tem intensidade comparável nos dois sentidos. Com fronteira inicial pura e uma condição final de intensidade λ, a razão entre a influência para trás e a para frente cresce de 0 (λ = 0) para 0,84 (λ = 1).
 
 O resto no lado errado é o mesmo efeito de condição final já calculado no Estudo 04, seção 3.4.
 
-Conclusão. Nos modelos, a orientação da influência é determinada pelas fronteiras mesmo quando a definição de intervenção não escolhe a fronteira. Ela é exata quando a outra fronteira não impõe condição. É aproximada e só macroscópica quando impõe. A alternativa de Adlam, uma assimetria exata e não estatística, só se separa das explicações por fronteira se houver condição na outra fronteira. H6 fica restringida e reformulada, sem resposta geral. O papel dos registros não foi modelado.
+Conclusão. Nos modelos, a orientação da influência é determinada pelas fronteiras mesmo quando a definição de intervenção não escolhe a fronteira. Ela é exata quando a outra fronteira não impõe condição; essa condição é suficiente, não necessária. Quando a outra fronteira impõe condição, a orientação em geral deixa de ser exata e, no caso clássico, vale só para a descrição macroscópica; há exceções onde a condição não alcança a região da operação. Nos modelos, a alternativa de Adlam, uma assimetria exata e não estatística, só se separa das explicações por fronteira se houver condição na outra fronteira; isso não foi demonstrado em geral, porque as definições de intervenção diferem. H6 fica restringida e reformulada, sem resposta geral. O papel dos registros não foi modelado.
 
 ## 1. Objeto
 
@@ -166,7 +166,7 @@ A perturbação é sempre no passo 2 → 3, e varia-se T. "Lado da ponta próxim
 | 14 | 0,0005 | 0,0067 | 0,791 | 0,0033 |
 | 16 | 0,0010 | 0,0051 | 0,791 | 0,0015 |
 
-Até T = 7, a perturbação muda os dois lados, e não há orientação definida. O efeito no lado da ponta próxima cai por um fator de 4 a 8 por passo entre T = 7 e T = 10. A partir de T = 12, fica abaixo do ruído da rede. O sorteio fica no seu próprio nível de ruído, de 0,004 a 0,007, a partir de T = 10 (figura 2).
+Até T = 7, as densidades nos grãos mudam dos dois lados da perturbação, e não há orientação definida. O efeito no lado da ponta próxima cai por um fator de 4 a 8 por passo entre T = 7 e T = 10. A partir de T = 12, fica abaixo do ruído da rede. O sorteio fica no seu próprio nível de ruído, de 0,004 a 0,007, a partir de T = 10 (figura 2).
 
 A proteção do lado da fronteira próxima é, portanto, a decorrelação produzida pela mistura entre a perturbação e a outra fronteira. É a condição T − t > τ da prova de Schulman. Nada no modelo a torna exata. É o mesmo fenômeno do Estudo 04, seção 3.4: lá, com uma condição final imposta como lei, o sinal retroativo ε decaía com a profundidade de mistura, de acordo com a observação de Gell-Mann e Hartle sobre a aproximação ao equilíbrio. Aqui ele aparece a partir da definição de intervenção com duas fronteiras.
 
@@ -174,7 +174,7 @@ A proteção do lado da fronteira próxima é, portanto, a decorrelação produz
 
 Das 90 002 soluções sem perturbação, 889 (0,0099) são também soluções com perturbação. O valor é o mesmo calculado pela interseção dos conjuntos e testando cada solução. A previsão por mistura completa é a área do grão final, 0,01. A diferença fina D_fino(t) vale 0,990 em todos os instantes, antes e depois da perturbação. A diferença macroscópica é a da seção 4.1 (figura 3).
 
-Isso quantifica a observação de Zeh: as soluções individuais com e sem perturbação diferem dos dois lados, e não há relação individual entre elas. A orientação é uma propriedade da descrição grossa do conjunto de soluções. Ela não aparece nas soluções individuais.
+Isso quantifica a observação de Zeh: os conjuntos de soluções com e sem perturbação são quase disjuntos em todos os instantes, e não há correspondência individual entre as soluções de um e de outro. D_fino mede a sobreposição dos conjuntos; não mede a mudança de soluções individuais, que não está definida. A orientação é uma propriedade da descrição grossa do conjunto e não pode ser atribuída solução por solução.
 
 ### 4.5 Versão quântica
 
@@ -194,7 +194,7 @@ Influência relativa, em média sobre k = 1 a 11:
 | Frente | 0,000 | 0,257 | 0,236 | 0,340 | 0,302 | 0,340 | 0,297 | 0,311 | 0,348 | 0,437 | 0,211 |
 | Trás | 0,210 | 0,283 | 0,258 | 0,304 | 0,274 | 0,307 | 0,259 | 0,277 | 0,270 | 0,389 | 0,000 |
 
-Para k = 2 a 10, a razão entre a influência para trás e a para frente fica entre 0,78 e 1,10. Os zeros nas extremidades seguem a regra de Cotler et al. (§3.3, figura 10). Em k = 1, o qubit 2 está no domínio de dependência da parte maximamente misturada de ρᵢ (qubits 2 a 5), e a unitária se cancela através da fronteira inicial para qualquer O posterior. Em k = 11, a última camada só a espalha pelos qubits 1 e 2, que ρ_f não restringe, e ela se cancela através da fronteira final. Nos dois casos, a influência corre na direção da parte misturada (de entropia máxima) da fronteira próxima.
+Para k = 2 a 10, a razão entre a influência para trás e a para frente fica entre 0,78 e 1,10. Os zeros nas extremidades seguem a regra de Cotler et al. (§3.3, figura 10). Em k = 1, o qubit 2 está no domínio de dependência da parte maximamente misturada de ρᵢ (qubits 2 a 5), e a unitária se cancela através da fronteira inicial para qualquer O posterior. Em k = 11, a última camada só a espalha pelos qubits 1 e 2, que ρ_f não restringe, e ela se cancela através da fronteira final. Nos dois casos, a influência corre na direção da parte misturada (de entropia máxima) da fronteira próxima. Os zeros mostram também que uma condição não trivial na fronteira oposta pode deixar intacta a ausência de influência numa região: basta que ela não dependa do que a operação alcança.
 
 **Caso (e), k = 6:**
 
@@ -208,20 +208,21 @@ Os valores absolutos crescem com λ (para frente: 1,00; 1,05; 1,30; 2,41; 10,58)
 
 **5.1 A objeção do Estudo 08 tem resposta nos modelos.** Com a definição de Schulman, que mantém as duas fronteiras, a orientação macroscópica é calculada: aponta para longe da fronteira de baixa entropia mais próxima (4.1). Com a de Cotler et al., aponta da fronteira pura para a maximamente misturada (4.5, casos a e b). Em nenhuma das duas o lado é escolhido na definição. Continuam pressupostos o parâmetro de ordenação (passos do mapa, camadas do circuito), as condições de fronteira e a granulação grossa (no caso clássico). Obtém-se a orientação, não a ordem. O resultado do Estudo 08 sobre a versão forte não muda.
 
-**5.2 Exata ou aproximada.** A ausência de influência na direção de uma fronteira é exata quando a outra fronteira não impõe condição: nos casos de uma fronteira só (4.2), nos casos quânticos (a) a (c) e no caso (e) com λ = 0. Quando as duas impõem condições, não é exata:
+**5.2 Exata ou aproximada.** A ausência de influência na direção de uma fronteira é exata quando a outra fronteira não impõe condição: nos casos de uma fronteira só (4.2), nos casos quânticos (a) a (c) e no caso (e) com λ = 0. Essa condição é suficiente, não necessária. Quando as duas fronteiras impõem condições, em geral a ausência deixa de ser exata:
 
 - No caso clássico macroscópico, o resto diminui com a distância até a outra fronteira (4.3).
 - No caso quântico fino, a influência tem intensidade comparável nos dois sentidos (4.5d) e cresce de modo contínuo com a intensidade da condição final (4.5e).
+- Há exceções. No caso (d), em k = 1 e k = 11, a influência num dos sentidos é nula, porque a condição da fronteira oposta não alcança a região afetada. Uma condição final não trivial pode, portanto, ser insensível a certas operações.
 
-**5.3 Macroscópica ou fina.** No modelo clássico, a orientação existe só para as densidades nos grãos, e as soluções individuais diferem dos dois lados (4.4). Isso concorda com Ismael ("emerges only under the macroscopic coarse-graining") e com a crítica de Zeh. No modelo quântico, a medida é fina. Com uma das fronteiras maximamente misturada, a orientação é exata mesmo no nível fino. Com condições parciais nas duas, não há orientação no nível fino. Uma versão quântica grossa não foi calculada.
+**5.3 Macroscópica ou fina.** No modelo clássico, a orientação existe só para as densidades nos grãos, e os conjuntos de soluções diferem quase por inteiro, sem correspondência individual (4.4). Isso concorda com Ismael ("emerges only under the macroscopic coarse-graining") e com a crítica de Zeh. No modelo quântico, a medida é fina. Com uma das fronteiras maximamente misturada, a orientação é exata mesmo no nível fino. Com condições parciais nas duas, não há orientação no nível fino. Uma versão quântica grossa não foi calculada.
 
-**5.4 Onde Adlam se separa.** No argumento de Adlam, dado o encadeamento consistente, a influência sobre o passado é nula, sem resto estatístico. Nos modelos deste estudo, as explicações por fronteira dão o mesmo resultado, nulo e exato, quando não há condição na outra fronteira, e dão um resto quando há. As duas alternativas da H6 se separam só se o universo tiver uma condição na fronteira futura, como numa cosmologia simétrica no tempo à maneira de Gold e Schulman ou numa proposta de estado final. Essa condição não está estabelecida. Ressalva: o alvo de Adlam é a explicação de Albert e Loewer, em que se mantém fixo o macroestado presente. Esse procedimento não foi modelado aqui.
+**5.4 Onde Adlam se separa.** No argumento de Adlam, dado o encadeamento consistente, a influência sobre o passado é nula, sem resto estatístico. Nos modelos deste estudo, as explicações por fronteira dão o mesmo resultado, nulo e exato, quando não há condição na outra fronteira, e dão um resto quando há. Nos modelos, as duas alternativas da H6 só se separam se houver uma condição na fronteira futura, como numa cosmologia simétrica no tempo à maneira de Gold e Schulman ou numa proposta de estado final. Essa condição não está estabelecida. A separação não foi demonstrada em geral. Adlam define a intervenção pela decisão de um agente com memórias; Schulman, pela comparação de conjuntos de universos com dinâmicas diferentes; Cotler et al., pela inserção de unitárias por um superobservador. A relação entre essas noções não foi examinada. Além disso, o alvo de Adlam é a explicação de Albert e Loewer, em que se mantém fixo o macroestado presente, e esse procedimento não foi modelado aqui.
 
 **5.5 Registros.** Ismael localiza no macroestado presente, junto com a hipótese do passado, a fixação de todo evento passado com registro macroscópico. Zeh propõe os registros como estrutura interna capaz de definir causalidade sem direção prévia. Schulman (2005) propõe a previsibilidade a partir do macroestado. Os modelos deste estudo não têm registros nem agente. Nos dois, a intervenção não produz registro. No caso quântico, U é unitária e não se emaranha com nenhum aparato, escolha de Cotler et al. para separar influência de correlação: a operação "changes the state of the system but does not introduce entanglement with her apparatus" (§1). Uma intervenção real é macroscópica: tem memórias na entrada (Adlam) e deixa registros na saída, ambos produzidos por decoerência. A combinação de intervenção, registro e duas fronteiras não foi examinada, e a parte da H6 sobre a estrutura dos registros não foi testada.
 
 **5.6 Estado da H6.** Proposta de reformulação, como leitura desta análise:
 
-> Com uma definição de intervenção que mantém as duas fronteiras, a orientação da influência é determinada pelas fronteiras. A impossibilidade de agir sobre o lado da fronteira de baixa entropia é exata se a outra fronteira não impõe condição. Se impõe, ela é aproximada e vale para a descrição macroscópica. Uma impossibilidade exata em todos os casos, como em Adlam, exige uma restrição adicional, cuja diferença observável só existiria com uma condição futura.
+> Com uma definição de intervenção que mantém as duas fronteiras, a orientação da influência é determinada pelas fronteiras. A impossibilidade de agir sobre o lado da fronteira de baixa entropia é exata se a outra fronteira não impõe condição (condição suficiente, não necessária). Se impõe, em geral deixa de ser exata e, no caso clássico, vale para a descrição macroscópica. Uma impossibilidade exata em todos os casos, como em Adlam, exige uma restrição adicional; nos modelos, a diferença observável só existiria com uma condição futura.
 
 Classificação, pelos critérios da seção 8.1 do documento-base: H6 está restringida nos modelos e em aberto em geral. Continuam em aberto a versão com registros e agentes e a questão empírica da fronteira futura.
 
@@ -230,6 +231,19 @@ Classificação, pelos critérios da seção 8.1 do documento-base: H6 está res
 - Estudo 08, seções 3.4 e 4.6, e onde_estamos_linguagem_simples.md, seção 5. "A direção das ações vem da definição de agir" continua correto para o modelo do Estudo 08. O Estudo 09 mostra que, com uma definição que mantém as duas fronteiras, a orientação é obtida. Não há erro a corrigir. Acrescentou-se uma nota em onde_estamos_linguagem_simples.md.
 - Estudo 04, seção 3.4. Os resultados 4.3 e 4.5(e) repetem, por outra via, o efeito retroativo de uma condição final imposta como lei e o seu decaimento com a mistura. O que o Estudo 09 acrescenta é a leitura desse efeito como resto da orientação obtida com a definição de duas fronteiras.
 - A observação do documento-base (seção 3.1) de que "uma fronteira não trivial pode alterar estatísticas condicionadas" corresponde aos casos (d) e (e).
+
+### 6.1 Correções após a revisão do ChatGPT (1º de dezembro de 2026)
+
+O ChatGPT revisou a primeira versão deste estudo (commit d2ef16a), na conversa compartilhada pelo Jean, sem refazer os cálculos. As seis ressalvas foram conferidas contra os dados e procedem; uma, em parte.
+
+1. **Números na versão simples.** Ela dizia que, com as pontas a 4 passos, a diferença era 1,0 "dos dois lados". A tabela 4.3 dá 1,0 no lado da ponta próxima e 0,836 no outro. Corrigido.
+2. **"Exata somente sem condição na outra fronteira".** Forte demais. A ausência de condição é suficiente para a exatidão, não necessária: no caso (d), em k = 1 e k = 11, a influência num sentido é nula com condições nas duas fronteiras. Corrigido no resumo e nas seções 4.5, 5.2, 5.6 e 9, e na versão simples.
+3. **Separação entre Adlam e as explicações por fronteira.** Estava afirmada em geral; vale nos modelos. As definições de intervenção diferem. Corrigido nas seções 5.4 e 9 e na versão simples.
+4. **"No nível fino, tudo muda".** Impreciso. D_fino mede a sobreposição dos conjuntos de soluções; não há correspondência individual entre soluções, e "mudança de uma solução" não está definida. Corrigido no resumo, nas seções 4.4 e 5.3, na versão simples e na figura 3.
+5. **"Ponta misturada = sem condição".** Só vale para a fronteira maximamente misturada. Corrigido no glossário da versão simples.
+6. **"A direção sai da conta".** Procede em parte. No modelo clássico, a orientação obtida é estatística, uma propriedade do conjunto de soluções; nos casos quânticos (a) e (b), ela é exata. A ordenação dos passos é pressuposta nos dois. A qualificação foi acrescentada no resumo, nas conclusões e na versão simples.
+
+O ChatGPT observou ainda que, com O na fatia inteira, a medida não mostra a propagação entre regiões, e sugeriu separar a parte da influência que vem da dinâmica da parte que vem da normalização pela pós-seleção. A primeira observação já estava nas limitações; a segunda foi acrescentada a elas.
 
 ## 7. Métodos numéricos e verificação
 
@@ -261,7 +275,7 @@ As diferenças ficam dentro de 1,2 vez o erro da média em O, sem contar o erro 
 
 - **Modelos mínimos e idealizados.** O mapa do gato é um sistema misturador de brinquedo. Zeh objeta justamente que esses mapas não representam graus de liberdade que guardam informação por muito tempo. Não há registros, agente nem acoplamento com ambiente.
 - **Modelo clássico.** Os resultados dependem da mistura e de T. A rede finita não é o sistema contínuo: o ruído da rede (seção 4.3) limita a precisão do resto do lado errado. O período do mapa na rede N = 30000 não foi calculado; a concordância com o sorteio contínuo indica que não interfere até T = 16.
-- **Modelo quântico.** Seis qubits e um único circuito sorteado. O operador O atua na fatia inteira, e a medida é, portanto, fina. Não se calculou uma versão grossa. O caso (d) depende de quais qubits cada fronteira restringe. A medida normalizada M′ cresce quando a pós-seleção fica rara. O caso com as duas fronteiras puras foi examinado na exploração e não foi incluído, porque nele M′ é dominado pela variação de Z(U).
+- **Modelo quântico.** Seis qubits e um único circuito sorteado. O operador O atua na fatia inteira, e a medida é, portanto, fina. Não se calculou uma versão grossa. O caso (d) depende de quais qubits cada fronteira restringe. A medida normalizada M′ cresce quando a pós-seleção fica rara, e não se separou a parte da influência que vem da dinâmica da parte que vem dessa normalização. Com O na fatia inteira, a medida não mostra a propagação entre regiões espaciais. O caso com as duas fronteiras puras foi examinado na exploração e não foi incluído, porque nele M′ é dominado pela variação de Z(U).
 - **Definições não equivalentes.** A comparação de Schulman é entre conjuntos de universos com dinâmicas diferentes, e não uma intervenção realizável por um agente interno, ressalva feita na tréplica do ChatGPT e por Zeh. A de Cotler et al. supõe um "superobservador" que reinicia o sistema. Nenhuma das duas é a intervenção de um agente com memórias, que é a noção de Adlam e de Ismael.
 - **Leitura.** Ismael foi lido no texto integral da PMC, por uma ferramenta que devolve citações de até 125 caracteres e paráfrases; as citações acima vêm dessa leitura. Cotler et al. foram lidos em parte: resumo, §1, §2.3, §3.1 a 3.4, conclusão e apêndice A. Zeh foi lido no preprint arXiv v1 (2003), não na versão publicada.
 - **Interpretação.** As seções 2 (avaliações), 5 e 6 são leitura desta análise e podem estar erradas.
@@ -269,10 +283,10 @@ As diferenças ficam dentro de 1,2 vez o erro da média em O, sem contar o erro 
 
 ## 9. Conclusões
 
-- Duas definições publicadas de intervenção, a de Schulman e a de Cotler et al., não escolhem a fronteira mantida. Com elas, a orientação da influência é calculada nos modelos e aponta para longe da fronteira de baixa entropia.
+- Duas definições publicadas de intervenção, a de Schulman e a de Cotler et al., não escolhem a fronteira mantida. Com elas, a orientação da influência é calculada nos modelos e aponta para longe da fronteira de baixa entropia; no caso clássico, como propriedade estatística do conjunto de soluções. A ordenação dos passos continua pressuposta.
 - A construção dos Estudos 06 e 08, com uma fronteira mantida, é o limite da construção com duas fronteiras quando a outra está distante.
-- A orientação é exata se a outra fronteira não impõe condição. Caso contrário, é aproximada e macroscópica; no nível fino, a influência vai para os dois lados.
-- O argumento de Adlam e as explicações por fronteira diferem apenas quando há condição na fronteira futura.
+- A orientação é exata se a outra fronteira não impõe condição. Com condição nas duas, em geral deixa de ser exata, com exceções onde a condição não alcança a operação. No modelo clássico, vale só para a descrição macroscópica; no quântico fino com condições parciais, a influência vai para os dois lados.
+- Nos modelos, o argumento de Adlam e as explicações por fronteira só se distinguem com condição na fronteira futura. Isso não foi demonstrado em geral, porque as definições de intervenção diferem.
 - H6: restringida nos modelos e em aberto em geral. O papel dos registros não foi modelado.
 - Não há resultado novo. Os cálculos reproduzem, em modelos mínimos, resultados de Schulman (2000) e de Cotler et al. (2019), ilustram a crítica de Zeh (2005) e reencontram o efeito de condição final do Estudo 04. O caso quântico com condições parciais nas duas fronteiras ilustra uma questão que os próprios Cotler et al. deixam em aberto. O caso não foi resolvido aqui.
 

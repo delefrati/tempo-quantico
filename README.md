@@ -40,7 +40,7 @@ Não há pasta do Estudo 02. Ele ("todas as histórias" é diferente de "instant
 - **Versão forte** (a própria ordem entre causa e efeito surge de algo mais profundo): continua em aberto. Todos os formalismos examinados pressupõem alguma ordem temporal em algum nível.
 - **Dois ingredientes que a hipótese não tinha:** uma condição de contorno de baixa entropia, de onde vem a direção do tempo, e os registros, que tornam definidos as histórias, o passado e a ordem dos eventos.
 - **A forma "todas as histórias existem"** já foi publicada (os "muitos mundos retrocausais" de Ridley e Adlam). O custo dela é o problema das probabilidades, o mesmo dos muitos mundos.
-- **Por que não se age sobre o passado** (Estudo 09): com definições de "agir" que prendem as duas pontas da história, a direção sai da conta, mas só é exata se a outra ponta não tiver condição, e só aparece nas médias. A pergunta continua aberta na forma geral.
+- **Por que não se age sobre o passado** (Estudo 09): com definições de "agir" que prendem as duas pontas da história, a direção sai da conta (no modelo clássico, como propriedade estatística do conjunto de histórias). Ela é exata quando a outra ponta não tem condição e, com condição nas duas, em geral deixa de ser. A pergunta continua aberta na forma geral.
 
 O detalhe, com as perguntas que ficaram para levar a alguém da área, está na seção 10 do [Estudo 08](estudo_08/estudo_08_o_que_sobrou.md).
 

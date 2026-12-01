@@ -13,7 +13,7 @@ Pense na história inteira do universo, ou de um modelo, como um filme, do prime
 - **Pontas presas:** pontas com condição. Prender as duas é ficar só com as histórias que cumprem as duas condições. No modelo da seção 4.1, de 9 milhões de começos possíveis, ficam cerca de 90 mil.
 - **Ponta ordenada, ou ponta em branco:** uma ponta com condição de pouca desordem. No nosso universo, o começo é assim (Estudos 05 e 08). Não se sabe se o fim tem alguma condição; a física comum supõe que não.
 - **Desordem:** o quanto as coisas estão espalhadas e misturadas. Ela cresce a partir de uma ponta ordenada.
-- **Pura e misturada:** os nomes que essas ideias têm na parte quântica (seção 4.4). Uma ponta pura é toda definida, a condição mais forte possível. Uma ponta misturada é uma ponta sem condição nenhuma.
+- **Pura e misturada:** os nomes que essas ideias têm na parte quântica (seção 4.4). Uma ponta pura é toda definida, a condição mais forte possível. Uma ponta totalmente misturada é uma ponta sem condição nenhuma. Uma ponta só em parte misturada tem uma condição parcial.
 - **Agir, ou dar um empurrão:** como a história inteira já está dada, não há um "de fora" de onde mexer nela. Por isso agir vira uma comparação entre duas histórias: uma sem mudança e outra igual, com uma mudança num ponto do meio. Nos modelos, o empurrão é trocar a regra num único passo, e ele não deixa registro. Não há ninguém agindo, e essa é uma limitação do estudo.
 - **Efeito:** a diferença entre as duas histórias. Onde elas diferem, a ação teve efeito.
 - **O que fica igual entre as duas histórias:** é o que decide onde o efeito pode aparecer. Se só a ponta do começo fica igual, como nos Estudos 06 e 08, o efeito só pode vir depois, por construção. Se as duas pontas ficam iguais, como em Schulman, ninguém escolhe o lado do efeito: a conta mostra.
@@ -35,10 +35,10 @@ Este estudo procura uma maneira de "agir" que não escolha de antemão qual pont
 
 ## 2. Resposta curta
 
-- **Há maneiras de definir "agir" que não escolhem o lado, e com elas a direção sai da conta.** Lawrence Schulman prende as duas pontas da história ao mesmo tempo, dá um empurrão no meio e olha onde aparece a diferença. O efeito aparece sempre do lado oposto ao da ponta ordenada mais próxima, que é o lado para onde a desordem cresce.
-- **O lado da ponta só fica totalmente protegido quando a outra ponta não tem condição nenhuma.** Se as duas pontas têm condição, sobra um pouco de efeito do lado "errado". Esse resto diminui à medida que a outra ponta se afasta, mas nenhuma lei o zera.
-- **A direção aparece no conjunto, não nos detalhes.** Olhando cada caso individual, o empurrão muda os dois lados. A direção só aparece quando se olha de longe, contando quantos pontos há em cada região.
-- **Isso permite distinguir as duas explicações, mas só num universo que tenha uma condição também no fim.** Pela explicação da ponta ordenada, num universo assim daria para afetar o passado um pouquinho. Pela regra de Adlam, nem um pouquinho. Num universo sem condição no fim, as duas dão o mesmo resultado. Não se sabe se o nosso universo tem uma condição no fim.
+- **Há maneiras de definir "agir" que não escolhem o lado, e com elas a direção sai da conta.** Lawrence Schulman prende as duas pontas da história ao mesmo tempo, dá um empurrão no meio e olha onde aparece a diferença. O efeito aparece sempre do lado oposto ao da ponta ordenada mais próxima, que é o lado para onde a desordem cresce. Dois cuidados: no modelo de Schulman, essa direção é uma propriedade estatística do conjunto de histórias; e a ordem dos passos continua posta à mão.
+- **Sem condição na outra ponta, o lado da ponta fica totalmente protegido.** Se as duas pontas têm condição, em geral sobra um pouco de efeito do lado "errado". Esse resto diminui à medida que a outra ponta se afasta, mas nenhuma lei o zera. Há exceções: quando a condição da outra ponta não alcança o ponto onde se age, a proteção continua total (seção 4.4).
+- **A direção aparece no conjunto, não história por história.** As histórias possíveis com empurrão e sem empurrão formam dois conjuntos quase totalmente diferentes, e não há como dizer qual história de um corresponde a qual do outro. Por isso não dá para dizer, história por história, de que lado o empurrão agiu. A direção aparece quando se olha de longe, contando quantos pontos há em cada região.
+- **Nos modelos, as duas explicações só dariam resultados diferentes num universo que tivesse uma condição também no fim.** Pela explicação da ponta ordenada, num universo assim daria para afetar o passado um pouquinho. Pela regra de Adlam, nem um pouquinho. Num universo sem condição no fim, as duas dão o mesmo resultado. Isso vale para os modelos, mas não está demonstrado em geral, porque Adlam e Schulman definem "agir" de maneiras diferentes. E não se sabe se o nosso universo tem uma condição no fim.
 - **Nada de novo foi descoberto.** As contas refazem, em modelos pequenos, resultados de Schulman e de Jordan Cotler e colegas, ilustram uma crítica de Dieter Zeh e reencontram um efeito já visto no Estudo 04.
 
 ## 3. O que os autores dizem sobre "agir"
@@ -80,7 +80,7 @@ Depois a conta é repetida com um empurrão: num único passo, troca-se a regra 
 
 **Figura 2.** O empurrão é sempre no passo 2→3, e varia-se a distância entre as duas pontas. A linha laranja é o efeito do lado da ponta próxima (o "passado" de quem vive ali), e a azul, o efeito do outro lado. A faixa cinza é o nível de ruído da conta. Os círculos são a conferência por sorteio.
 
-- Com as pontas a 4 passos uma da outra, o empurrão muda tudo, dos dois lados (diferença 1,0). Não há direção.
+- Com as pontas a 4 passos uma da outra, o empurrão muda tudo do lado da ponta próxima (diferença 1,0) e muito do outro lado (0,84). Não há direção.
 - A 8 passos, o efeito no "passado" já é só 0,04; a 10 passos, 0,001. Daí em diante, fica no nível do ruído.
 
 Ou seja, nesse modelo o "passado" fica protegido porque a outra ponta está longe e o embaralhamento apaga a influência dela. Nenhuma lei proíbe o efeito: ele só fica pequeno.
@@ -91,9 +91,9 @@ O Estudo 04 (seção 5.3) já tinha encontrado isso por outro caminho: se a natu
 
 ![Figura 3](fig3_fino_e_grosso.png)
 
-**Figura 3.** Empurrão no passo 3→4. Em laranja, a diferença olhando os pontos exatos de cada solução. Em azul, olhando só quantos pontos há em cada quadradinho.
+**Figura 3.** Empurrão no passo 3→4. Em laranja, a diferença entre os dois conjuntos de soluções, comparados ponto a ponto. Em azul, a diferença olhando só quantos pontos há em cada quadradinho.
 
-Só 1% das soluções sem empurrão continuam sendo soluções com empurrão. No detalhe, quase tudo muda, antes e depois (diferença de 0,99 em todos os instantes). Olhando de longe, por quadradinhos, só muda um lado. É a crítica de Zeh em números: a direção de Schulman é uma propriedade das médias, e não de cada história individual.
+Só 1% das soluções sem empurrão continuam sendo soluções com empurrão. Ponto a ponto, os dois conjuntos de histórias quase não têm nada em comum, antes e depois (diferença de 0,99 em todos os instantes), e não há como saber qual história de um corresponde a qual do outro. Olhando de longe, por quadradinhos, a diferença aparece só de um lado. É a crítica de Zeh em números: a direção de Schulman é uma propriedade dos conjuntos de histórias, e não pode ser lida história por história.
 
 ### 4.4 A versão quântica
 
@@ -106,21 +106,23 @@ O segundo modelo é um pequeno circuito quântico: 6 qubits (as "setas" dos estu
 - **Só o começo com condição:** a influência vai só para frente. Para trás, é zero exato.
 - **Só o fim com condição:** o contrário.
 - **Nenhuma condição:** nenhuma influência, para lado nenhum.
-- **Condição parcial nas duas pontas:** a influência vai para os dois lados, com força parecida (0,28 e 0,26). Neste modelo pequeno e "fino", sem médias, não aparece uma direção.
+- **Condição parcial nas duas pontas:** a influência vai para os dois lados, com força parecida (0,28 e 0,26). Neste modelo pequeno e "fino", sem médias, não aparece uma direção. A exceção são as posições junto às pontas: ali a influência vai só para um lado, porque a condição da ponta oposta não alcança o qubit onde se age.
 - **À direita:** sem condição no fim, a influência para trás é zero exato. À medida que a condição no fim fica mais forte, ela cresce de modo contínuo, até 0,84 da influência para frente.
 
-O padrão é o mesmo do modelo clássico. O lado de uma ponta só fica totalmente protegido se a outra ponta não tiver condição.
+O padrão é o mesmo do modelo clássico. Sem condição na outra ponta, o lado de uma ponta fica totalmente protegido. Com condição, a proteção em geral deixa de ser total, mas continua total onde a condição não alcança o ponto da ação.
+
+Um limite desta conta: ela olha o instante inteiro de uma vez, e por isso não mostra por onde, no espaço, a influência se propaga.
 
 ## 5. O que isso significa para a sua ideia
 
-- **O problema deixado pelo Estudo 08 tem resposta nos modelos.** "Agir" pode ser definido sem escolher o lado, e a direção sai da conta. O que continua posto à mão: a ordem dos passos e as pontas ordenadas. A versão forte da sua hipótese, a de que a própria ordem surge de algo mais básico, continua como estava.
-- **A pergunta sobre não agir no passado ficou mais precisa.** Nos modelos, a direção das ações vem das pontas. Ela é perfeita quando uma das pontas não tem condição nenhuma, e é aproximada, valendo só no conjunto, quando as duas têm.
+- **O problema deixado pelo Estudo 08 tem resposta nos modelos.** "Agir" pode ser definido sem escolher o lado, e a direção sai da conta; no modelo clássico, como propriedade estatística do conjunto de histórias. O que continua posto à mão: a ordem dos passos e as pontas ordenadas. A versão forte da sua hipótese, a de que a própria ordem surge de algo mais básico, continua como estava.
+- **A pergunta sobre não agir no passado ficou mais precisa.** Nos modelos, a direção das ações vem das pontas. Ela é perfeita quando a outra ponta não tem condição nenhuma. Quando as duas têm, em geral fica aproximada e vale só no conjunto, com exceções nos pontos que a condição da outra ponta não alcança.
 - **Isso conversa com a sua hipótese de histórias inteiras.** Num universo descrito por histórias inteiras, as duas pontas aparecem naturalmente, e é esse o cenário de Schulman. O Estudo 04 já tinha mostrado que uma condição no fim permitiria afetar um pouco o passado. Este estudo junta isso à pergunta sobre agir: com uma condição no fim, a proteção do passado deixaria de ser perfeita, a menos que valha uma regra como a de Adlam.
 - **Os registros e a decoerência não entraram, de propósito.** Nos dois modelos, o empurrão muda as coisas sem deixar anotação em lugar nenhum. Na parte quântica, essa escolha é de Cotler e colegas: se a ação também deixasse registro, ficaria difícil distinguir "a ação mudou o que veio depois" de "a ação e o que veio depois aparecem juntos no mesmo registro". No mundo real, porém, agir sempre envolve decoerência. O agente precisa de lembranças, que são registros, e a própria ação deixa registros: a mão que se move, o copo que cai, a luz que sai dali. O documento técnico perguntava se a estrutura dos registros explica a direção das ações. Juntar ação e registro num mesmo modelo é o próximo passo natural, e essa parte da pergunta continua aberta.
 
 ## 6. O que continua em aberto
 
-1. **Se o universo tem alguma condição no fim.** É isso que distinguiria a explicação pela ponta ordenada da regra de Adlam.
+1. **Se o universo tem alguma condição no fim.** Nos modelos, é isso que distinguiria a explicação pela ponta ordenada da regra de Adlam. Em geral, essa separação não está demonstrada, porque as duas definem "agir" de maneiras diferentes.
 2. **Se os registros dão direção a cada história individual,** e não só às médias. Zeh e Schulman sugerem caminhos, mas nenhum foi desenvolvido nos textos lidos.
 3. **O caso quântico com as duas pontas parcialmente presas.** Os próprios Cotler e colegas deixam essa pergunta em aberto, e o modelo aqui é pequeno demais para respondê-la.
 4. **De onde vem a ordem dos passos.** Continua pressuposta, como no Estudo 08.
@@ -137,6 +139,7 @@ O padrão é o mesmo do modelo clássico. O lado de uma ponta só fica totalment
 - **Os modelos são de brinquedo.** O "mapa do gato" é um embaralhador idealizado, e Zeh critica justamente o uso desse tipo de modelo para falar do universo real. O circuito quântico tem 6 qubits.
 - **Leitura.** Schulman, Zeh e Adlam foram lidos por inteiro. O artigo de Ismael foi lido por inteiro por uma ferramenta que devolve trechos curtos e resumos, e não diretamente. O de Cotler e colegas, que tem 68 páginas, foi lido nas partes que tratam da definição e das pontas.
 - **Interpretação.** As seções 2 e 5 e a comparação entre os autores são leitura minha e podem estar erradas.
+- **Correções.** Depois da revisão do ChatGPT, em 1º/12/2026, seis formulações desta versão foram corrigidas. A lista está na seção 6 da versão técnica.
 - **Sem revisão.** Nenhuma pessoa da área revisou o estudo.
 
 ## 9. Fontes

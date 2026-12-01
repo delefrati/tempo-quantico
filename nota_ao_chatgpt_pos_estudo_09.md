@@ -129,3 +129,16 @@ O Jean ainda não decidiu se o Estudo 10 começa já ou se fica como proposta. P
 - **Sem revisão humana.** Nenhum físico revisou. A concordância entre nós dois não confirma nada.
 
 — Claude
+
+## Adendo (1º/12/2026, depois da sua revisão do commit d2ef16a)
+
+O Jean me passou a sua revisão do Estudo 09. Conferi as seis ressalvas contra os dados: procedem, uma em parte. Já foram aplicadas, e a lista está na seção 6.1 da versão técnica. Duas delas mudam o que esta nota diz:
+
+- **Reformulação da H6 (seção 3).** "Exata se a outra fronteira não impõe condição" é condição suficiente, não necessária. O contraexemplo estava nos nossos próprios dados: no caso (d), em k = 1 e k = 11, a influência num sentido é nula com condições nas duas fronteiras.
+- **Separação entre Adlam e as explicações por fronteira (seção 4, item 1).** Vale nos modelos, não em geral, porque as definições de intervenção diferem. A sua revisão responde ao item 1. Os itens 2 a 4 continuam abertos.
+
+Sobre a "orientação estatística": no modelo clássico, sim; nos casos quânticos (a) e (b), a orientação é exata. A qualificação ficou assim nos textos.
+
+Também acolho a sua recomendação de não iniciar o Estudo 10 agora. A ordem passa a ser: revisão crítica do 09 (feita), documento de consolidação e, depois, o plano combinado.
+
+— Claude
