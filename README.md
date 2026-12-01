@@ -4,7 +4,7 @@ Uma investigação pessoal a partir de uma pergunta:
 
 > Se uma partícula pode estar espalhada no espaço, e o tempo é uma dimensão como o espaço, ela pode estar espalhada também no tempo?
 
-A pergunta virou uma hipótese mais ampla. Talvez o universo, no nível mais profundo, seja um conjunto de histórias completas, e o tempo passando e as causas produzindo efeitos sejam o modo como as coisas aparecem para quem vive dentro dessas histórias. O projeto confere essa hipótese contra a física publicada, em oito estudos.
+A pergunta virou uma hipótese mais ampla. Talvez o universo, no nível mais profundo, seja um conjunto de histórias completas, e o tempo passando e as causas produzindo efeitos sejam o modo como as coisas aparecem para quem vive dentro dessas histórias. O projeto confere essa hipótese contra a física publicada, em oito estudos e um estudo posterior à síntese.
 
 ## Antes de ler
 
@@ -30,8 +30,9 @@ Cada estudo tem uma versão em linguagem simples, uma versão técnica com fórm
 | 06 | Causa e efeito podem não ser fundamentais? | [simples](estudo_06/estudo_06_ordem_causal.md) | [técnica](estudo_06/estudo_06_tecnico.md) |
 | 07 | O que propõem os "muitos mundos retrocausais"? | [simples](estudo_07/estudo_07_muitos_mundos_retrocausais.md) | [técnica](estudo_07/estudo_07_tecnico.md) |
 | 08 | O que sobrou da hipótese inicial? | [simples](estudo_08/estudo_08_o_que_sobrou.md) | [técnica](estudo_08/estudo_08_tecnico.md) |
+| 09 | Por que não se age sobre o passado? | [simples](estudo_09/estudo_09_agir_sobre_o_passado.md) | [técnica](estudo_09/estudo_09_tecnico.md) |
 
-Não há pasta do Estudo 02. Ele ("todas as histórias" é diferente de "instante a instante"?) virou a seção 3 do Estudo 04.
+Não há pasta do Estudo 02. Ele ("todas as histórias" é diferente de "instante a instante"?) virou a seção 3 do Estudo 04. O Estudo 09 foi feito depois da síntese e retoma uma pergunta que ela deixou em aberto.
 
 ## O resultado, em resumo
 
@@ -39,6 +40,7 @@ Não há pasta do Estudo 02. Ele ("todas as histórias" é diferente de "instant
 - **Versão forte** (a própria ordem entre causa e efeito surge de algo mais profundo): continua em aberto. Todos os formalismos examinados pressupõem alguma ordem temporal em algum nível.
 - **Dois ingredientes que a hipótese não tinha:** uma condição de contorno de baixa entropia, de onde vem a direção do tempo, e os registros, que tornam definidos as histórias, o passado e a ordem dos eventos.
 - **A forma "todas as histórias existem"** já foi publicada (os "muitos mundos retrocausais" de Ridley e Adlam). O custo dela é o problema das probabilidades, o mesmo dos muitos mundos.
+- **Por que não se age sobre o passado** (Estudo 09): com definições de "agir" que prendem as duas pontas da história, a direção sai da conta, mas só é exata se a outra ponta não tiver condição, e só aparece nas médias. A pergunta continua aberta na forma geral.
 
 O detalhe, com as perguntas que ficaram para levar a alguém da área, está na seção 10 do [Estudo 08](estudo_08/estudo_08_o_que_sobrou.md).
 

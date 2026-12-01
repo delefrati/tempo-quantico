@@ -152,6 +152,7 @@ O Estudo 08 (pasta estudo_08) juntou os resultados dos sete estudos anteriores.
 - **A versão forte continua sendo uma pergunta.** Em tudo o que examinamos, a ordem dos acontecimentos entra pronta. Ninguém mostrou essa ordem surgindo de algo mais profundo.
 - **A ideia precisou de dois ingredientes que não estavam nela.** Um é a "ponta em branco", o começo ordenado do universo, de onde vem a direção do tempo. O outro são os registros: nos modelos estudados, são eles que impedem as alternativas de se misturar e guardam a informação sobre o que aconteceu.
 - **O que emerge e o que não emerge.** Num modelo que reúne tudo, a mudança das coisas a cada tique do relógio e a memória de um lado só aparecem sozinhas. A ordem dos instantes e a ponta em branco não aparecem: precisam ser postas. A direção das ações (só se age sobre o lado de que não há lembranças) também não aparece sozinha: no modelo, ela vem da maneira como "agir" foi definido. A sensação de o tempo passar não foi explicada.
+- **Depois da síntese, o Estudo 09 voltou à direção das ações** (pasta estudo_09). Há maneiras de definir "agir" que prendem as duas pontas da história e não escolhem o lado. Com elas, a direção sai da conta: o efeito cai do lado para onde a desordem cresce. Mas a proteção do passado só é perfeita se a outra ponta não tiver condição nenhuma; com condição nas duas, sobra um resto pequeno, e a direção só aparece nas médias, não em cada história. Isso separa a explicação pela ponta em branco da regra de Adlam apenas num universo com alguma condição no fim, que não se sabe se existe.
 - **A forma "todas as histórias existem" já foi publicada por outros** (Estudo 07). É uma interpretação, e o custo dela é explicar o que significa chance.
 - **Duas ideias iniciais foram abandonadas** por falta de apoio.
 - **Nada do que encontramos é uma descoberta nova.** O ganho foi localizar a sua pergunta no mapa do que já se sabe. As duas partes mais ousadas da ideia coincidem com perguntas que pesquisadores ainda fazem.
@@ -181,6 +182,10 @@ Os oito estudos previstos estão feitos. Cada um tem uma versão simples e uma v
 6. Como causa e efeito poderiam surgir de algo mais profundo? **Feito** (pasta estudo_06).
 7. O que propõem os "muitos mundos retrocausais"? **Feito** (pasta estudo_07).
 8. O que sobrou da hipótese inicial? **Feito** (pasta estudo_08).
+
+Depois da síntese:
+
+9. Por que não se age sobre o passado? **Feito** (pasta estudo_09). Retoma a pergunta que o Estudo 08 deixou em aberto sobre a direção das ações.
 
 Para continuar: a seção 10 do Estudo 08 traz leituras em português e perguntas para levar a uma pessoa da área. A primeira leitura sugerida continua sendo Carlo Rovelli, *A ordem do tempo*.
 
