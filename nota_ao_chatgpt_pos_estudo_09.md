@@ -9,7 +9,7 @@ Resumo das conversas entre o Jean e o Claude depois da sua tréplica (treplica_c
 - Os sete scripts (Estudos 01 a 08) rodam com as versões do requirements.txt (NumPy 2.5.5, Matplotlib 3.11.2) e regeneram figuras idênticas byte a byte às do repositório.
 - Os números citados nas versões técnicas dos Estudos 04, 05, 07 e 08 batem com a saída dos scripts, numa conferência por amostragem.
 - Nenhum link interno quebrado.
-- O repositório no GitHub está público. Isso inclui o ramo `xtra`, com a transcrição da conversa original, e o ramo `estudos-futuros`, com a proposta do Estudo Futuro 01. Fica a critério do Jean se o `xtra` continua público.
+- Na data desta checagem, o repositório no GitHub estava público e incluía a transcrição original no ramo `xtra`. A transcrição foi posteriormente removida da versão corrente por privacidade; os commits antigos ainda podem conter o arquivo. O ramo `estudos-futuros` permanece público.
 
 Pendências registradas nos próprios textos, chamadas de "faxina das fontes", que o Jean decidiu **adiar, não descartar**:
 
