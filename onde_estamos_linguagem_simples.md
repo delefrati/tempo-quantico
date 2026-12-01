@@ -1,6 +1,6 @@
 # Tempo quântico: onde estamos, em linguagem simples
 
-27 de novembro de 2026, atualizado em 28 de novembro com o fecho dos oito estudos. Este é o documento principal do projeto para leitura. A versão técnica (hipotese_consistencia_quantica_v0.4.md) fica guardada como referência e não precisa ser lida.
+27 de novembro de 2026, atualizado em 28 de novembro com o fecho dos oito estudos e em 1º de dezembro com o Fundamentos 01. Este é o documento principal do projeto para leitura. A versão técnica (hipotese_consistencia_quantica_v0.4.md) fica guardada como referência e não precisa ser lida.
 
 ## 1. A pergunta
 
@@ -52,9 +52,11 @@ O Estudo 07 (pasta estudo_07) examinou a proposta publicada em que todas as hist
 
 ### 3.3 Precisa existir um "agora" universal?
 
-**Resposta curta: não.**
+**Resposta curta: não, a física não precisa de um.**
 
-A relatividade de Einstein mostrou que duas pessoas em movimento uma em relação à outra discordam sobre quais eventos acontecem "ao mesmo tempo". Não há um presente único válido para o universo todo. Isso abre espaço para a visão chamada **universo-bloco**: passado, presente e futuro existem igualmente, como as páginas de um livro já escrito. A versão mínima da sua hipótese é, em essência, o universo-bloco com regras quânticas.
+A relatividade de Einstein mostrou que duas pessoas em movimento uma em relação à outra discordam sobre quais eventos acontecem "ao mesmo tempo". A teoria não tem um presente único válido para o universo todo, e nenhum experimento detecta um. Daí não se segue que ele não exista: dá para imaginar um "agora" escondido, sem contradizer nenhuma medida. Isso abre espaço para a visão chamada **universo-bloco**: passado, presente e futuro existem igualmente, como as páginas de um livro já escrito. A relatividade permite essa visão, mas não a demonstra. A versão mínima da sua hipótese é, em essência, o universo-bloco com regras quânticas.
+
+*Corrigido em 1º/12/2026 após o Fundamentos 01 (seção 5.1 da versão técnica). Antes, este trecho dizia que "não há um presente único válido para o universo todo", como se isso fosse resultado da física; é interpretação.*
 
 ### 3.4 O tempo pode surgir "de dentro"?
 
@@ -124,12 +126,13 @@ O Estudo 06 (pasta estudo_06) examinou isso a fundo:
 ## 4. Resumo em três caixas
 
 **Estabelecido (física aceita)**
-- Não existe um "agora" universal.
+- A física não contém nem detecta um "agora" universal. (Até 1º/12/2026 estava escrito "não existe um 'agora' universal", o que é interpretação; ver Fundamentos 01.)
 - Descrever por "todas as histórias" dá os mesmos resultados que descrever instante a instante.
 - Há incerteza sobre o instante em que eventos quânticos ocorrem.
 - Não é possível enviar mensagens ao passado.
 
 **Interpretação (coerente, mas não decidível por experimento hoje)**
+- Não existe nenhum "agora" universal, nem escondido.
 - Passado, presente e futuro existem igualmente (universo-bloco).
 - Todas as histórias possíveis existem de verdade.
 - O tempo é uma relação entre partes do universo, não algo fundamental.
@@ -168,6 +171,7 @@ O Estudo 08 (pasta estudo_08) juntou os resultados dos sete estudos anteriores.
 - A seção 3.8 foi ilustrada com cálculos e suas fontes conferidas no Estudo 06 (pasta estudo_06).
 - A leitura em que todas as histórias existem (3.2) foi examinada no Estudo 07 (pasta estudo_07), com os dois artigos centrais lidos por inteiro.
 - A seção 5 resume o Estudo 08 (pasta estudo_08), que conferiu num único modelo se os resultados anteriores se encaixam.
+- A seção 3.3 foi conferida no Fundamentos 01 (pasta fundamentos_01), que estudou a relatividade especial e corrigiu um ponto dela.
 - Se algo aqui parecer estranho ou importante demais, vale perguntar a uma pessoa da área.
 
 ## 7. Os estudos
@@ -186,6 +190,11 @@ Os oito estudos previstos estão feitos. Cada um tem uma versão simples e uma v
 Depois da síntese:
 
 9. Por que não se age sobre o passado? **Feito** (pasta estudo_09). Retoma a pergunta que o Estudo 08 deixou em aberto sobre a direção das ações.
+
+Depois da consolidação (consolidacao_estudos_01_a_09.md), começou uma série de estudos de base, a série Fundamentos, com numeração própria. Cada um estuda uma teoria nos termos dela, sem procurar ligação com a sua hipótese:
+
+- Fundamentos 01. O que a relatividade especial diz sobre o tempo? **Feito** (pasta fundamentos_01).
+- Fundamentos 02 (física estatística) e 03 (informação quântica): previstos.
 
 Para continuar: a seção 10 do Estudo 08 traz leituras em português e perguntas para levar a uma pessoa da área. A primeira leitura sugerida continua sendo Carlo Rovelli, *A ordem do tempo*.
 

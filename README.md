@@ -36,6 +36,14 @@ Cada estudo tem uma versão em linguagem simples, uma versão técnica com fórm
 
 Não há pasta do Estudo 02. Ele ("todas as histórias" é diferente de "instante a instante"?) virou a seção 3 do Estudo 04. O Estudo 09 foi feito depois da síntese e retoma uma pergunta que ela deixou em aberto.
 
+### Série Fundamentos
+
+Depois da consolidação, começou uma série de estudos de base, com numeração própria. Cada um estuda uma teoria nos termos dela, sem procurar ligação com a hipótese, e segue o mesmo formato dos estudos.
+
+| Fundamentos | Pergunta | Simples | Técnica |
+|---|---|---|---|
+| 01 | O que a relatividade especial diz sobre o tempo? | [simples](fundamentos_01/fundamentos_01_o_tempo_na_relatividade.md) | [técnica](fundamentos_01/fundamentos_01_tecnico.md) |
+
 ## O resultado, em resumo
 
 - **Versão mínima** (o universo descrito como histórias inteiras, sem instante privilegiado, com o tempo percebido de dentro): é uma leitura legítima da física atual. Dá as mesmas previsões da mecânica quântica comum, então é uma interpretação, não uma teoria nova.
@@ -64,10 +72,12 @@ Antes dos estudos, a hipótese foi escrita como documento técnico e revisada em
 - [resposta_ao_chatgpt_v0.2.md](resposta_ao_chatgpt_v0.2.md) e [resposta_ao_claude_v0.3.md](resposta_ao_claude_v0.3.md): a troca de revisões que levou à v0.4.
 - [revisao_chatgpt_pos_estudo_08.md](revisao_chatgpt_pos_estudo_08.md), [resposta_ao_chatgpt_pos_estudo_08.md](resposta_ao_chatgpt_pos_estudo_08.md) e [treplica_chatgpt_pos_estudo_08.md](treplica_chatgpt_pos_estudo_08.md): a revisão crítica feita depois dos oito estudos.
 - [nota_ao_chatgpt_pos_estudo_09.md](nota_ao_chatgpt_pos_estudo_09.md): o resumo enviado ao ChatGPT depois do Estudo 09, com os pontos a conferir e o plano de um possível Estudo 10.
+- [treplica_chatgpt_consolidacao_01_a_09.md](treplica_chatgpt_consolidacao_01_a_09.md): a revisão crítica do ChatGPT à consolidação, que propôs a série Fundamentos.
+- [nota_ao_chatgpt_pos_fundamentos_01.md](nota_ao_chatgpt_pos_fundamentos_01.md): o resumo enviado ao ChatGPT depois do Fundamentos 01, com os pontos a conferir.
 
 A concordância entre os dois modelos não confirma nada. Ela só indica que nenhum dos dois achou mais erros.
 
 ## Licença
 
 - Textos e figuras: [Creative Commons Atribuição 4.0 Internacional (CC BY 4.0)](LICENSE). Pode copiar, adaptar e redistribuir, inclusive para fins comerciais, desde que cite a fonte.
-- Scripts em Python (`calculos_estudo_NN.py`) e `requirements.txt`: [MIT](LICENSE-CODIGO).
+- Scripts em Python (`calculos_estudo_NN.py`, `calculos_fundamentos_NN.py`) e `requirements.txt`: [MIT](LICENSE-CODIGO).

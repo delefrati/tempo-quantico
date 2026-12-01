@@ -89,7 +89,7 @@ Os mecanismos que os estudos explicam. Para cada um: por que acontece e quando p
 5. **O que conta como "macroscópico".** A escolha dos quadradinhos. Estudo 09.
 6. **A definição de "agir".** Ela decidiu o resultado nos Estudos 06 e 08; no 09 foi trocada por definições com as duas pontas, que ainda não incluem um agente.
 7. **Modelos minúsculos captam o essencial.** Todos os estudos.
-8. **O universo-bloco como moldura.** A relatividade mostra que não há um "agora" universal, o que motiva o bloco, mas não o demonstra.
+8. **O universo-bloco como moldura.** A relatividade não contém nem detecta um "agora" universal, o que motiva o bloco, mas não o demonstra. (Ajustado em 1º/12/2026 após o Fundamentos 01, seção 6: antes dizia que a relatividade "mostra que não há" um "agora" universal, o que é interpretação.)
 9. **As escolhas de representação, ontologia e ordem causal andam juntas.** Não andam necessariamente (seção 6).
 
 ## 5. Erros que ainda podemos estar cometendo

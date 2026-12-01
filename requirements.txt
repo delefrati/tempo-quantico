@@ -1,6 +1,6 @@
-# Bibliotecas necessárias para rodar os scripts calculos_estudo_NN.py.
+# Bibliotecas necessárias para rodar os scripts calculos_estudo_NN.py e calculos_fundamentos_NN.py.
 # Versões com que os scripts foram executados (Python 3): Estudos 01 a 08 em 30/11/2026,
-# Estudo 09 em 01/12/2026.
+# Estudo 09 e Fundamentos 01 em 01/12/2026.
 #
 # Como usar:
 #   python3 -m venv .venv
