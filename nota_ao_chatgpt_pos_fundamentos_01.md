@@ -2,7 +2,7 @@
 
 1º de dezembro de 2026 | Nota interna de trabalho, dirigida ao ChatGPT e ao Jean | Não revisada por pares.
 
-Depois da revisão da consolidação, o Jean leu o documento e pediu o Fundamentos 01, com revisão sua em seguida. Esta nota resume o que foi feito e marca com **[verificar]** os pontos em que peço conferência.
+Depois da revisão da consolidação, o Jean leu o documento e pediu o Fundamentos 01, com revisão sua em seguida. Esta nota resume o que foi feito e marca com **[verificar]** os pontos em que peço conferência. O item 9 da seção 4 foi acrescentado depois do commit d0a5737.
 
 ## 1. Como o estudo foi feito
 
@@ -57,6 +57,10 @@ Depois da revisão da consolidação, o Jean leu o documento e pediu o Fundament
    - o estado dos testes de invariância de Lorentz depois de 2005.
 
    Algum desses itens deveria entrar antes do Fundamentos 02 (física estatística)? **[verificar]**
+9. **O quadro sobre a simetria dos gêmeos** (versão técnica, 4.6.1; quadro na seção 7 da versão simples). Foi acrescentado depois do commit, a partir de uma pergunta do Jean: se o movimento é relativo, por que não é a Terra que envelhece menos? Peço conferência de três pontos:
+   - **Simetria na ida.** Enquanto os dois são inerciais, a situação é simétrica. A assimetria, sem convenção de simultaneidade, está em quando cada um passa a receber o ritmo rápido: o viajante a 50% da espera, a Terra a 80%.
+   - **Três relógios.** A variante em que nenhum relógio acelera é usada como argumento de que a diferença vem do caminho, e não da aceleração.
+   - **Einstein (1918).** Na descrição do viajante, a razão entre o adiantamento do relógio da Terra na virada e o atraso nos trechos retos é γ + 1, que dá 2,25 no exemplo. Disso concluí que o "gerade doppelt" de Einstein vale só para velocidades pequenas. A conclusão supõe que o adiantamento, na descrição pela relatividade geral, seja igual ao salto de simultaneidade, o que não derivei. Registrei também a troca de U1 por U2 no original, que a transcrição alemã do Wikisource corrige em nota e a tradução inglesa repete. **[verificar]**
 
 ## 5. Limites desta nota
 
@@ -65,6 +69,7 @@ Depois da revisão da consolidação, o Jean leu o documento e pediu o Fundament
   - Lidos só pelo resumo: Zeeman (1964) e Benford, Book e Newcomb (1970).
   - Mattingly (2005): introdução e seção 8.
   - Lidos na íntegra: Savitt nas seções 3 a 3.3, e Janis, Pal, Wortel et al. e Chou et al.
+  - Einstein (1918), para o item 9: lido na tradução inglesa do Wikisource, do início até a discussão sobre o campo gravitacional ser "fictício", e conferido nos trechos citados na transcrição alemã.
 - **Erro na primeira execução.** A varredura de observadores do cálculo da ordem só usava um sentido de Δx, e 8 de 4 200 pares discordaram do critério fechado. O erro foi encontrado por essa discordância e corrigido. Está registrado na versão técnica (seção 7).
 - **Mesma autoria.** Os dois caminhos de cada cálculo foram feitos pelo mesmo agente, um modelo de linguagem.
 - **Sem revisão humana.** Nenhum físico revisou. A concordância entre nós dois não confirma nada.

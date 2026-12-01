@@ -6,14 +6,14 @@
 
 ## Resumo
 
-Pergunta norteadora, como formulada na tréplica do ChatGPT (seção 6.1): "o que a relatividade especial estabelece sobre a natureza do tempo, independentemente de nossa hipótese quântica?". A teoria é tratada nos seus próprios termos. O Estudo Futuro 01 não foi aberto, e nenhuma ligação com muitos mundos ou retrocausalidade foi procurada. Há nove cálculos, todos de reprodução ou de ilustração; nenhum testa hipótese. Classes e critérios foram fixados antes da execução (seção 3), e cada resultado, exceto a ordem de grandeza da seção 4.8, foi obtido por pelo menos dois caminhos.
+Pergunta norteadora, como formulada na tréplica do ChatGPT (seção 6.1): "o que a relatividade especial estabelece sobre a natureza do tempo, independentemente de nossa hipótese quântica?". A teoria é tratada nos seus próprios termos. O Estudo Futuro 01 não foi aberto, e nenhuma ligação com muitos mundos ou retrocausalidade foi procurada. Há nove cálculos, mais um acréscimo ao dos gêmeos (C3a′, feito depois da primeira versão), todos de reprodução ou de ilustração; nenhum testa hipótese. Classes e critérios foram fixados antes da execução (seção 3), e cada resultado, exceto a ordem de grandeza da seção 4.8, foi obtido por pelo menos dois caminhos.
 
 Resultados:
 
 - **(i) Simultaneidade.** Dois eventos simultâneos para a plataforma ficam separados por 1,5 s para um trem a 0,6c, quando eles estão a ±1 segundo-luz. A transformação de Lorentz e o procedimento de radar de Einstein (1905, §1), executado com raios de luz, concordam a 4 × 10⁻¹⁶.
 - **(ii) Ordem.** Em 4 200 pares de eventos, cada um visto por 442 observadores, nenhum par tipo tempo (1 009) ou tipo luz (200) teve a ordem invertida. Todos os 2 991 pares tipo espaço tiveram, para algum observador. O critério fechado |Δx| > c|Δt| concorda em 4 200 de 4 200 casos. O intervalo é invariante a 7 × 10⁻¹⁰.
 - **(iii) Sinal mais rápido que a luz.** Um sinal a 4c, respondido por um foguete a 0,8c, volta à Terra em t = 0,5625, antes de ter saído (t = 1). A condição "chega antes de sair", v > 2u/(1 + u²), coincide com a conta direta nos 5 940 casos da grade.
-- **(iv) Tempo próprio.** No exemplo de Wortel, Malin e Semon (2007), a Terra envelhece 10 anos e o viajante 8, pelos três caminhos. Na virada, a leitura do relógio da Terra atribuída pelo viajante salta de 3,2 para 6,8 anos.
+- **(iv) Tempo próprio.** No exemplo de Wortel, Malin e Semon (2007), a Terra envelhece 10 anos e o viajante 8, pelos três caminhos. Na virada, a leitura do relógio da Terra atribuída pelo viajante salta de 3,2 para 6,8 anos. Na ida, a situação é simétrica; a assimetria está em quando cada um passa a receber o ritmo rápido (viajante a 50% da espera, Terra a 80%). Na variante de três relógios, nenhum acelera e o resultado é o mesmo (4.6.1, acrescentado depois da primeira versão).
 - **(v) Múons do CERN.** A previsão γτ é 64,431 µs. Os valores medidos (Bailey et al. 1977, lidos em fontes secundárias) são 64,419(58) µs para µ⁺ e 64,368(29) µs para µ⁻, a −1,8 × 10⁻⁴ e −9,8 × 10⁻⁴ da previsão. A aceleração própria é 1,1 × 10¹⁹ m/s², cerca de 10¹⁸ g.
 - **(vi) Andrômeda.** A distância entre A e B, 5,72 dias, reproduz o "about 5 ¾ days apart" do verbete de Savitt na Stanford Encyclopedia of Philosophy. Para o ponto C, a conta dá 5,72 dias, e não os "about 11 ½ days after O" do verbete. O próprio verbete atribui cerca de 3 dias a cada pedestre (§3.2), valor coerente com a conta e que dá 5¾ para C. A discrepância não afeta o argumento.
 
@@ -149,6 +149,7 @@ Os critérios abaixo foram escritos antes de rodar o script. Nenhum cálculo é 
 | C2a Ordem dos pares | Reprodução (teorema da teoria) | 100% dos pares tipo tempo e tipo luz sem inversão; inversão para tipo espaço exatamente quando a velocidade crítica < c; intervalo invariante a 10⁻⁹ | Minkowski 1908, §III |
 | C2b Sinal a 4c | Ilustração | Dois caminhos < 10⁻⁹; condição fechada × numérica sem discordância | Benford et al. 1970 (resumo) |
 | C3a Gêmeos | Reprodução | 10 e 8 anos; salto de 3,2 para 6,8; contagens inteiras de sinais | Wortel et al. 2007, apêndice II |
+| C3a′ Gêmeos: simetria e três relógios | Ilustração | Na ida, cada gêmeo recebe os sinais do outro com o mesmo espaçamento no próprio relógio. Momento em que cada um passa a receber o ritmo rápido: viajante na idade 4 (50% da espera), Terra em t = 8 (80%). Três relógios, todos inerciais: o de volta chega com 8 anos pela integral do tempo próprio e pela transformação de Lorentz de cada trecho, diferença < 10⁻⁹. Na descrição do viajante, razão entre o adiantamento do relógio da Terra na virada e o atraso dele nos trechos retos: números do C3a × forma fechada γ + 1, diferença < 10⁻⁹; a razão tende a 2 quando v → 0 | Mesmos números do C3a; Einstein 1918 ("gerade doppelt") |
 | C3b Múons do CERN | Reprodução | \|medido/(γτ) − 1\| ≤ 2 × 10⁻³; média ponderada = 64,378 ± 0,026 µs; aceleração própria ~1,1 × 10¹⁹ m/s²; Monte Carlo a menos de 3 erros | Bailey et al. 1977 via [11]–[13] |
 | C3c Relógios ópticos | Ilustração | Ordem de grandeza; o artigo não tabela os pontos | Chou et al. 2010 |
 | C3d Múon atmosférico | Ilustração | Duas descrições iguais; Monte Carlo a menos de 3 erros. Números escolhidos, não de experimento | — |
@@ -158,7 +159,7 @@ Duas mudanças foram feitas depois da primeira execução, e as duas estão regi
 - correção de um erro de programação no C2a;
 - uma segunda leitura do ponto C no C1b.
 
-Nenhum critério foi alterado.
+Nenhum critério foi alterado. O C3a′ foi acrescentado depois da primeira versão do estudo (commit d0a5737), a partir de uma pergunta do Jean sobre a simetria entre os gêmeos; o critério dele foi escrito antes de rodar a parte nova.
 
 ## 4. Resultados
 
@@ -244,6 +245,37 @@ O caso é o de Wortel, Malin e Semon (2007, apêndice II): v = 0,6c, estrela a D
 **O salto na virada.** No evento da virada, o viajante tem 4 anos. O plano de simultaneidade do referencial de ida corta a Terra em t = 3,2. O do referencial de volta corta em t = 6,8. Lorentz e radar concordam a 10⁻⁶. O salto de 3,6 anos é 2vD/c², que é igual a 2γvD_T/c² com D_T = D/γ = 2,4 anos-luz, a distância no referencial do viajante. Wortel et al. escrevem "2γvD/c² = 2(1.8 c-year) = 3.6"; o número confere se D ali é a distância no referencial do viajante.
 
 O salto não é algo que o viajante veja. Os sinais recebidos variam de modo contínuo (figura 3). O salto é uma mudança na convenção de simultaneidade quando o viajante troca de referencial.
+
+### 4.6.1 Simetria e reencontro (C3a′)
+
+Acrescentado depois do commit d0a5737, a partir de uma objeção comum: se o movimento é relativo, por que não é a Terra que envelhece menos?
+
+**Na ida, a situação é simétrica.** Cada gêmeo recebe os sinais do outro a cada 2,000000 anos do próprio relógio. Esse é o fator Doppler 0,5 nos dois sentidos. Enquanto os dois são inerciais, cada um atribui ao relógio do outro o ritmo 1/γ, e não há contradição: os relógios não estão juntos, e a comparação depende da simultaneidade de cada um (4.1).
+
+**A assimetria aparece em quando cada um passa a receber o ritmo rápido.**
+
+| | Muda para o ritmo rápido | Fração da espera em ritmo lento | Sinais lentos + rápidos |
+|---|---|---|---|
+| Viajante | na virada, idade 4,000000 de 8 | 50% | 2 + 8 = 10 |
+| Terra | quando chega a luz da virada, t = 8,000000 de 10 | 80% | 4 + 4 = 8 |
+
+Os ritmos são os mesmos para os dois (0,5 e 2). O que difere é a duração de cada um, e a diferença vem de só o viajante ter trocado de referencial inercial. Esses números não dependem de convenção de simultaneidade.
+
+**Três relógios, todos inerciais.**
+- O relógio A passa pela Terra a +0,6c, acertado com o relógio dela em 0, e chega à estrela marcando 4,000000000.
+- Ali cruza com o relógio B, que vem a −0,6c e acerta o seu pelo de A.
+- B chega à Terra marcando 8,000000000, quando a Terra marca 10.
+
+O resultado sai por dois caminhos, a integral do tempo próprio em cada trecho e a transformação de Lorentz de cada trecho para o referencial do próprio relógio, com diferença 0. Nenhum relógio acelera. A diferença de 2 anos vem da geometria do caminho A + B, quebrado no cruzamento, e não de uma aceleração. Isso é coerente com a virada suave (4.6), em que uma virada mais longa reduz a diferença, e com a hipótese do relógio (4.7).
+
+**A descrição do próprio viajante (Einstein 1918).** Einstein respondeu a esta objeção num diálogo de 1918 [15]:
+- Pela relatividade especial, os dois referenciais "keineswegs gleichberechtigte Systeme sind" ("não são de modo algum sistemas equivalentes"), porque a teoria afirma a equivalência "nur aller galileischen (unbeschleunigten) Koordinatensysteme" ("só de todos os sistemas de coordenadas galileanos, isto é, não acelerados").
+- Pela relatividade geral, é possível descrever tudo no referencial do viajante. Nele, durante a virada surge um campo gravitacional, e o relógio da Terra fica num ponto de potencial mais alto, onde os relógios andam mais rápido. Esse adiantamento compensa com sobra o atraso dos trechos retos.
+- Einstein afirma que o adiantamento é "gerade doppelt" ("exatamente o dobro") do atraso, sem mostrar a conta.
+
+Pelos números do C3a, na descrição do viajante o relógio da Terra avança 6,4 anos nos trechos retos, um atraso de 1,6, e 3,6 na virada: 10 no total. A razão adiantamento/atraso é 2,25. Ela é igual a γ + 1 nos dígitos impressos e tende a 2 quando v → 0 (2,005 a 0,1c; 2,0000005 a 0,001c). Na leitura desta análise, o "exatamente o dobro" de Einstein vale para velocidades pequenas. Isso pressupõe que o adiantamento na descrição pela relatividade geral seja igual ao salto de simultaneidade, o que não foi derivado aqui.
+
+A versão inglesa do Wikisource diz que, na fase 3, é U2 (o viajante) que está no potencial mais alto. A transcrição alemã do Wikisource traz U1 e informa, em nota, que o original de 1918 trazia U2 por engano; a tradução inglesa repete o engano.
 
 ### 4.7 Múons no anel do CERN (C3b)
 
@@ -376,12 +408,14 @@ Código: calculos_fundamentos_01.py (Python 3.14, NumPy 2.5.5, Matplotlib 3.11.2
 | 4.4 | Matrizes aplicadas a cada par (442 observadores por par) | Critério fechado \|Δx\| > c\|Δt\| | 4 200 de 4 200 |
 | 4.5 | Eventos no referencial do foguete | Soma de velocidades no referencial da Terra | 10⁻¹² |
 | 4.6 | Integral do tempo próprio | Raios de luz contados; fórmula de Doppler; radar para o salto | 10⁻⁶ ano; contagens iguais |
+| 4.6.1 | Integral do tempo próprio por trecho (três relógios); números do C3a (razão) | Lorentz por trecho; forma fechada γ + 1 | 0; iguais a 12 casas |
 | 4.7 | γτ | Tempo próprio por cordas da órbita + sorteio + ajuste | 29,327000; 0,65 erro |
 | 4.9 | Fórmula no chão e no múon | Sorteio levado por Lorentz | 0,6 erro |
 
 **Mudanças depois da primeira execução.**
 1. Na primeira execução do C2a, a concordância foi de 4 192 em 4 200. A varredura ao longo de Δx só usava um sentido, e os pares com Δt < 0 dependiam dos observadores sorteados. Com os dois sentidos, a concordância passou a 4 200 em 4 200. Foi um erro de programação; o critério não mudou.
 2. No C1b, depois da divergência em C − O, acrescentou-se a segunda leitura (Carol a 4 km/h em relação a Alice) para conferir se alguma leitura dava 11½. Nenhuma dá.
+3. Depois do commit d0a5737, acrescentou-se o C3a′ (4.6.1), com critério escrito antes de rodar. A parte nova só acrescenta linhas à saída; as linhas anteriores e as quatro figuras ficaram idênticas.
 
 ## 8. Limitações
 
@@ -390,6 +424,7 @@ Código: calculos_fundamentos_01.py (Python 3.14, NumPy 2.5.5, Matplotlib 3.11.2
 - **Leitura dos textos clássicos.** Einstein (1905) e Minkowski (1908) foram lidos em traduções inglesas, por uma ferramenta que devolve citações de até 125 caracteres; frases longas aparecem em fragmentos. Na página de Minkowski, o sinal de raiz da fórmula de dτ se perdeu.
 - **Filosofia.** Foram lidos só dois verbetes da Stanford Encyclopedia. Putnam, Rietdijk, Stein, Dieks, Callender e Penrose são citados por meio de Savitt. As interpretações neolorentzianas não foram lidas.
 - **Resumos apenas.** Zeeman (1964) e Benford et al. (1970).
+- **Einstein (1918).** Lido na tradução inglesa do Wikisource e conferido, nos trechos citados, na transcrição alemã do Wikisource, não no fac-símile. A descrição pela relatividade geral (4.6.1) é relatada, não refeita: a relatividade geral não foi estudada.
 - **Atualidade.** O estado dos testes de invariância de Lorentz depois de 2005 não foi conferido.
 - **Andrômeda.** A divergência no ponto C pode vir de uma leitura errada da geometria do exemplo, embora duas leituras tenham sido testadas e o próprio verbete dê ±3 dias por pedestre.
 - **Mesma autoria e sem revisão.** Os dois caminhos de cada cálculo foram feitos pelo mesmo agente, um modelo de linguagem; a concordância entre eles pega erro de programação, mas não erro de montagem comum aos dois. Nenhum físico revisou.
@@ -427,6 +462,7 @@ Conferidas em 1º/12/2026. Indica-se o que foi lido de cada uma.
 - [12] LOBO, I. P.; ROMERO, C. Experimental constraints on the second clock effect. Preprint submetido à Physics Letters B, 2018. arXiv:1807.07188 (texto integral do preprint; a publicação não foi conferida)
 - [13] LOBO, I. P.; PFEIFER, C.; MORAIS, P. H. Experimental bounds on deformed muon lifetime dilation. Preprint submetido à Physics Letters B, 2024 (v3 de 2025). arXiv:2406.05150 (lida a seção com os dados do CERN; a publicação não foi conferida)
 - [14] NAVAS, S. et al. (Particle Data Group). Review of Particle Physics. Physical Review D, 110, 030001, 2024. Tabela de léptons: https://pdg.lbl.gov/2024/tables/rpp2024-sum-leptons.pdf (vida média e massa do múon)
+- [15] EINSTEIN, A. Dialog über Einwände gegen die Relativitätstheorie. Die Naturwissenschaften, 6 (48), 697–702, 1918. https://doi.org/10.1007/BF01495132. Transcrição alemã: https://de.wikisource.org/wiki/Dialog_über_Einwände_gegen_die_Relativitätstheorie (trecho sobre os relógios lido, com a nota que corrige U2 para U1). Tradução inglesa: https://en.wikisource.org/wiki/Translation:Dialog_about_Objections_against_the_Theory_of_Relativity (lida do início até a discussão sobre o campo gravitacional ser "fictício"). Dados bibliográficos conferidos na base OpenAlex. Acrescentada depois do commit d0a5737.
 - Citados por meio de [8], não lidos: RIETDIJK, C. W. A rigorous proof of determinism derived from the special theory of relativity. Philosophy of Science, 33, 341–344, 1966. PUTNAM, H. Time and physical geometry. Journal of Philosophy, 64, 240–247, 1967. STEIN, H. On Einstein–Minkowski space-time. Journal of Philosophy, 65, 5–23, 1968. STEIN, H. On relativity theory and openness of the future. Philosophy of Science, 58, 147–167, 1991. DIEKS, D. Becoming, relativity and locality. In: DIEKS, D. (ed.). The Ontology of Spacetime. Amsterdam: Elsevier, 2006. PENROSE, R. The Emperor's New Mind. Oxford University Press, 1989.
 - Citados por meio de [7], não lidos: MALAMENT, D. Causal theories of time and the conventionality of simultaneity. Noûs, 11, 293–300, 1977.
 - Citados por meio de [3], não lidos: LÉVY-LEBLOND, J.-M. One more derivation of the Lorentz transformation. American Journal of Physics, 44, 271–277, 1976. MERMIN, N. D. Relativity without light. American Journal of Physics, 52, 119–124, 1984.

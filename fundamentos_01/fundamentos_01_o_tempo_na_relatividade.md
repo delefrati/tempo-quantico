@@ -126,6 +126,50 @@ Não há paradoxo. Só o viajante muda de direção, e por isso os dois caminhos
 
 O tempo marcado ao longo de um caminho não depende de quem observa. Todos concordam que o viajante chega com 8 anos. O que depende do caminho é quanto tempo passa. É como a quilometragem de uma viagem de carro: duas estradas entre as mesmas cidades dão quilometragens diferentes, e ninguém acha isso estranho.
 
+> **Quadro: e se o viajante disser que quem se afastou foi a Terra?**
+>
+> É a objeção mais comum, e ela tem uma parte certa.
+>
+> **Enquanto os dois só se afastam em linha reta, a situação é simétrica.**
+> - Cada um calcula que o relógio do outro anda devagar, e os dois estão certos, cada um com a sua régua de "ao mesmo tempo" (seção 4).
+> - Não há contradição, porque os relógios estão longe um do outro, e compará-los à distância depende dessa régua.
+> - Na ida, cada um recebe os sinais de aniversário do outro a cada 2 anos do próprio relógio. É igual para os dois.
+>
+> **O que quebra a simetria é a volta.** Para pôr os relógios lado a lado de novo, um dos dois tem de dar meia-volta, e isso não é relativo como a velocidade:
+> - A velocidade não se sente: num trem liso, ninguém sabe se está andando.
+> - A virada se sente: o café derrama, e o acelerômetro do celular marca.
+> - Quem vira sente o empurrão. Quem fica não sente nada, e todos concordam sobre qual dos dois foi. (Na versão idealizada do exemplo, quem "fica" está flutuando no espaço.)
+> - Quem cai num elevador e quem flutua no espaço também não sentem nada e não conseguem saber qual dos dois é. Mas qualquer um distingue sentir um empurrão de não sentir nada.
+>
+> **Os sinais mostram onde está a diferença**, sem depender da régua de "ao mesmo tempo":
+>
+> | | O viajante recebe da Terra | A Terra recebe do viajante |
+> |---|---|---|
+> | Um sinal a cada 2 anos | até virar, na metade da viagem dele: 2 sinais | até o ano 8: 4 sinais |
+> | Dois sinais por ano | da virada até a chegada: 8 sinais | do ano 8 ao 10: 4 sinais |
+> | **Total** | **10: a Terra envelheceu 10 anos** | **8: o viajante envelheceu 8 anos** |
+>
+> Os ritmos são os mesmos para os dois. O que muda é quanto tempo cada um passa em cada ritmo:
+> - O viajante passa ao ritmo rápido no momento em que vira, na metade da viagem dele.
+> - A Terra só fica sabendo da virada quando a luz dela chega, 3 anos depois, no ano 8. Passa 80% da espera no ritmo lento.
+>
+> **Mesmo assim, não é a aceleração que atrasa o relógio. É o caminho.** Um exemplo em que ninguém acelera:
+> - um relógio passa pela Terra a 60% da velocidade da luz, acertado com o dela em zero, e chega à estrela marcando 4 anos;
+> - ali ele cruza com outro relógio, que vem voltando à mesma velocidade e copia o horário: 4;
+> - esse segundo relógio chega à Terra marcando 8, quando a Terra marca 10.
+>
+> Nenhum dos três relógios acelerou, e a diferença é a mesma. Outros dois resultados apontam no mesmo sentido:
+> - quando a virada do gêmeo é feita mais devagar, a diferença diminui um pouco, em vez de aumentar;
+> - os múons do CERN, logo abaixo, sofreram uma aceleração enorme sem que o relógio deles mudasse além do que a velocidade previa.
+>
+> **E se o viajante insistir que ficou parado?** Einstein respondeu a essa objeção em 1918, num diálogo entre um crítico e um defensor da relatividade.
+> - **Pela relatividade especial,** o ponto de vista de quem acelera não vale o mesmo que o de quem não acelera. A teoria só garante as mesmas leis para quem anda em linha reta, sem acelerar (seção 3).
+> - **Pela relatividade geral,** o viajante pode, sim, se descrever como parado. Nessa descrição, durante a virada aparece um campo de gravidade, e a Terra fica num ponto "mais alto" desse campo, onde os relógios andam mais rápido. O relógio da Terra adianta durante a virada, e o resultado final é o mesmo: 10 e 8. A descrição muda, mas o número não.
+> - **"Exatamente o dobro".** Einstein escreveu que esse adiantamento é "exatamente o dobro" do atraso dos trechos retos. Pela conta deste estudo, isso vale para velocidades pequenas; no exemplo, é 2,25 vezes.
+> - **Confiança menor.** A relatividade geral ainda não foi estudada no projeto.
+>
+> Este quadro foi acrescentado depois da primeira versão do estudo. As contas estão na seção 4.6.1 da versão técnica.
+
 **Isso foi medido.**
 
 ![Figura 4](fig4_muons.png)
@@ -182,6 +226,7 @@ O documento "onde estamos" (seções 3.3 e 4) e a consolidação (seção 4, ite
 1. Está certo dizer que a inexistência de um "agora" universal é interpretação, e não resultado (seção 8)?
 2. No exemplo de Andrômeda da enciclopédia, o ponto C fica a cerca de 5¾ dias ou a 11½ dias do encontro (seção 4)?
 3. A afirmação de que a simetria sozinha já pede uma velocidade invariante (resultado de Pal, seção 3) é aceita sem ressalvas?
+4. No diálogo de 1918, o "exatamente o dobro" de Einstein é uma aproximação para velocidades pequenas, como a conta deste estudo sugere (quadro da seção 7)?
 
 ## 13. Quanto confiar
 
@@ -192,6 +237,7 @@ O documento "onde estamos" (seções 3.3 e 4) e a consolidação (seção 4, ite
   - O artigo original dos múons do CERN não foi lido (exige assinatura); os números vieram de três artigos que o citam.
   - As ideias de Putnam, Stein e Dieks foram lidas na enciclopédia de Stanford, não nos textos originais.
   - Zeeman e o artigo sobre sinais mais rápidos que a luz, só pelo resumo.
+  - O diálogo de Einstein de 1918 (quadro da seção 7) foi lido numa tradução inglesa e conferido no texto alemão, nos trechos usados. A parte de relatividade geral é relatada, não refeita.
 - **Atualidade:** a revisão sobre os testes da relatividade é de 2005; o que veio depois não foi conferido.
 - **Sem revisão.** Nenhuma pessoa da área revisou o estudo.
 
@@ -204,6 +250,7 @@ As referências completas, com o que foi lido de cada uma, estão na seção 10 
 - Pal, P. B. "Nothing but relativity". European Journal of Physics 24, 315 (2003). https://arxiv.org/abs/physics/0302045
 - Savitt, S. "Being and Becoming in Modern Physics". Stanford Encyclopedia of Philosophy (2021). https://plato.stanford.edu/entries/spacetime-bebecome/
 - Janis, A. "Conventionality of Simultaneity". Stanford Encyclopedia of Philosophy (2018). https://plato.stanford.edu/entries/spacetime-convensimul/
+- Einstein, A. "Diálogo sobre objeções contra a teoria da relatividade" (1918). Tradução inglesa: https://en.wikisource.org/wiki/Translation:Dialog_about_Objections_against_the_Theory_of_Relativity
 - Wortel, S., Malin, S. e Semon, M. D. "Two examples of circular motion for introductory courses in relativity". American Journal of Physics 75, 1123 (2007). https://arxiv.org/abs/gr-qc/0703090
 - Bailey, J. et al. "Measurements of relativistic time dilatation for positive and negative muons in a circular orbit". Nature 268, 301 (1977). https://doi.org/10.1038/268301a0
 - Chou, C. W. et al. "Optical clocks and relativity". Science 329, 1630 (2010). https://doi.org/10.1126/science.1192720

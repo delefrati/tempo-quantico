@@ -18,6 +18,9 @@ C2) Ordem causal.
 C3) Tempo proprio.
     a) Gemeos de Wortel, Malin e Semon (2007): v = 0,6c, D = 3 anos-luz. Tres caminhos: integral do
        tempo proprio, contagem de sinais de luz tracados como raios, formula de Doppler de Einstein.
+    a') Acrescentado depois do commit d0a5737: simetria dos sinais na ida; quando cada gemeo passa a
+       receber o ritmo rapido; variante dos tres relogios, todos inerciais (integral e Lorentz); razao
+       entre adiantamento e atraso na descricao do viajante, comparada com Einstein (1918).
     b) Muons no anel do CERN (Bailey et al. 1977): tempo de vida no laboratorio e aceleracao propria.
        Dois caminhos: formula gama*tau e sorteio de decaimentos com o tempo proprio integrado na orbita.
     c) Relogios opticos a 10 m/s (Chou et al. 2010): ordem de grandeza.
@@ -283,6 +286,43 @@ t_antes_R, t_depois_R = leitura_radar(+VG), leitura_radar(-VG)
 print(f"   na virada (viajante com {TG / gG:.3f} anos), o relogio da Terra 'agora' le: antes {t_antes_L:.6f} (Lorentz) |"
       f" {t_antes_R:.6f} (radar); depois {t_depois_L:.6f} (Lorentz) | {t_depois_R:.6f} (radar);"
       f" salto {t_depois_L - t_antes_L:.4f} | formula 2vD = 2 gama v D_T (D_T = D/gama) = {2 * VG * DG:.4f}")
+
+print("\nC3a') GEMEOS: SIMETRIA NA IDA E VARIANTE DOS TRES RELOGIOS (acrescentado depois do commit d0a5737)")
+# (i) na ida, o espacamento dos sinais recebidos, cada um no proprio relogio
+ida_viaj = [t for _, t in rec_viaj if t <= TG / gG + 1e-9]
+ida_terra = [t for j, t in rec_terra if j <= TG / gG + 1e-9]     # sinais que o viajante mandou na ida
+print(f"   na ida: viajante recebe da Terra a cada {', '.join(f'{d:.6f}' for d in np.diff([0.0] + ida_viaj))} anos (relogio dele);"
+      f" Terra recebe do viajante a cada {', '.join(f'{d:.6f}' for d in np.diff([0.0] + ida_terra))} anos (relogio dela)")
+# (ii) quando cada um passa a receber o ritmo rapido: o viajante, ao virar; a Terra, quando chega a luz da virada
+troca_viaj = TG / gG
+troca_terra = TG + DG
+lentos_viaj = sum(1 for _, t in rec_viaj if t <= troca_viaj + 1e-9)
+lentos_terra = sum(1 for _, t in rec_terra if t <= troca_terra + 1e-9)
+print(f"   ritmo rapido comeca: viajante na idade {troca_viaj:.6f} de {idade_V:.6f} ({troca_viaj / idade_V:.0%} da espera, "
+      f"{lentos_viaj} sinais lentos + {len(rec_viaj) - lentos_viaj} rapidos);"
+      f" Terra em t = {troca_terra:.6f} de {idade_T:.6f} ({troca_terra / idade_T:.0%}, "
+      f"{lentos_terra} lentos + {len(rec_terra) - lentos_terra} rapidos)")
+# (iii) tres relogios, todos inerciais: A passa pela Terra (t = 0, x = 0) a +v, acertado em 0; na estrela (t = TG, x = DG) cruza
+# com B, que vem a -v e acerta o relogio pelo de A; B chega a Terra em t = 2 TG
+ida_A = tempo_proprio(lambda s: VG * np.ones_like(s), 0.0, TG)
+volta_B = tempo_proprio(lambda s: -VG * np.ones_like(s), TG, 2 * TG)
+evA = lorentz([VG, 0, 0]) @ np.array([TG, DG, 0, 0])                 # cruzamento no referencial de A
+evB = lorentz([-VG, 0, 0]) @ np.array([2 * TG - TG, 0 - DG, 0, 0])   # trecho de B, no referencial de B
+print(f"   tres relogios, caminho 1 (integral): A le {ida_A:.9f} no cruzamento; B chega com {ida_A + volta_B:.9f}")
+print(f"   tres relogios, caminho 2 (Lorentz):  A le {evA[0]:.9f} (posicao de A no proprio referencial: {evA[1]:.1e});"
+      f" trecho de B dura {evB[0]:.9f} (deslocamento de B no proprio referencial: {evB[1]:.1e}); B chega com {evA[0] + evB[0]:.9f}")
+print(f"   diferenca entre os caminhos: {abs((ida_A + volta_B) - (evA[0] + evB[0])):.1e}; Terra: {idade_T:.6f}")
+# (iv) descricao do viajante (Einstein 1918): nos trechos retos, o relogio da Terra avanca idade_V/gama (atraso
+# idade_V - idade_V/gama); na virada, avanca o salto. Einstein: o adiantamento e "gerade doppelt" o atraso.
+atraso = idade_V - idade_V / gG
+salto = t_depois_L - t_antes_L
+print(f"   descricao do viajante: Terra avanca {idade_V / gG:.6f} nos trechos retos (atraso {atraso:.6f}) e {salto:.6f} na virada;"
+      f" total {idade_V / gG + salto:.6f}")
+print(f"   razao adiantamento/atraso: {salto / atraso:.12f} (numeros acima) | gama + 1 = {gG + 1:.12f} (forma fechada)")
+for vp in (0.1, 0.01, 0.001):
+    gp, Tp = gama(vp), DG / vp
+    tau_p = 2 * Tp / gp
+    print(f"      v = {vp}c: razao {2 * vp * DG / (tau_p - tau_p / gp):.9f} | gama + 1 = {gp + 1:.9f}")
 
 print("\nC3b) MUONS NO ANEL DO CERN (Bailey et al. 1977)")
 G_CERN, R_ANEL, B_CAMPO = 29.327, 7.00, 1.472
