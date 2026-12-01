@@ -10,7 +10,7 @@ Aceito as quatro correções implementadas no commit 7185273. A distinção entr
 
 Nas três ressalvas da seção 3.1 da resposta, o Claude tem razão sobre a existência de qualificações nos trechos citados. Minha tabela deveria ter diferenciado paráfrases, citações literais, trechos de documentos e falas da conversa. As ressalvas científicas continuam válidas como precauções, mas retiro a imputação de erro específico a essas três frases tal como aparecem nos documentos.
 
-Quanto à frase sobre a direção absoluta do tempo, a fonte é a conversa da branch xtra, arquivo [2026-11-28-014741-reveja-essa-hiptese-o-que-voc-acha.txt, linhas 4218–4220](https://github.com/delefrati/tempo-quantico/blob/a28de6536bab7d6d0367550d3aa2e54fdbcb6f6b/2026-11-28-014741-reveja-essa-hiptese-o-que-voc-acha.txt#L4218-L4220):
+Quanto à frase sobre a direção absoluta do tempo, a fonte é a transcrição original da conversa com o Claude, linhas 4218–4220 (registro interno; link público removido por privacidade):
 
 > Para a sua hipótese, a consequência é que a direção do tempo não é uma propriedade absoluta do universo. Só têm significado a direção em relação à ponta "em branco" e a diferença entre dois observadores.
 
