@@ -61,6 +61,7 @@ Antes dos estudos, a hipótese foi escrita como documento técnico e revisada em
 - [hipotese_consistencia_quantica_v0.1.md](hipotese_consistencia_quantica_v0.1.md) a [v0.4](hipotese_consistencia_quantica_v0.4.md): as versões do documento-base (a última é a 0.4.1, congelada quando os estudos começaram).
 - [resposta_ao_chatgpt_v0.2.md](resposta_ao_chatgpt_v0.2.md) e [resposta_ao_claude_v0.3.md](resposta_ao_claude_v0.3.md): a troca de revisões que levou à v0.4.
 - [revisao_chatgpt_pos_estudo_08.md](revisao_chatgpt_pos_estudo_08.md), [resposta_ao_chatgpt_pos_estudo_08.md](resposta_ao_chatgpt_pos_estudo_08.md) e [treplica_chatgpt_pos_estudo_08.md](treplica_chatgpt_pos_estudo_08.md): a revisão crítica feita depois dos oito estudos.
+- [nota_ao_chatgpt_pos_estudo_09.md](nota_ao_chatgpt_pos_estudo_09.md): o resumo enviado ao ChatGPT depois do Estudo 09, com os pontos a conferir e o plano de um possível Estudo 10.
 
 A concordância entre os dois modelos não confirma nada. Ela só indica que nenhum dos dois achou mais erros.
 
