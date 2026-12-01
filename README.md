@@ -74,6 +74,7 @@ Antes dos estudos, a hipótese foi escrita como documento técnico e revisada em
 - [nota_ao_chatgpt_pos_estudo_09.md](nota_ao_chatgpt_pos_estudo_09.md): o resumo enviado ao ChatGPT depois do Estudo 09, com os pontos a conferir e o plano de um possível Estudo 10.
 - [treplica_chatgpt_consolidacao_01_a_09.md](treplica_chatgpt_consolidacao_01_a_09.md): a revisão crítica do ChatGPT à consolidação, que propôs a série Fundamentos.
 - [nota_ao_chatgpt_pos_fundamentos_01.md](nota_ao_chatgpt_pos_fundamentos_01.md): o resumo enviado ao ChatGPT depois do Fundamentos 01, com os pontos a conferir.
+- [Revisão do ChatGPT de Fundamentos 01](fundamentos_01/fundamentos_01_tecnico.md#71-revisão-do-chatgpt-1122026): conferência conceitual, ressalvas sobre as fontes e complementos sobre contração do comprimento e efeito Doppler.
 
 A concordância entre os dois modelos não confirma nada. Ela só indica que nenhum dos dois achou mais erros.
 

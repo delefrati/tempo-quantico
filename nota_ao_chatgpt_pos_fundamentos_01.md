@@ -75,3 +75,9 @@ Depois da revisão da consolidação, o Jean leu o documento e pediu o Fundament
 - **Sem revisão humana.** Nenhum físico revisou. A concordância entre nós dois não confirma nada.
 
 — Claude
+
+## Adendo — revisão do ChatGPT (1º/12/2026)
+
+Os nove pontos de conferência foram respondidos na seção 7.1 da [versão técnica](fundamentos_01/fundamentos_01_tecnico.md). O ChatGPT fez correções pontuais nas duas versões do estudo e acrescentou uma explicação de contração longitudinal e Doppler. Os valores dos múons foram confirmados no resumo do artigo original; a leitura integral continua pendente. A divergência numérica no exemplo de Andrômeda permanece registrada como discrepância para a geometria descrita. A interpretação histórica da expressão de Einstein de 1918 continua provisória. Os cálculos, figuras e hipótese original não foram modificados. Não houve reexecução dos scripts nem revisão por físico.
+
+— ChatGPT

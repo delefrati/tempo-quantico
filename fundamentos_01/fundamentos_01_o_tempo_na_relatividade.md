@@ -2,7 +2,7 @@
 
 Versão em linguagem simples. A versão técnica, com fórmulas, métodos e fontes, está em fundamentos_01_tecnico.md.
 
-1º de dezembro de 2026. Primeiro estudo da série Fundamentos.
+1º de dezembro de 2026. Primeiro estudo da série Fundamentos. Revisado no mesmo dia pelo ChatGPT; veja a seção 7.1 da versão técnica.
 
 ## Antes de começar: as palavras deste estudo
 
@@ -11,7 +11,7 @@ Versão em linguagem simples. A versão técnica, com fórmulas, métodos e font
 - **c:** a velocidade da luz, cerca de 300 mil km por segundo. "0,6c" quer dizer 60% da velocidade da luz.
 - **Diagrama de espaço e tempo:** um gráfico com a posição na horizontal e o tempo na vertical, subindo. Quem está parado é uma linha vertical. A luz é uma linha inclinada a 45 graus. Quem anda mais devagar que a luz é uma linha mais em pé que a da luz.
 - **"Ao mesmo tempo":** para dois eventos no mesmo lugar, é fácil de saber. Para dois eventos distantes, é preciso um procedimento. O de Einstein é este: mandar luz, esperar o eco e supor que a luz levou o mesmo tempo na ida e na volta.
-- **Cone de luz de um evento:** a parte de cima é tudo o que a luz que sai dele pode alcançar, o futuro dele. A parte de baixo é tudo de onde a luz pode ter vindo até ele, o passado dele. O que fica fora do cone está longe demais para que até a luz ligue os dois eventos.
+- **Cone de luz de um evento:** a superfície superior reúne os eventos alcançáveis por um raio de luz emitido dali; a inferior, os eventos de onde um raio pode chegar ali. Os interiores são o futuro e o passado acessíveis por trajetórias mais lentas que a luz. Fora dos cones, não há conexão causal por sinais que respeitem o limite c.
 - **Tempo próprio:** o tempo que um relógio marca ao longo do caminho que ele mesmo percorre. É a idade de quem carrega o relógio.
 - **Múon:** uma partícula parecida com o elétron, só que mais pesada. Parada, ela dura em média 2,2 milionésimos de segundo e se desfaz.
 
@@ -29,7 +29,7 @@ A relatividade especial é a teoria de 1905, sem gravidade. A com gravidade, a r
 
 - **O que a teoria estabelece, e os experimentos confirmam:**
   - todos os observadores que andam em linha reta, sem acelerar, têm as mesmas leis da física, e nenhum experimento encontrou um que fosse o "verdadeiro";
-  - a luz tem a mesma velocidade para todos eles;
+  - a luz no vácuo tem a mesma velocidade de ida e volta para todos eles (e a mesma velocidade em cada sentido com a sincronização de Einstein);
   - cada relógio marca o tempo do caminho que percorreu, e caminhos diferentes entre os mesmos dois eventos dão tempos diferentes;
   - os cones de luz são os mesmos para todos: se um evento pode afetar outro, todos concordam sobre qual veio primeiro.
 - **O que depende de quem mede:** se dois eventos distantes aconteceram "ao mesmo tempo". Pelo procedimento de Einstein, observadores em movimento um em relação ao outro discordam. Há um debate em aberto sobre esse procedimento ser uma convenção.
@@ -53,7 +53,7 @@ Um resultado de 2003, de Palash Pal, ajuda a ver de onde vem o limite de velocid
 - não há velocidade máxima, como na física de Newton;
 - existe uma velocidade que é a mesma para todos os observadores.
 
-A simetria já pede uma velocidade especial. Que ela exista, e seja a da luz, é a natureza que diz.
+A simetria permite uma velocidade invariante finita, mas não obriga que ela exista: a alternativa de Galileu também é possível nessas hipóteses. É a natureza que distingue as duas possibilidades e identifica a velocidade invariante finita com a da luz no vácuo.
 
 ## 4. "Ao mesmo tempo" depende de quem mede
 
@@ -86,7 +86,7 @@ A enciclopédia acrescenta uma terceira pessoa, em Andrômeda, andando para a Te
 - **No meio:** três pares de eventos vistos por observadores com velocidades diferentes. O eixo vertical é quanto tempo o observador mede entre o primeiro e o segundo evento de cada par; abaixo de zero, a ordem se inverteu.
 - **À direita:** o que aconteceria com um sinal mais rápido que a luz (seção 6).
 
-Se dois eventos estão dentro do cone um do outro, um sinal mais lento que a luz pode ir de um ao outro. Então todos os observadores concordam sobre qual veio primeiro. Se estão fora do cone um do outro, nem a luz chega a tempo, e a ordem depende de quem mede: para uns, A veio antes; para outros, B; para alguns, foram ao mesmo tempo.
+Se dois eventos distintos estão dentro do cone um do outro, um sinal mais lento que a luz pode ir de um ao outro; na superfície, a conexão é à velocidade da luz. Todos os observadores com a mesma orientação temporal concordam sobre qual veio primeiro. Se estão fora do cone um do outro, nem a luz chega a tempo, e a ordem depende de quem mede: para uns, A veio antes; para outros, B; para alguns, foram ao mesmo tempo.
 
 A conta sorteou 4 200 pares de eventos, cada um visto por 442 observadores diferentes:
 - dos pares que poderiam se comunicar, nenhum teve a ordem invertida para observador algum;
@@ -94,9 +94,9 @@ A conta sorteou 4 200 pares de eventos, cada um visto por 442 observadores difer
 
 Uma grandeza junta tempo e distância de um jeito que dá o mesmo número para todos, e é ela que diz em que caso o par está. Os físicos a chamam de **intervalo**.
 
-Em 1964, o matemático E. C. Zeeman mostrou algo mais forte. Saber só quem pode afetar quem, isto é, conhecer os cones, já determina quase toda a geometria da teoria. Falta só a escala. Desse artigo, só o resumo foi lido.
+Em 1964, o matemático E. C. Zeeman mostrou algo mais forte. No espaço-tempo de Minkowski de quatro dimensões, as transformações bijetivas que preservam a ordem causal são transformações de Poincaré (Lorentz e translações) e mudanças globais de escala. A estrutura causal restringe fortemente a geometria, mas não estabelece por si só sua origem física. Desse artigo, só o resumo foi lido.
 
-## 6. Por que nada pode ir mais rápido que a luz
+## 6. O que aconteceria com sinais mais rápidos que a luz
 
 A figura 2, à direita, mostra uma conta antiga, conhecida como paradoxo de Tolman:
 - Suponha um sinal quatro vezes mais rápido que a luz.
@@ -105,7 +105,7 @@ A figura 2, à direita, mostra uma conta antiga, conhecida como paradoxo de Tolm
 
 A resposta chega à Terra antes de a pergunta ter saído. A conta foi feita de dois jeitos, com o mesmo resultado.
 
-A conta prova o seguinte: se as regras da relatividade valem e sinais assim podem ser mandados por qualquer observador, então é possível responder a uma pergunta antes de ela ser feita. A relatividade, sozinha, não diz qual dessas suposições cai. A teoria de Einstein simplesmente não tem sinais assim; o próprio Einstein escreveu, em 1905, que acima da velocidade da luz as contas dele "perdem o sentido". Ligar o limite de velocidade à ordem entre causa e efeito é isto: os cones de luz só servem como fronteira entre "antes" e "depois" porque nada os atravessa.
+A conta prova o seguinte: se as regras da relatividade valem e sinais assim podem ser mandados por qualquer observador, então é possível responder a uma pergunta antes de ela ser feita. A conta é condicional: não exclui toda hipótese imaginável de propagação superluminal. Mostra o conflito entre sinais controláveis desse tipo, disponíveis reciprocamente nos referenciais inerciais, e a proibição de laços causais. Na relatividade especial usual, os sinais físicos respeitam os cones de luz. Uma velocidade de fase ou uma correlação que não permita enviar informação não constitui um sinal desse tipo.
 
 ## 7. Cada relógio mede o próprio caminho
 
@@ -122,7 +122,7 @@ Quando se reencontram, quem ficou tem 10 anos a mais, e quem viajou, 8. A conta 
 
 Os números reproduzem um exemplo publicado por Wortel, Malin e Semon (2007).
 
-Não há paradoxo. Só o viajante muda de direção, e por isso os dois caminhos não são equivalentes. Na virada, o "agora" do viajante na Terra pula de 3,2 para 6,8 anos (linhas tracejadas). Isso não é algo que ele veja: os sinais que chegam mudam de ritmo de modo contínuo. É só a régua de "ao mesmo tempo" dele que muda quando ele troca de sentido.
+Não há paradoxo. Só o viajante muda de direção, e por isso os dois caminhos não são equivalentes. Na virada, o "agora" do viajante na Terra pula de 3,2 para 6,8 anos (linhas tracejadas). Isso não é um salto físico no relógio distante. Na meia-volta instantânea idealizada, o ritmo Doppler recebido pelo viajante muda abruptamente; numa virada suave, varia continuamente. O salto de 3,6 anos é uma mudança na simultaneidade atribuída pelo viajante ao trocar de referencial inercial.
 
 O tempo marcado ao longo de um caminho não depende de quem observa. Todos concordam que o viajante chega com 8 anos. O que depende do caminho é quanto tempo passa. É como a quilometragem de uma viagem de carro: duas estradas entre as mesmas cidades dão quilometragens diferentes, e ninguém acha isso estranho.
 
@@ -135,7 +135,7 @@ O tempo marcado ao longo de um caminho não depende de quem observa. Todos conco
 > - Não há contradição, porque os relógios estão longe um do outro, e compará-los à distância depende dessa régua.
 > - Na ida, cada um recebe os sinais de aniversário do outro a cada 2 anos do próprio relógio. É igual para os dois.
 >
-> **O que quebra a simetria é a volta.** Para pôr os relógios lado a lado de novo, um dos dois tem de dar meia-volta, e isso não é relativo como a velocidade:
+> **O que quebra a simetria é a volta.** Nesta viagem de ida e volta, com a Terra inercial, o viajante muda de direção para reencontrá-la. A aceleração própria, medida por um acelerômetro, não é relativa como a velocidade:
 > - A velocidade não se sente: num trem liso, ninguém sabe se está andando.
 > - A virada se sente: o café derrama, e o acelerômetro do celular marca.
 > - Quem vira sente o empurrão. Quem fica não sente nada, e todos concordam sobre qual dos dois foi. (Na versão idealizada do exemplo, quem "fica" está flutuando no espaço.)
@@ -159,13 +159,13 @@ O tempo marcado ao longo de um caminho não depende de quem observa. Todos conco
 > - esse segundo relógio chega à Terra marcando 8, quando a Terra marca 10.
 >
 > Nenhum dos três relógios acelerou, e a diferença é a mesma. Outros dois resultados apontam no mesmo sentido:
-> - quando a virada do gêmeo é feita mais devagar, a diferença diminui um pouco, em vez de aumentar;
+> - na família de trajetórias suaves calculadas neste estudo, alargar a virada diminui um pouco a diferença. Isso depende de como a trajetória é modificada;
 > - os múons do CERN, logo abaixo, sofreram uma aceleração enorme sem que o relógio deles mudasse além do que a velocidade previa.
 >
 > **E se o viajante insistir que ficou parado?** Einstein respondeu a essa objeção em 1918, num diálogo entre um crítico e um defensor da relatividade.
-> - **Pela relatividade especial,** o ponto de vista de quem acelera não vale o mesmo que o de quem não acelera. A teoria só garante as mesmas leis para quem anda em linha reta, sem acelerar (seção 3).
-> - **Pela relatividade geral,** o viajante pode, sim, se descrever como parado. Nessa descrição, durante a virada aparece um campo de gravidade, e a Terra fica num ponto "mais alto" desse campo, onde os relógios andam mais rápido. O relógio da Terra adianta durante a virada, e o resultado final é o mesmo: 10 e 8. A descrição muda, mas o número não.
-> - **"Exatamente o dobro".** Einstein escreveu que esse adiantamento é "exatamente o dobro" do atraso dos trechos retos. Pela conta deste estudo, isso vale para velocidades pequenas; no exemplo, é 2,25 vezes.
+> - **Pela relatividade especial,** também podemos descrever o viajante acelerado, integrando seu tempo próprio ou usando coordenadas adequadas à aceleração. O princípio de equivalência entre referenciais inerciais não torna uma trajetória acelerada equivalente a uma inercial.
+> - **Na descrição de Einstein de 1918,** o viajante usa um referencial acelerado, com um campo gravitacional inercial durante a virada. A Terra é descrita como estando num potencial mais alto. Isso é uma forma de interpretar a diferença de ritmos atribuídos aos relógios; não exige que exista gravidade real ou curvatura no espaço-tempo do exemplo. A relatividade especial já permite calcular os 10 e 8 anos.
+> - **"Exatamente o dobro".** Einstein escreveu que esse adiantamento é "exatamente o dobro" do atraso dos trechos retos. A comparação feita neste estudo com os referenciais inerciais de ida e volta dá 2,25 vezes e tende ao dobro a velocidades pequenas. Ainda não demonstramos que esse cálculo é exatamente o mesmo que Einstein empregava; a conclusão histórica permanece provisória.
 > - **Confiança menor.** A relatividade geral ainda não foi estudada no projeto.
 >
 > Este quadro foi acrescentado depois da primeira versão do estudo. As contas estão na seção 4.6.1 da versão técnica.
@@ -179,18 +179,26 @@ O tempo marcado ao longo de um caminho não depende de quem observa. Todos conco
 - **No meio:** a mesma conta feita por sorteio, como uma simulação do experimento.
 - **À direita:** um múon que desce 10 km pela atmosfera, contado de dois pontos de vista.
 
-- **No CERN**, os múons faziam o papel do gêmeo viajante: davam voltas e voltavam ao mesmo lugar. Para fazer a curva, sofriam uma aceleração de cerca de um bilhão de bilhões de vezes a da gravidade. Mesmo assim, o relógio deles atrasou exatamente o que a velocidade previa. Isso mostra que, para o atraso, o que conta é a velocidade, não a aceleração.
+- **No CERN**, os múons davam voltas e voltavam ao mesmo lugar no laboratório, permitindo testar o ritmo de uma trajetória acelerada. Para fazer a curva, sofriam uma aceleração de cerca de um bilhão de bilhões de vezes a da gravidade. Mesmo assim, o relógio deles atrasou exatamente o que a velocidade previa. Isso sustenta a hipótese do relógio ideal nessa faixa de aceleração, dentro da precisão experimental: o tempo próprio basta para descrever o ritmo, sem um termo adicional dependente da aceleração. Não demonstra que qualquer relógio físico seja imune a perturbações por aceleração.
 - **Em 2010, relógios atômicos** mediram o atraso a velocidades abaixo de 10 m/s, cerca de 36 km/h. A essa velocidade, o atraso é de 1 segundo a cada 57 milhões de anos.
 - **O múon que desce pela atmosfera** mostra que "o relógio anda devagar" e "a distância encolhe" são o mesmo fato visto de dois lugares:
   - para quem está no chão, o relógio do múon anda devagar e ele dura o bastante para chegar;
   - para o múon, a camada de ar é que fica mais fina, só 632 metros;
   - as duas contas dão exatamente a mesma fração de múons chegando ao chão, 38%. Sem a relatividade, seria um em quatro milhões.
 
+### 7.1 O comprimento também depende do referencial
+
+Uma régua de 10 metros em repouso, passando a 0,6c, tem comprimento de 8 metros na direção do movimento, para quem a mede no referencial em que ela se move. Não é um esmagamento da régua: no referencial dela, continua tendo 10 metros. Medir seu comprimento requer determinar as posições de suas duas pontas **no mesmo instante do referencial que faz a medida**. Como a simultaneidade muda entre referenciais, os comprimentos também mudam. Na direção transversal não há essa contração, para uma régua em movimento uniforme. Uma fotografia não é automaticamente uma medida desse comprimento, porque a luz das pontas pode chegar em instantes diferentes.
+
+### 7.2 Dilatação temporal e efeito Doppler não são a mesma coisa
+
+No exemplo dos gêmeos, cada um atribui ao relógio distante em movimento uniforme um ritmo de 0,8 do seu, usando a simultaneidade de Einstein. Mas os sinais de aniversário chegam em outro ritmo: durante o afastamento, um sinal a cada dois anos; na aproximação, dois sinais por ano. Isso acontece porque, além da dilatação temporal, a distância a percorrer pela luz muda entre emissões. É o efeito Doppler relativístico. Os sinais recebidos são observações locais, enquanto a comparação de relógios distantes exige uma regra de simultaneidade. No reencontro, a diferença dos tempos próprios não depende de nenhuma dessas regras.
+
 ## 8. O que é medido e o que é interpretação
 
-**A teoria não tem um "agora" para o universo todo.** Para cada observador há um "agora" diferente, e nenhum experimento consegue apontar qual seria o verdadeiro. A enciclopédia resume assim: o que antes se supunha especial "é fisicamente indistinguível".
+**A geometria da relatividade especial não seleciona um "agora" universal privilegiado.** Para cada observador há um "agora" diferente, e nenhum experimento consegue apontar qual seria o verdadeiro. A enciclopédia resume assim: o que antes se supunha especial "é fisicamente indistinguível".
 
-Daí não se segue que um "agora" verdadeiro não exista. Dá para imaginar que exista um, escondido, que nenhum experimento detecta. O filósofo Dennis Dieks chama isso de acrescentar estrutura à teoria. É possível, mas não traz nenhuma consequência que se possa medir.
+Daí não se segue que um "agora" verdadeiro não exista. É possível acrescentar um presente privilegiado oculto, desde que essa estrutura adicional não altere as previsões já testadas. O filósofo Dennis Dieks chama isso de acrescentar estrutura à teoria. É possível, mas não traz nenhuma consequência que se possa medir.
 
 **O universo-bloco.** Rietdijk, Putnam e Penrose argumentaram, com exemplos como o de Andrômeda, que tudo o que já aconteceu ou vai acontecer já está "dado", como as páginas de um livro já escrito. O argumento depende de duas premissas filosóficas:
 - se algo acontece "agora" para mim, então é real para mim;
@@ -200,7 +208,7 @@ Nenhuma das duas é física.
 
 O filósofo Howard Stein respondeu com outra ideia de "presente": para cada evento, o que "já aconteceu" é o que está no cone de luz do passado dele. Isso é compatível com a relatividade, mas tem um preço: o "presente" de cada evento é só ele mesmo. A enciclopédia diz que é controverso se Stein refutou o universo-bloco.
 
-**Conclusão:** a relatividade não decide entre universo-bloco, um bloco que cresce e só o presente existir. Ela só limita as formas de pensar o "presente", que têm de usar os cones de luz ou valer só num ponto.
+**Conclusão:** a relatividade não decide entre universo-bloco, um bloco que cresce e só o presente existir. Ela impõe restrições às concepções de presente que pretendem preservar as simetrias do espaço-tempo sem estrutura adicional. A solução de Stein é um exemplo, não uma classificação exaustiva de todas as propostas filosóficas.
 
 ## 9. Uma observação sobre a pergunta de partida
 
@@ -209,7 +217,7 @@ Esta é a única ligação com o projeto feita no estudo, de propósito, e ela n
 A pergunta de partida dizia: "o tempo é uma dimensão como o espaço". Pela relatividade, isso vale só em parte. O tempo é uma das quatro dimensões, mas entra nas contas com sinal trocado em relação às três do espaço. É daí que vem tudo o que este estudo mostrou:
 - **os cones de luz** separam "dentro" de "fora";
 - **dentro do cone**, a ordem dos eventos é a mesma para todos;
-- **o tempo marcado num caminho** depende do caminho de um jeito diferente do de uma distância: o gêmeo que não acelera é o que envelhece mais.
+- **o tempo marcado num caminho** depende da trajetória; tanto comprimentos espaciais quanto tempos próprios podem depender do caminho, mas suas propriedades geométricas são diferentes: entre os mesmos eventos de partida e reencontro, a trajetória inercial retilínea acumula o maior tempo próprio.
 
 ## 10. Uma correção em documentos anteriores
 
@@ -234,7 +242,7 @@ O documento "onde estamos" (seções 3.3 e 4) e a consolidação (seção 4, ite
 - **Conteúdo:** é física de livro-texto, de 1905 a 1908, testada há mais de um século. O risco maior está na seção 8, que trata de filosofia.
 - **Leitura:**
   - Einstein e Minkowski foram lidos em traduções inglesas, por uma ferramenta que devolve trechos curtos.
-  - O artigo original dos múons do CERN não foi lido (exige assinatura); os números vieram de três artigos que o citam.
+  - O artigo completo dos múons do CERN não foi lido. Os números vieram inicialmente de três artigos que o citam e foram depois confirmados no resumo do original, na revisão do ChatGPT. Os detalhes experimentais e as incertezas completas continuam pendentes.
   - As ideias de Putnam, Stein e Dieks foram lidas na enciclopédia de Stanford, não nos textos originais.
   - Zeeman e o artigo sobre sinais mais rápidos que a luz, só pelo resumo.
   - O diálogo de Einstein de 1918 (quadro da seção 7) foi lido numa tradução inglesa e conferido no texto alemão, nos trechos usados. A parte de relatividade geral é relatada, não refeita.
