@@ -17,6 +17,8 @@ A pergunta virou uma hipótese mais ampla. Talvez o universo, no nível mais pro
 
 [onde_estamos_linguagem_simples.md](onde_estamos_linguagem_simples.md) resume o projeto inteiro sem fórmulas. Ele foi escrito para o autor, por isso fala em "sua hipótese".
 
+[consolidacao_estudos_01_a_09.md](consolidacao_estudos_01_a_09.md) faz o balanço crítico dos nove estudos: separa o que é física estabelecida, o que só foi demonstrado em modelos pequenos e o que continua em aberto, e lista os pressupostos, os erros possíveis e as lacunas.
+
 ## Os estudos
 
 Cada estudo tem uma versão em linguagem simples, uma versão técnica com fórmulas e fontes, e um script em Python que refaz os cálculos e gera as figuras.
