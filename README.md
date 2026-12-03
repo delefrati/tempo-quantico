@@ -43,12 +43,13 @@ Depois da consolidação, começou uma série de estudos de base, com numeraçã
 | Fundamentos | Pergunta | Simples | Técnica |
 |---|---|---|---|
 | 01 | O que a relatividade especial diz sobre o tempo? | [simples](fundamentos_01/fundamentos_01_o_tempo_na_relatividade.md) | [técnica](fundamentos_01/fundamentos_01_tecnico.md) |
+| 02 | O que a física estatística diz sobre a direção do tempo? | [simples](fundamentos_02/fundamentos_02_a_direcao_do_tempo.md) | [técnica](fundamentos_02/fundamentos_02_tecnico.md) |
 
 ## O resultado, em resumo
 
 - **Versão mínima** (o universo descrito como histórias inteiras, sem instante privilegiado, com o tempo percebido de dentro): é uma leitura legítima da física atual. Dá as mesmas previsões da mecânica quântica comum, então é uma interpretação, não uma teoria nova.
 - **Versão forte** (a própria ordem entre causa e efeito surge de algo mais profundo): continua em aberto. Todos os formalismos examinados pressupõem alguma ordem temporal em algum nível.
-- **Dois ingredientes que a hipótese não tinha:** uma condição de contorno de baixa entropia, de onde vem a direção do tempo, e os registros, que tornam definidos as histórias, o passado e a ordem dos eventos.
+- **Dois ingredientes que a hipótese não tinha:** uma condição de contorno de baixa entropia, de onde vem, na explicação mais aceita, a direção termodinâmica do tempo (Fundamentos 02), e os registros, que tornam definidos as histórias, o passado e a ordem dos eventos.
 - **A forma "todas as histórias existem"** já foi publicada (os "muitos mundos retrocausais" de Ridley e Adlam). O custo dela é o problema das probabilidades, o mesmo dos muitos mundos.
 - **Por que não se age sobre o passado** (Estudo 09): com definições de "agir" que prendem as duas pontas da história, a direção sai da conta (no modelo clássico, como propriedade estatística do conjunto de histórias). Ela é exata quando a outra ponta não tem condição e, com condição nas duas, em geral deixa de ser. A pergunta continua aberta na forma geral.
 
@@ -75,6 +76,7 @@ Antes dos estudos, a hipótese foi escrita como documento técnico e revisada em
 - [treplica_chatgpt_consolidacao_01_a_09.md](treplica_chatgpt_consolidacao_01_a_09.md): a revisão crítica do ChatGPT à consolidação, que propôs a série Fundamentos.
 - [nota_ao_chatgpt_pos_fundamentos_01.md](nota_ao_chatgpt_pos_fundamentos_01.md): o resumo enviado ao ChatGPT depois do Fundamentos 01, com os pontos a conferir.
 - [Revisão do ChatGPT de Fundamentos 01](fundamentos_01/fundamentos_01_tecnico.md#71-revisão-do-chatgpt-1122026): conferência conceitual, ressalvas sobre as fontes e complementos sobre contração do comprimento e efeito Doppler.
+- [nota_ao_chatgpt_pos_fundamentos_02.md](nota_ao_chatgpt_pos_fundamentos_02.md): o resumo enviado ao ChatGPT depois do Fundamentos 02, com os pontos a conferir.
 
 A concordância entre os dois modelos não confirma nada. Ela só indica que nenhum dos dois achou mais erros.
 

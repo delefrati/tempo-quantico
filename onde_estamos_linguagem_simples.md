@@ -1,6 +1,6 @@
 # Tempo quântico: onde estamos, em linguagem simples
 
-27 de novembro de 2026, atualizado em 28 de novembro com o fecho dos oito estudos e em 1º de dezembro com o Fundamentos 01. Este é o documento principal do projeto para leitura. A versão técnica (hipotese_consistencia_quantica_v0.4.md) fica guardada como referência e não precisa ser lida.
+27 de novembro de 2026, atualizado em 28 de novembro com o fecho dos oito estudos em 1º de dezembro com o Fundamentos 01 e em 3 de dezembro com o Fundamentos 02. Este é o documento principal do projeto para leitura. A versão técnica (hipotese_consistencia_quantica_v0.4.md) fica guardada como referência e não precisa ser lida.
 
 ## 1. A pergunta
 
@@ -95,6 +95,12 @@ O Estudo 04 (pasta estudo_04) examinou isso a fundo:
 
 As leis básicas da física funcionam quase igual para frente e para trás. A diferença entre passado e futuro (lembramos do passado, ovos quebram e não se desquebram) é atribuída ao fato de o universo ter começado num estado de altíssima ordem, e desde então a desordem aumenta. Essa explicação é a dominante, mas ainda é debatida.
 
+O Fundamentos 02 (pasta fundamentos_02) estudou a física por trás disso:
+
+- O aumento da desordem é estatístico. Há muitíssimo mais maneiras de as coisas estarem misturadas do que arrumadas, e por isso misturar é quase certo, mas não obrigatório. Em sistemas muito pequenos, por pouco tempo, a desordem às vezes diminui, e isso foi medido em laboratório.
+- As leis e essa contagem, sozinhas, preveem bem o futuro, mas dizem que o passado era mais desordenado que o presente. O começo arrumado é necessário sobretudo para acertar o passado.
+- Continua em discussão o que é esse começo arrumado (uma lei, um fato, algo que pede explicação) e se todas as direções do tempo vêm dele.
+
 O Estudo 05 (pasta estudo_05) mostrou o mecanismo num universo de brinquedo:
 
 - Com leis iguais nos dois sentidos, as lembranças ficam do lado em que o "caderno de anotações" estava em branco. Trocando o lado em branco, o passado e o futuro trocam de papel.
@@ -130,6 +136,7 @@ O Estudo 06 (pasta estudo_06) examinou isso a fundo:
 - Descrever por "todas as histórias" dá os mesmos resultados que descrever instante a instante.
 - Há incerteza sobre o instante em que eventos quânticos ocorrem.
 - Não é possível enviar mensagens ao passado.
+- O aumento da desordem é estatístico: quase certo em coisas grandes; em coisas muito pequenas, por pouco tempo, a desordem às vezes diminui. (Fundamentos 02.)
 
 **Interpretação (coerente, mas não decidível por experimento hoje)**
 - Não existe nenhum "agora" universal, nem escondido.
@@ -141,6 +148,7 @@ O Estudo 06 (pasta estudo_06) examinou isso a fundo:
 - Se a ordem de causa e efeito é fundamental ou surge de algo mais profundo.
 - O que significa chance, caso todas as histórias existam de verdade.
 - Por que exatamente o universo começou tão ordenado.
+- Se todas as direções do tempo (memória, causa e efeito) vêm desse começo ordenado.
 - Se tratar o tempo como algo quântico leva a alguma previsão diferente.
 
 **Sem sustentação**
@@ -153,12 +161,14 @@ O Estudo 08 (pasta estudo_08) juntou os resultados dos sete estudos anteriores.
 
 - **A versão mínima ficou de pé, como física já conhecida.** Um universo descrito por histórias inteiras, sem instante privilegiado, com o tempo percebido de dentro, é uma maneira legítima de ler a física atual. Ela dá as mesmas previsões da maneira comum, e por isso é um modo de ver, e não uma teoria nova.
 - **A versão forte continua sendo uma pergunta.** Em tudo o que examinamos, a ordem dos acontecimentos entra pronta. Ninguém mostrou essa ordem surgindo de algo mais profundo.
-- **A ideia precisou de dois ingredientes que não estavam nela.** Um é a "ponta em branco", o começo ordenado do universo, de onde vem a direção do tempo. O outro são os registros: nos modelos estudados, são eles que impedem as alternativas de se misturar e guardam a informação sobre o que aconteceu.
+- **A ideia precisou de dois ingredientes que não estavam nela.** Um é a "ponta em branco", o começo ordenado do universo, de onde vem, na explicação mais aceita, a direção termodinâmica do tempo (a do aumento da desordem). Nos modelos do Estudo 05, a memória também segue essa ponta; se isso vale para todas as direções do tempo continua em discussão. O outro são os registros: nos modelos estudados, são eles que impedem as alternativas de se misturar e guardam a informação sobre o que aconteceu.
 - **O que emerge e o que não emerge.** Num modelo que reúne tudo, a mudança das coisas a cada tique do relógio e a memória de um lado só aparecem sozinhas. A ordem dos instantes e a ponta em branco não aparecem: precisam ser postas. A direção das ações (só se age sobre o lado de que não há lembranças) também não aparece sozinha: no modelo, ela vem da maneira como "agir" foi definido. A sensação de o tempo passar não foi explicada.
 - **Depois da síntese, o Estudo 09 voltou à direção das ações** (pasta estudo_09). Há maneiras de definir "agir" que prendem as duas pontas da história e não escolhem o lado. Com elas, a direção sai da conta: o efeito cai do lado para onde a desordem cresce (a ordem dos passos continua posta à mão). Sem condição na outra ponta, a proteção do passado é perfeita. Com condição nas duas, em geral sobra um resto pequeno, e a direção só aparece no conjunto de histórias, não história por história. Nos modelos, isso separaria a explicação pela ponta em branco da regra de Adlam só num universo com alguma condição no fim, que não se sabe se existe; em geral, essa separação não está demonstrada.
 - **A forma "todas as histórias existem" já foi publicada por outros** (Estudo 07). É uma interpretação, e o custo dela é explicar o que significa chance.
 - **Duas ideias iniciais foram abandonadas** por falta de apoio.
 - **Nada do que encontramos é uma descoberta nova.** O ganho foi localizar a sua pergunta no mapa do que já se sabe. As duas partes mais ousadas da ideia coincidem com perguntas que pesquisadores ainda fazem.
+
+*Corrigido em 3/12/2026 após o Fundamentos 02 (seção 6 da versão técnica). Antes, o terceiro item dizia que da ponta em branco "vem a direção do tempo", sem dizer que se trata da direção termodinâmica, na explicação mais aceita.*
 
 ## 6. Quanto confiar neste documento
 
@@ -172,6 +182,7 @@ O Estudo 08 (pasta estudo_08) juntou os resultados dos sete estudos anteriores.
 - A leitura em que todas as histórias existem (3.2) foi examinada no Estudo 07 (pasta estudo_07), com os dois artigos centrais lidos por inteiro.
 - A seção 5 resume o Estudo 08 (pasta estudo_08), que conferiu num único modelo se os resultados anteriores se encaixam.
 - A seção 3.3 foi conferida no Fundamentos 01 (pasta fundamentos_01), que estudou a relatividade especial e corrigiu um ponto dela.
+- A seção 3.6 foi conferida no Fundamentos 02 (pasta fundamentos_02), que estudou a física estatística e ajustou um ponto da seção 5.
 - Se algo aqui parecer estranho ou importante demais, vale perguntar a uma pessoa da área.
 
 ## 7. Os estudos
@@ -194,7 +205,8 @@ Depois da síntese:
 Depois da consolidação (consolidacao_estudos_01_a_09.md), começou uma série de estudos de base, a série Fundamentos, com numeração própria. Cada um estuda uma teoria nos termos dela, sem procurar ligação com a sua hipótese:
 
 - Fundamentos 01. O que a relatividade especial diz sobre o tempo? **Feito** (pasta fundamentos_01).
-- Fundamentos 02 (física estatística) e 03 (informação quântica): previstos.
+- Fundamentos 02. O que a física estatística diz sobre a direção do tempo? **Feito** (pasta fundamentos_02).
+- Fundamentos 03 (informação quântica): previsto.
 
 Para continuar: a seção 10 do Estudo 08 traz leituras em português e perguntas para levar a uma pessoa da área. A primeira leitura sugerida continua sendo Carlo Rovelli, *A ordem do tempo*.
 
